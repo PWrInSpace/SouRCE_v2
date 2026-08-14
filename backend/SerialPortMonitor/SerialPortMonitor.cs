@@ -3,7 +3,7 @@ using System.Threading.Channels;
 
 namespace backend.SerialPortMonitor;
 
-public class SerialPortMonitor
+public class SerialPortMonitor : IDataProvider
 {
     private string PortName { get; }
     private readonly SerialPort _serialPort;
