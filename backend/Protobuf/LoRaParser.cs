@@ -1,69 +1,76 @@
-﻿namespace backend.Protobuf;
+namespace backend.Protobuf;
 
-public abstract class LoRaParser<T>(byte startByte1, byte startByte2, ILogger<ProtobufParser> logger) : IDataParser<T>
+public abstract class LoRaParser<T>(byte startByte, ILogger logger) : IDataParser<T>
 {
     private readonly List<byte> _buffer = [];
-    private const int MessageLengthPrefixLen = 2;
+    private const int StartBytesLen = 1;
+    private const int MessageLengthPrefixLen = 1;
     private const int MessageCrcSuffixLen = 1;
-    private const int MaxPayloadSize = 255 - MessageLengthPrefixLen - MessageCrcSuffixLen - 2;
+    private const int MaxPayloadSize = 255 - MessageLengthPrefixLen - MessageCrcSuffixLen - StartBytesLen;
 
-    private void AddByte(byte[] newBytes)
+    public event Action<T>? DataParsed;
+
+    public void ParseIncomingData(byte[] data)
     {
-        _buffer.AddRange(newBytes);
+        _buffer.AddRange(data);
         ParseBuffer();
     }
 
     private void ParseBuffer()
     {
-        while (_buffer.Count >= MessageLengthPrefixLen + MessageCrcSuffixLen + 2)
+        while (_buffer.Count >= StartBytesLen + MessageLengthPrefixLen + MessageCrcSuffixLen)
         {
-            if (_buffer[0] != startByte1 || _buffer[1] != startByte2)
+            if (_buffer[0] != startByte)
             {
                 _buffer.RemoveAt(0);
                 continue;
             }
 
-            ushort payloadLength = BitConverter.ToUInt16([.. _buffer], 2);
+            byte payloadLength = _buffer[StartBytesLen];
+
             if (payloadLength > MaxPayloadSize)
             {
-                logger.LogError("Payload length is too large, size: {payloadLength}.",  payloadLength);
-                _buffer.RemoveRange(0, 2 + MessageLengthPrefixLen); // removing start bytes and len byte
+                logger.LogError("Payload length is too large, size: {payloadLength}.", payloadLength);
+                _buffer.RemoveAt(0);
                 continue;
             }
 
-            if (2 + MessageLengthPrefixLen + payloadLength + MessageCrcSuffixLen > _buffer.Count)
+            int totalMessageSize = StartBytesLen + MessageLengthPrefixLen + payloadLength + MessageCrcSuffixLen;
+
+            if (_buffer.Count < totalMessageSize)
             {
-                logger.LogWarning("Buffer doesn't contain whole message. Is {CurrentBufferSize}, should be {CurrentSize}.", _buffer.Count, 2 + MessageLengthPrefixLen + payloadLength + MessageCrcSuffixLen);
+                // Message is incomplete, we're waiting for more data to arrive
                 break;
             }
 
-            List<byte> payload = _buffer.GetRange(2 + MessageLengthPrefixLen, payloadLength);
+            byte[] payload = new byte[payloadLength];
+            _buffer.CopyTo(StartBytesLen + MessageLengthPrefixLen, payload, 0, payloadLength);
 
-            byte crc = _buffer[2 +  MessageLengthPrefixLen + payloadLength];
-            if (CalculateCrc(payload) != crc)
+            byte checksum = _buffer[StartBytesLen + MessageLengthPrefixLen + payloadLength];
+            byte calculatedChecksum = CalculateChecksum(payload);
+
+            if (calculatedChecksum != checksum)
             {
-                logger.LogError("CRC mismatch. Is {CRC}, should be {CalculatedCRC}.", crc, CalculateCrc(payload));
-                _buffer.RemoveRange(0, 2 + MessageLengthPrefixLen + payloadLength + MessageCrcSuffixLen);
+                logger.LogError("Checksum mismatch. Is {CRC}, should be {CalculatedCRC}.", checksum, calculatedChecksum);
+                _buffer.RemoveAt(0);
                 continue;
             }
 
             T frame = ParsePayload(payload);
-            _buffer.RemoveRange(0, 2 + MessageLengthPrefixLen + payloadLength + MessageCrcSuffixLen);
+            _buffer.RemoveRange(0, totalMessageSize);
             DataParsed?.Invoke(frame);
         }
     }
 
-    private static byte CalculateCrc(List<byte> payload)
+    private static byte CalculateChecksum(byte[] payload)
     {
-        return payload.Aggregate<byte, byte>(0, (current, t) => (byte)(current + t));
+        byte checksum = 0;
+        foreach (byte b in payload)
+        {
+            checksum += b;
+        }
+        return checksum;
     }
 
-    protected abstract T ParsePayload(List<byte> payload);
-
-    public void ParseIncomingData(byte[] data)
-    {
-        AddByte(data);
-    }
-
-    public event Action<T>? DataParsed;
+    protected abstract T ParsePayload(byte[] payload);
 }
