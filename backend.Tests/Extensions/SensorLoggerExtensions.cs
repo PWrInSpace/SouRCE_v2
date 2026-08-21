@@ -14,7 +14,7 @@ public class SensorLoggerExtensionsTests
     {
         // Arrange
         var builder = WebApplication.CreateBuilder();
-        
+
         // Rejestrujemy wymagany słownik sensorów w kontenerze DI
         var sensors = new Dictionary<string, ISensor>
         {
@@ -34,11 +34,11 @@ public class SensorLoggerExtensionsTests
     public void LogSensorDebug_ShouldHandleNestedCompositeSensorsCorrectly()
     {
         var builder = WebApplication.CreateBuilder();
-        
+
         var root = new CompositeSensor("root_composite");
         var childComposite = new CompositeSensor("sub_composite");
         childComposite.AddChild("leaf_value", new ValueSensor("deep_sensor"));
-        
+
         root.AddChild("sub", childComposite);
         root.AddChild("direct_leaf", new ValueSensor("surface_sensor"));
 

@@ -15,8 +15,6 @@ public class SensorSetupExtensionsTests
         var services = new ServiceCollection();
         var configuration = new ConfigurationBuilder().Build();
 
-        // Jeśli plik SensorConfig.json nie istnieje w katalogu uruchomieniowym testów,
-        // File.ReadAllText rzuci FileNotFoundException. Sprawdzamy to zachowanie lub upewniamy się o pliku.
         if (!File.Exists("SensorConfig.json"))
         {
             File.WriteAllText("SensorConfig.json", "{ \"sensors\": {} }");
@@ -27,11 +25,5 @@ public class SensorSetupExtensionsTests
 
         // Assert
         Assert.NotNull(resultServices);
-        
-        // Sprzątanie po pliku testowym
-        if (File.Exists("SensorConfig.json"))
-        {
-            // Można zostawić lub usunąć
-        }
     }
 }
