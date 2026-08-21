@@ -8,4 +8,4 @@ Dokument podsumowuje architekturę i sposób działania systemu zarządzania sen
 
 ## 3. Konfiguracja i Diagnostyka
 * **Fabryka (`SensorFactory`):** Odpowiada za automatyczne budowanie drzewa obiektów na podstawie konfiguracji, obsługując listy, klucze oraz zagnieżdżone obiekty JSON.
-* **Logowanie:** Dedykowana metoda debugująca wizualizuje całą strukturę drzewa oraz aktualne wartości w konsoli w formie czytelnych kolumn.
+* **Logowanie:** Dedykowana metoda debugująca wizualizuje całą strukturę drzewa oraz aktualne wartości w konsoli w formie kolumn.
