@@ -16,9 +16,9 @@ public static class SensorSetupExtensions
         var sensors = new Dictionary<string, ISensor>();
 
         string jsonContent = File.ReadAllText("SensorConfig.json");
-        
-        var options = new JsonSerializerOptions 
-        { 
+
+        var options = new JsonSerializerOptions
+        {
             PropertyNameCaseInsensitive = true,
             ReadCommentHandling = JsonCommentHandling.Skip
         };
