@@ -4,10 +4,10 @@ using Xunit;
 
 namespace backend.Tests.Configuration;
 
-public class SensorDtoTests
+public class SensorDTOTests
 {
     [Fact]
-    public void SensorDto_ShouldCaptureExtensionDataCorrectly()
+    public void SensorDTO_ShouldCaptureExtensionDataCorrectly()
     {
         // Arrange
         string json = @"{
@@ -16,7 +16,7 @@ public class SensorDtoTests
         }";
 
         // Act
-        var dto = JsonSerializer.Deserialize<SensorDto>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+        var dto = JsonSerializer.Deserialize<SensorDTO>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
 
         // Assert
         Assert.NotNull(dto);

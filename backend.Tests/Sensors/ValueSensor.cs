@@ -13,7 +13,7 @@ public class ValueSensorTests
 
         // Assert
         Assert.Equal("mcb_state", sensor.Name);
-        Assert.Equal(0.0, sensor.GetValue());
+        Assert.Equal(0.0, sensor.Value);
     }
 
     [Fact]
@@ -26,6 +26,6 @@ public class ValueSensorTests
         sensor.UpdateValue(150.75);
 
         // Assert
-        Assert.Equal(150.75, sensor.GetValue());
+        Assert.Equal(150.75, sensor.Value);
     }
 }

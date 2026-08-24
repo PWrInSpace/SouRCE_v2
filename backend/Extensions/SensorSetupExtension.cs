@@ -23,11 +23,11 @@ public static class SensorSetupExtensions
             ReadCommentHandling = JsonCommentHandling.Skip
         };
 
-        var root = JsonSerializer.Deserialize<Dictionary<string, Dictionary<string, SensorDto>>>(jsonContent, options);
+        var root = JsonSerializer.Deserialize<Dictionary<string, Dictionary<string, SensorDTO>>>(jsonContent, options);
 
-        if (root != null && root.TryGetValue("sensors", out var sensorDtos))
+        if (root != null && root.TryGetValue("sensors", out var sensorDTOs))
         {
-            foreach (var (key, dto) in sensorDtos)
+            foreach (var (key, dto) in sensorDTOs)
             {
                 sensors[key] = factory.Build(key, dto);
             }

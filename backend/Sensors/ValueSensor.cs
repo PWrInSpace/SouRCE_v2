@@ -10,7 +10,7 @@ public class ValueSensor : ISensor
         Name = name;
     }
 
-    public double GetValue() => _value;
+    public double Value => _value;
 
     public void UpdateValue(double newValue)
     {

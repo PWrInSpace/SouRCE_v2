@@ -26,13 +26,13 @@ public class CompositeSensorTests
     }
 
     [Fact]
-    public void GetValue_ShouldReturnNaN_ForCompositeSensor()
+    public void Value_ShouldReturnNaN_ForCompositeSensor()
     {
         // Arrange
         var composite = new CompositeSensor("recovery_flags");
 
         // Act & Assert
-        Assert.True(double.IsNaN(composite.GetValue()));
+        Assert.True(double.IsNaN(composite.Value));
     }
 
     [Fact]

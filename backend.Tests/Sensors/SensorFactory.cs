@@ -12,7 +12,7 @@ public class SensorFactoryTests
     {
         // Arrange
         var factory = new SensorFactory();
-        var dto = new SensorDto();
+        var dto = new SensorDTO();
 
         // Act
         var sensor = factory.Build("uptime_ms", dto);
@@ -31,7 +31,7 @@ public class SensorFactoryTests
             ""sensorsKeys"": [ ""axis_x"", ""axis_y"" ],
             ""command"": { ""reset"": {} }
         }";
-        var dto = JsonSerializer.Deserialize<SensorDto>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+        var dto = JsonSerializer.Deserialize<SensorDTO>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
 
         // Act
         var sensor = factory.Build("gyroSensor", dto!);

@@ -6,7 +6,7 @@ namespace backend.Sensors;
 
 public class SensorFactory
 {
-    public ISensor Build(string fallbackName, SensorDto dto)
+    public ISensor Build(string fallbackName, SensorDTO dto)
     {
         string name = string.IsNullOrWhiteSpace(dto.Name) ? fallbackName : dto.Name;
 
@@ -24,7 +24,7 @@ public class SensorFactory
         return new ValueSensor(name);
     }
 
-    private CompositeSensor BuildComposite(string name, SensorDto dto)
+    private CompositeSensor BuildComposite(string name, SensorDTO dto)
     {
         var composite = new CompositeSensor(name);
 
@@ -54,7 +54,7 @@ public class SensorFactory
 
                 if (jsonElement.ValueKind == JsonValueKind.Object)
                 {
-                    var childDto = jsonElement.Deserialize<SensorDto>(new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+                    var childDto = jsonElement.Deserialize<SensorDTO>(new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
                     if (childDto != null)
                     {
                         composite.AddChild(key, Build(key, childDto));

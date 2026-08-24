@@ -18,7 +18,7 @@ public static class SensorLoggerExtensions
             string marker = isLast ? "└── " : "├── ";
             string line = indent + marker + key;
 
-            Console.WriteLine($"{line,-55} | {sensor.GetType().Name,-15} | Wartość: {sensor.GetValue()}");
+            Console.WriteLine($"{line,-55} | {sensor.GetType().Name,-15} | Wartość: {sensor.Value}");
 
             if (sensor is CompositeSensor composite)
             {
