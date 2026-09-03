@@ -31,8 +31,3 @@ if (app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 
 app.Run();
-
-while (true)
-{
-    await Task.Delay(1000);
-}
