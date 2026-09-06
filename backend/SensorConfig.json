@@ -207,132 +207,7 @@
         },
         { //2
           "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
+          "range": "10-31",
           "name": "",
           "hidden": true,
           "isBoolean": true
@@ -454,156 +329,7 @@
         { //6
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
+          "range": "6-31",
           "hidden": true,
           "isBoolean": true
         }
@@ -620,192 +346,14 @@
         { //0
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //8
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //14
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //15
-          "type": "Sensor",
-          "name": "",
+          "range": "0-15",
           "hidden": true,
           "isBoolean": true
         },
         { //16
           "type": "Sensor",
-          "name": "N2_PRESSURE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "N2_PRESSURE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "N2_PRESSURE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "N2_PRESSURE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "N2_PRESSURE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "N2_PRESSURE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "N2_PRESSURE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "N2_PRESSURE_7",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //24
-          "type": "Sensor",
-          "name": "N2_PRESSURE_8",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "N2_PRESSURE_9",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "N2_PRESSURE_10",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "N2_PRESSURE_11",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "N2_PRESSURE_12",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "N2_PRESSURE_13",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "N2_PRESSURE_14",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "N2_PRESSURE_15",
+          "name": "N2_PRESSURE",
+          "range": "0-15",
           "hidden": true,
           "isBoolean": true
         }
@@ -821,90 +369,14 @@
         { //0
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
+          "range": "0-6",
           "hidden": true,
           "isBoolean": true
         },
         { //7
           "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //8
-          "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //14
-          "type": "Sensor",
-          "name": "N2_VENT_CHARGER_TEMP_7",
+          "name": "N2_VENT_CHARGER_TEMP",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
@@ -920,97 +392,15 @@
         },
         { //16
           "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "N2_VENT_CONSUMPTION_7",
+          "name": "N2_VENT_CONSUMPTION",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
         { //24
           "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "N2_VENT_VOLTAGE_7",
+          "name": "N2_VENT_VOLTAGE",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         }
@@ -1026,90 +416,14 @@
         { //0
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
+          "range": "0-6",
           "hidden": true,
           "isBoolean": true
         },
         { //7
           "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //8
-          "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //14
-          "type": "Sensor",
-          "name": "ETH_VENT_CHARGER_TEMP_7",
+          "name": "ETH_VENT_CHARGER_TEMP",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
@@ -1125,97 +439,15 @@
         },
         { //16
           "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "ETH_VENT_CONSUMPTION_7",
+          "name": "ETH_VENT_CONSUMPTION",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
         { //24
           "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "ETH_VENT_VOLTAGE_7",
+          "name": "ETH_VENT_VOLTAGE",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         }
@@ -1231,84 +463,14 @@
         { //0
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
+          "range": "0-5",
           "hidden": true,
           "isBoolean": true
         },
         { //6
           "type": "Sensor",
-          "name": "COMBUSTION_TEMP_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "COMBUSTION_TEMP_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //8
-          "type": "Sensor",
-          "name": "COMBUSTION_TEMP_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "COMBUSTION_TEMP_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "COMBUSTION_TEMP_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "COMBUSTION_TEMP_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "COMBUSTION_TEMP_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "COMBUSTION_TEMP_7",
+          "name": "COMBUSTION_TEMP",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
@@ -1336,97 +498,8 @@
         },
         { //16
           "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_7",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //24
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_8",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_9",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_10",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_11",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_12",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_13",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_14",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "COMBUSTION_PRESSURE_15",
+          "name": "COMBUSTION_PRESSURE",
+          "range": "0-15",
           "hidden": true,
           "isBoolean": true
         }
@@ -1442,90 +515,14 @@
         { //0
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //15
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
+          "range": "0-6",
           "hidden": true,
           "isBoolean": true
         },
         { //7
           "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //8
-          "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "OX_MAIN_CHARGER_TEMP_7",
+          "name": "OX_MAIN_CHARGER_TEMP",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
@@ -1541,97 +538,15 @@
         },
         { //16
           "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "OX_MAIN_CONSUMPTION_7",
+          "name": "OX_MAIN_CONSUMPTION",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
         { //24
           "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "OX_MAIN_VOLTAGE_7",
+          "name": "OX_MAIN_VOLTAGE",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         }
@@ -1646,193 +561,22 @@
       "sensors": [
         { //0
           "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CONSUMPTION_7",
+          "name": "OX_VENT_ETH_MAIN_CONSUMPTION",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
         { //8
           "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //14
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //15
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_VOLTAGE_7",
+          "name": "OX_VENT_ETH_MAIN_VOLTAGE",
+          "range": "0-7",
           "hidden": true,
           "isBoolean": true
         },
         { //16
           "type": "Sensor",
-          "name": "OX_PRESSURE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "OX_PRESSURE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "OX_PRESSURE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "OX_PRESSURE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "OX_PRESSURE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "OX_PRESSURE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "OX_PRESSURE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "OX_PRESSURE_7",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //24
-          "type": "Sensor",
-          "name": "OX_PRESSURE_8",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "OX_PRESSURE_9",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "OX_PRESSURE_10",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "OX_PRESSURE_11",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "OX_PRESSURE_12",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "OX_PRESSURE_13",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "OX_PRESSURE_14",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "OX_PRESSURE_15",
+          "name": "OX_PRESSURE",
+          "range": "0-15",
           "hidden": true,
           "isBoolean": true
         }
@@ -1848,385 +592,7 @@
         { //0
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //8
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //14
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_7",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //15
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_8",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //16
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_9",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_10",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_11",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_12",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_13",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_14",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "ETH_PRESSURE_15",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_0",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //24
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_1",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_2",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_3",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_4",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_5",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_6",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "OX_VENT_ETH_MAIN_CHARGER_TEMP_7",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "ox vent eth main charging",
-          "hidden": true,
-          "isBoolean": true,
-          "destinationControllerNames": [
-            "Power"
-          ],
-          "destination": "powerIndicator5"
-        }
-      ],
-      "name": "OxVentEthMainStatusses_b",
-      "hidden": true,
-      "isBoolean": true
-    },
-    "ox_vent_eth_main_bit_data_c": {
-      "type": "ByteSensor",
-      "numberOfBytes": 4,
-      "sensors": [
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //8
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //9
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //10
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //11
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //12
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //13
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //14
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //15
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //16
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //17
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //24
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "",
+          "range": "0-29",
           "hidden": true,
           "isBoolean": true
         },
@@ -2850,90 +1216,7 @@
         { //17
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //18
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //19
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //20
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //21
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //22
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //23
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //24
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //25
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //26
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //27
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //28
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //29
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //30
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //31
-          "type": "Sensor",
-          "name": "",
+          "range": "17-31",
           "hidden": true,
           "isBoolean": true
         }
@@ -3159,152 +1442,7 @@
         {
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "destination": "",
-          "name": "",
-          "isBoolean": true,
-          "hidden": false
-        },
-        { //1
-          "type": "Sensor",
-          "destination": "",
-          "name": "",
-          "isBoolean": true,
-          "hidden": false
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
+          "range": "7-31",
           "hidden": true,
           "isBoolean": true
         }
@@ -3380,156 +1518,7 @@
         { //6
           "type": "Sensor",
           "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //0
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //1
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //2
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //3
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //4
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //5
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //6
-          "type": "Sensor",
-          "name": "",
-          "hidden": true,
-          "isBoolean": true
-        },
-        { //7
-          "type": "Sensor",
-          "name": "",
+          "range": "6-31",
           "hidden": true,
           "isBoolean": true
         }
@@ -3643,13 +1632,10 @@
           "interpreterKey": "EXCEPTION",
           "isBoolean": true
         },
-        {
+        { //10
           "type": "Sensor",
-          "name": ""
-        },
-        {
-          "type": "Sensor",
-          "name": ""
+          "name": "",
+          "range": "10-11"
         },
         {
           "type": "Sensor",
@@ -3751,13 +1737,10 @@
           "interpreterKey": "EXCEPTION",
           "isBoolean": true
         },
-        {
+        { //22
           "type": "Sensor",
-          "name": ""
-        },
-        {
-          "type": "Sensor",
-          "name": ""
+          "name": "",
+          "range": "22-23"
         },
         {
           "type": "Sensor",
@@ -3779,13 +1762,10 @@
           "interpreterKey": "EXCEPTION",
           "isBoolean": true
         },
-        {
+        { //26
           "type": "Sensor",
-          "name": ""
-        },
-        {
-          "type": "Sensor",
-          "name": ""
+          "name": "",
+          "range": "26-27"
         },
         {
           "type": "Sensor",
@@ -4054,64 +2034,54 @@
       ],
       "isFinal": true
     },
-    "gpsSensor": {
-      "destinationControllerNames": [
-        "Map"
-      ],
-      "latitude": {
-        "type": "Sensor",
-        "destination": "",
-        "name": "gps_lat",
-        "unit": "m",
-        "destinationControllerNames": [],
-        "isBoolean": true
-      },
-      "longitude": {
-        "type": "Sensor",
-        "destination": "",
-        "name": "gps_long",
-        "unit": "m",
-        "destinationControllerNames": [],
-        "isBoolean": true
-      }
+    "gps_latitude": {
+      "type": "Sensor",
+      "destination": "",
+      "name": "gps_lat",
+      "unit": "m",
+      "destinationControllerNames": [],
+      "isBoolean": true
     },
-    "gyroSensor": {
-      "axis_x": {
-        "type": "Sensor",
-        "destination": "",
-        "name": "euler_psi",
-        "unit": "",
-        "destinationControllerNames": [],
-        "maxRange": 360.0,
-        "minRange": -360.0,
-        "isBoolean": false,
-        "hidden": false
-      },
-      "axis_y": {
-        "type": "Sensor",
-        "destination": "",
-        "name": "euler_fi",
-        "unit": "",
-        "destinationControllerNames": [],
-        "maxRange": 360.0,
-        "minRange": -360.0,
-        "isBoolean": false,
-        "hidden": false
-      },
-      "axis_z": {
-        "type": "Sensor",
-        "destination": "",
-        "name": "euler_theta",
-        "unit": "",
-        "destinationControllerNames": [],
-        "maxRange": 360.0,
-        "minRange": -360.0,
-        "isBoolean": false,
-        "hidden": false
-      },
-      "destinationControllerNames": [
-        "DataFlight"
-      ]
+    "gps_longitude": {
+      "type": "Sensor",
+      "destination": "",
+      "name": "gps_long",
+      "unit": "m",
+      "destinationControllerNames": [],
+      "isBoolean": true
+    },
+    "gyro_axis_x": {
+      "type": "Sensor",
+      "destination": "",
+      "name": "euler_psi",
+      "unit": "",
+      "destinationControllerNames": [],
+      "maxRange": 360.0,
+      "minRange": -360.0,
+      "isBoolean": false,
+      "hidden": false
+    },
+    "gyro_axis_y": {
+      "type": "Sensor",
+      "destination": "",
+      "name": "euler_fi",
+      "unit": "",
+      "destinationControllerNames": [],
+      "maxRange": 360.0,
+      "minRange": -360.0,
+      "isBoolean": false,
+      "hidden": false
+    },
+    "gyro_axis_z": {
+      "type": "Sensor",
+      "destination": "",
+      "name": "euler_theta",
+      "unit": "",
+      "destinationControllerNames": [],
+      "maxRange": 360.0,
+      "minRange": -360.0,
+      "isBoolean": false,
+      "hidden": false
     }
   }
 }

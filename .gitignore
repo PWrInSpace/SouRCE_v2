@@ -1,2 +1,15 @@
+# macOS
+.DS_Store
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Test coverage
+TestResults/
+coveragereport/
+
+# IDEs
+.continue/
 .idea
 node_modules

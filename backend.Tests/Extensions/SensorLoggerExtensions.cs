@@ -12,20 +12,14 @@ public class SensorLoggerExtensionsTests
     [Fact]
     public void LogSensorDebug_ShouldExecuteWithoutError_WhenServicesAreConfigured()
     {
-        // Arrange
         var builder = WebApplication.CreateBuilder();
-
-        // Rejestrujemy wymagany słownik sensorów w kontenerze DI
         var sensors = new Dictionary<string, ISensor>
         {
             { "test_sensor", new ValueSensor("test_sensor") }
         };
         builder.Services.AddSingleton<IReadOnlyDictionary<string, ISensor>>(sensors);
-
         var app = builder.Build();
 
-        // Act & Assert
-        // Metoda zwraca WebApplication, więc sprawdzamy czy wykona się bez wyjątku
         var result = Record.Exception(() => app.LogSensorDebug());
         Assert.Null(result);
     }
@@ -50,10 +44,7 @@ public class SensorLoggerExtensionsTests
         builder.Services.AddSingleton<IReadOnlyDictionary<string, ISensor>>(sensors);
         var app = builder.Build();
 
-        // Act
         var exception = Record.Exception(() => app.LogSensorDebug());
-
-        // Assert
         Assert.Null(exception);
     }
 }

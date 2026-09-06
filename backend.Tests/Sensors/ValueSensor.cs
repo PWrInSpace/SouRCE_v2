@@ -1,17 +1,14 @@
 using backend.Sensors;
 using Xunit;
 
-namespace backend.Tests;
+namespace backend.Tests.Sensors;
 
 public class ValueSensorTests
 {
     [Fact]
     public void Constructor_ShouldSetPropertiesCorrectly()
     {
-        // Act
         var sensor = new ValueSensor("mcb_state");
-
-        // Assert
         Assert.Equal("mcb_state", sensor.Name);
         Assert.Equal(0.0, sensor.Value);
     }
@@ -19,13 +16,8 @@ public class ValueSensorTests
     [Fact]
     public void UpdateValue_ShouldChangeCurrentValue()
     {
-        // Arrange
         var sensor = new ValueSensor("altitude");
-
-        // Act
         sensor.UpdateValue(150.75);
-
-        // Assert
         Assert.Equal(150.75, sensor.Value);
     }
 }
