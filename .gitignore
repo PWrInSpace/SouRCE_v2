@@ -70,6 +70,3 @@ secrets.json
 # Mac OS / Windows (systemowe śmieci)
 .DS_Store
 Thumbs.db
-
-# IDEs & Custom tools
-.continue/
