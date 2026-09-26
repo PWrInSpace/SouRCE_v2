@@ -5,13 +5,13 @@
       "trigger": "oxiFillOpen",
       "name": "OXI FILL",
       "description": "OPEN",
-      "commandType": "OPEN",
-      "device": "TANWA",
-      "system": "TANWA",
-      "command": "0x42",
-      "payload": null,
-      "views": [ "Valves", "TestCommands" ],
-      "isFinal": true
+      "isFinal": true,
+      "value": {
+        "device": "TANWA",
+        "system": "TANWA",
+        "command": "0x42",
+        "payload": null
+      }
     }
   ]
 }
