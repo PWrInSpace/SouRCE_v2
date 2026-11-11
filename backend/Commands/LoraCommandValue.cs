@@ -6,4 +6,6 @@ public class LoraCommandValue
     public string System { get; set; } = string.Empty;
     public string Command { get; set; } = string.Empty;
     public string? Payload { get; set; }
+
+    public override string  ToString() => $"{Device}:{System}:{Command}";
 }

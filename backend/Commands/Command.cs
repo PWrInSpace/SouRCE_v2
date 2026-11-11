@@ -1,22 +1,24 @@
 namespace backend.Commands;
+using backend.Configuration;
 
-public class Command : ICommand
+public class Command<T> : ICommand<T>
 {
     public string Trigger { get;}
-    public string Name { get;}
     public string Description { get;}
+    public string? CommandType { get;}
     public bool IsFinal { get;}
-    public LoraCommandValue? Value { get;}
+    public T Value { get;}
 
+    object ICommand.Value => Value;
 
-    public Command(CommandDTO dto)
+    public Command(CommandDTO dto, T value)
     {
-        ArgumentNullException.ThrowIfNull(dto.Value, nameof(dto.Value));
+        ArgumentNullException.ThrowIfNull(value, nameof(value));
 
         Trigger = dto.Trigger;
-        Name = dto.Name;
         Description = dto.Description;
+        CommandType = dto.CommandType;
         IsFinal = dto.IsFinal;
-        Value = dto.Value;
+        Value = value;
     }
 }
