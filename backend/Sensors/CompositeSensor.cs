@@ -1,20 +1,13 @@
-using System;
-using System.Collections.Generic;
 using System.Collections.ObjectModel;
 
 namespace backend.Sensors;
 
-public class CompositeSensor : ISensor
+public class CompositeSensor(string name) : ISensor
 {
-    public string Name { get; }
-    public double Value => double.NaN;
+    public string Name { get; } = name;
+    public double Value => double.NaN; // todo pomyśleć czy tu powinien być NaN czy error
 
     private readonly Dictionary<string, ISensor> _children = new();
-
-    public CompositeSensor(string name)
-    {
-        Name = name;
-    }
 
     public void AddChild(string key, ISensor sensor)
     {
@@ -26,11 +19,9 @@ public class CompositeSensor : ISensor
 
     public ISensor GetChild(string key)
     {
-        if (_children.TryGetValue(key, out var sensor))
-        {
-            return sensor;
-        }
-        throw new KeyNotFoundException($"Child sensor with key '{key}' does not exist in {Name}.");
+        return _children.TryGetValue(key, out var sensor)
+            ? sensor
+            : throw new KeyNotFoundException($"Child sensor with key '{key}' does not exist in {Name}.");
     }
 
     public IReadOnlyDictionary<string, ISensor> GetChildren()

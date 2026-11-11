@@ -1,19 +1,13 @@
 namespace backend.Sensors;
 
-public class ValueSensor : ISensor
+public class ValueSensor(string name) : ISensor
 {
-    public string Name { get; }
-    private double _value;
+    public string Name { get; } = name;
 
-    public ValueSensor(string name)
-    {
-        Name = name;
-    }
-
-    public double Value => _value;
+    public double Value { get; private set; }
 
     public void UpdateValue(double newValue)
     {
-        _value = newValue;
+        Value = newValue;
     }
 }
