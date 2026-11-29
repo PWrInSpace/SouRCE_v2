@@ -1,13 +1,11 @@
-using System.Collections.Generic;
-using backend.Extensions;
 using backend.Sensors;
+using backend.Services;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
-using Xunit;
 
-namespace backend.Tests.Extensions;
+namespace backend.Tests.Services;
 
-public class SensorLoggerExtensionsTests
+public class SensorLoggerServiceTests
 {
     [Fact]
     public void LogSensorDebug_ShouldExecuteWithoutError_WhenServicesAreConfigured()
@@ -20,7 +18,7 @@ public class SensorLoggerExtensionsTests
         builder.Services.AddSingleton<IReadOnlyDictionary<string, ISensor>>(sensors);
         var app = builder.Build();
 
-        var result = Record.Exception(() => app.LogSensorDebug());
+        var result = Record.Exception(app.LogSensorDebug);
         Assert.Null(result);
     }
 
@@ -44,7 +42,7 @@ public class SensorLoggerExtensionsTests
         builder.Services.AddSingleton<IReadOnlyDictionary<string, ISensor>>(sensors);
         var app = builder.Build();
 
-        var exception = Record.Exception(() => app.LogSensorDebug());
+        var exception = Record.Exception(app.LogSensorDebug);
         Assert.Null(exception);
     }
 }

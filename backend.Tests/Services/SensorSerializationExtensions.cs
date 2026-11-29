@@ -1,9 +1,7 @@
-using System.Collections.Generic;
-using backend.Extensions;
 using backend.Sensors;
-using Xunit;
+using backend.Services;
 
-namespace backend.Tests.Extensions;
+namespace backend.Tests.Services;
 
 public class SensorSerializationExtensions
 {

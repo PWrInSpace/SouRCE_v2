@@ -1,10 +1,8 @@
-using System.IO;
-using backend.Extensions;
+using backend.Services;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using Xunit;
 
-namespace backend.Tests.Extensions;
+namespace backend.Tests.Services;
 
 public class SensorSetupExtensionsTests
 {
