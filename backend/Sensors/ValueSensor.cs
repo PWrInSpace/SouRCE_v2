@@ -1,13 +1,24 @@
 namespace backend.Sensors;
 
-public class ValueSensor(string name) : ISensor
+public class ValueSensor : ISensor
 {
-    public string Name { get; } = name;
-
+    public string Name { get; }
     public double Value { get; private set; }
 
-    public void UpdateValue(double newValue)
+    public ValueSensor(string name)
     {
-        Value = newValue;
+        if (string.IsNullOrWhiteSpace(name))
+        {
+            throw new ArgumentException("Sensor name cannot be null or whitespace.", nameof(name));
+        }
+
+        Name = name;
+    }
+
+    public void UpdateValue(double newValue) => Value = newValue;
+
+    public IEnumerable<ValueSensor> GetValueSensors()
+    {
+        yield return this;
     }
 }
