@@ -1,5 +1,4 @@
-using backend.Extensions;
-using backend.Sensors;
+using backend.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

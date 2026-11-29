@@ -5,7 +5,7 @@ namespace backend.Sensors;
 public class CompositeSensor(string name) : ISensor
 {
     public string Name { get; } = name;
-    public double Value => double.NaN; // todo pomyśleć czy tu powinien być NaN czy error
+    public double Value => double.NaN;
 
     private readonly Dictionary<string, ISensor> _children = new();
 
