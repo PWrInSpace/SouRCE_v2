@@ -2,6 +2,6 @@ namespace backend.Sensors;
 
 public interface ISensor
 {
-    string Name { get; }
-    double Value { get; }
+    void UpdateValue(double newValue);
+    IEnumerable<ValueSensor> GetValueSensors();
 }

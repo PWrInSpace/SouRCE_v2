@@ -1,31 +1,72 @@
-using System.Collections.ObjectModel;
-
 namespace backend.Sensors;
 
-public class CompositeSensor(string name) : ISensor
+public class CompositeSensor : ISensor
 {
-    public string Name { get; } = name;
-    public double Value => double.NaN;
+    private readonly List<BitFieldSensor> _children;
 
-    private readonly Dictionary<string, ISensor> _children = new();
+    public IReadOnlyList<BitFieldSensor> Children => _children;
 
-    public void AddChild(string key, ISensor sensor)
+    public CompositeSensor(IEnumerable<BitFieldSensor> children)
     {
-        if (string.IsNullOrWhiteSpace(key))
-            throw new ArgumentException("Sensor key cannot be null or empty.", nameof(key));
+        ArgumentNullException.ThrowIfNull(children);
 
-        _children[key] = sensor;
+        List<BitFieldSensor> childList = [.. children];
+        if (childList.Count == 0)
+        {
+            throw new ArgumentException("CompositeSensor must contain at least one child sensor.", nameof(children));
+        }
+
+        ValidateChildren(childList);
+        _children = childList;
     }
 
-    public ISensor GetChild(string key)
+    private void UpdateValue(uint rawValue)
     {
-        return _children.TryGetValue(key, out var sensor)
-            ? sensor
-            : throw new KeyNotFoundException($"Child sensor with key '{key}' does not exist in {Name}.");
+        foreach (BitFieldSensor child in _children)
+        {
+            uint extractedValue = child.Range.Extract(rawValue);
+            child.Sensor.UpdateValue(extractedValue);
+        }
     }
 
-    public IReadOnlyDictionary<string, ISensor> GetChildren()
+    public void UpdateValue(double newValue)
     {
-        return new ReadOnlyDictionary<string, ISensor>(_children);
+        if (!double.IsFinite(newValue) || newValue < uint.MinValue || newValue > uint.MaxValue ||
+            !double.IsInteger(newValue))
+        {
+            throw new ArgumentOutOfRangeException(nameof(newValue), newValue,
+                "CompositeSensor requires an exact 32-bit unsigned integer (fixed32) value.");
+        }
+
+        UpdateValue((uint)newValue);
+    }
+
+    public IEnumerable<ValueSensor> GetValueSensors() => _children.Select(child => child.Sensor);
+
+    private static void ValidateChildren(IReadOnlyList<BitFieldSensor> children)
+    {
+        HashSet<string> seenNames = new(StringComparer.Ordinal);
+
+        for (int i = 0; i < children.Count; i++)
+        {
+            BitFieldSensor current = children[i];
+            ArgumentNullException.ThrowIfNull(current.Sensor);
+
+            if (!seenNames.Add(current.Sensor.Name))
+            {
+                throw new ArgumentException($"Duplicate child sensor name '{current.Sensor.Name}'.", nameof(children));
+            }
+
+            for (int j = i + 1; j < children.Count; j++)
+            {
+                BitFieldSensor other = children[j];
+                if (current.Range.Overlaps(other.Range))
+                {
+                    throw new ArgumentException(
+                        $"Bit ranges overlap between '{current.Sensor.Name}' ({current.Range}) " +
+                        $"and '{other.Sensor.Name}' ({other.Range}).", nameof(children));
+                }
+            }
+        }
     }
 }
