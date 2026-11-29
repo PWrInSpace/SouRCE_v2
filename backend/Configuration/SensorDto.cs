@@ -1,9 +1,8 @@
+using System.Text.Json.Serialization;
+
 namespace backend.Configuration;
 
-public class SensorDto
-{
-    public string? Name { get; init; }
-    public string? Range { get; init; }
-    public List<SensorDto>? Sensors { get; init; }
-    public List<string>? SensorsKeys { get; init; }
-}
+[JsonPolymorphic(TypeDiscriminatorPropertyName = "type")]
+[JsonDerivedType(typeof(ValueSensorDto), "value")]
+[JsonDerivedType(typeof(CompositeSensorDto), "composite")]
+public abstract record SensorDto;
