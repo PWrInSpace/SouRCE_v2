@@ -10,10 +10,6 @@ builder.Services.AddSensorsInfrastructure(builder.Configuration);
 
 var app = builder.Build();
 
-// LOG SENSORÓW
-app.LogSensorDebug();
-// -------------------------------------
-
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
