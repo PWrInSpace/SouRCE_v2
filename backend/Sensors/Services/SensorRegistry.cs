@@ -1,8 +1,8 @@
 using System.Collections.ObjectModel;
-using backend.Configuration;
-using backend.Sensors;
+using backend.Sensors.Configuration;
+using backend.Sensors.Domain;
 
-namespace backend.Services;
+namespace backend.Sensors.Services;
 
 public sealed class SensorRegistry : ISensorRegistry
 {
@@ -12,6 +12,7 @@ public sealed class SensorRegistry : ISensorRegistry
     public SensorRegistry(SensorConfigDto config, SensorFactory factory)
     {
         ArgumentNullException.ThrowIfNull(config);
+        ArgumentNullException.ThrowIfNull(config.Sensors);
         ArgumentNullException.ThrowIfNull(factory);
 
         Dictionary<string, ISensor> byProtoKey = new(StringComparer.Ordinal);

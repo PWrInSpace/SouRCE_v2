@@ -1,4 +1,4 @@
-namespace backend.Sensors;
+namespace backend.Sensors.Domain;
 
 public interface ISensor
 {

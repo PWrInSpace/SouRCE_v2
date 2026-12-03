@@ -1,6 +1,6 @@
-namespace backend.Sensors;
+namespace backend.Sensors.Domain;
 
-public class CompositeSensor : ISensor
+public sealed class CompositeSensor : ISensor
 {
     private readonly List<BitFieldSensor> _children;
 
@@ -45,12 +45,17 @@ public class CompositeSensor : ISensor
 
     private static void ValidateChildren(IReadOnlyList<BitFieldSensor> children)
     {
+        foreach (BitFieldSensor child in children)
+        {
+            ArgumentNullException.ThrowIfNull(child);
+            ArgumentNullException.ThrowIfNull(child.Sensor);
+        }
+
         HashSet<string> seenNames = new(StringComparer.Ordinal);
 
         for (int i = 0; i < children.Count; i++)
         {
             BitFieldSensor current = children[i];
-            ArgumentNullException.ThrowIfNull(current.Sensor);
 
             if (!seenNames.Add(current.Sensor.Name))
             {

@@ -1,9 +1,9 @@
-using backend.Configuration;
-using backend.Sensors;
+using backend.Sensors.Configuration;
+using backend.Sensors.Services;
 
-namespace backend.Services;
+namespace backend.Sensors;
 
-public static class SensorSetupExtensions
+public static class SensorServiceCollectionExtensions
 {
     public static IServiceCollection AddSensorsInfrastructure(this IServiceCollection services,
         IConfiguration configuration)

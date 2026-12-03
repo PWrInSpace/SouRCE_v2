@@ -1,4 +1,4 @@
-namespace backend.Configuration;
+namespace backend.Sensors.Configuration;
 
 public sealed record CompositeSensorDto : SensorDto
 {

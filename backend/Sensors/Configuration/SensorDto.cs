@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace backend.Configuration;
+namespace backend.Sensors.Configuration;
 
 [JsonPolymorphic(TypeDiscriminatorPropertyName = "type")]
 [JsonDerivedType(typeof(ValueSensorDto), "value")]

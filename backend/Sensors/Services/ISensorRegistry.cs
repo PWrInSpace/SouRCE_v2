@@ -1,6 +1,6 @@
-using backend.Sensors;
+using backend.Sensors.Domain;
 
-namespace backend.Services;
+namespace backend.Sensors.Services;
 
 public interface ISensorRegistry
 {

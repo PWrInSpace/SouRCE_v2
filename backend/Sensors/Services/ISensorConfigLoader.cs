@@ -1,6 +1,6 @@
-using backend.Configuration;
+using backend.Sensors.Configuration;
 
-namespace backend.Services;
+namespace backend.Sensors.Services;
 
 public interface ISensorConfigLoader
 {

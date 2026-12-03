@@ -1,6 +1,6 @@
-namespace backend.Sensors;
+namespace backend.Sensors.Domain;
 
-public class ValueSensor : ISensor
+public sealed class ValueSensor : ISensor
 {
     public string Name { get; }
     public double Value { get; private set; }

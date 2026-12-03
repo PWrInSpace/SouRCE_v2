@@ -1,9 +1,11 @@
 using System.Text.Json;
-using backend.Configuration;
+using backend.Sensors.Configuration;
+using Microsoft.Extensions.Options;
 
-namespace backend.Services;
+namespace backend.Sensors.Services;
 
-public class SensorConfigLoader(IHostEnvironment environment) : ISensorConfigLoader
+public sealed class SensorConfigLoader(IOptions<SensorOptions> options, IHostEnvironment environment)
+    : ISensorConfigLoader
 {
     private static readonly JsonSerializerOptions s_jsonOptions = new()
     {
@@ -14,11 +16,13 @@ public class SensorConfigLoader(IHostEnvironment environment) : ISensorConfigLoa
         WriteIndented = true
     };
 
+    private readonly SensorOptions _options = options.Value;
+
     public SensorConfigDto Load()
     {
-        string path = Path.IsPathRooted(SensorOptions.ConfigPath)
-            ? SensorOptions.ConfigPath
-            : Path.Combine(environment.ContentRootPath, SensorOptions.ConfigPath);
+        string path = Path.IsPathRooted(_options.ConfigPath)
+            ? _options.ConfigPath
+            : Path.Combine(environment.ContentRootPath, _options.ConfigPath);
 
         return LoadFromFile(path);
     }

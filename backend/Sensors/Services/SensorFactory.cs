@@ -1,6 +1,7 @@
-using backend.Configuration;
+using backend.Sensors.Configuration;
+using backend.Sensors.Domain;
 
-namespace backend.Sensors;
+namespace backend.Sensors.Services;
 
 public sealed class SensorFactory
 {

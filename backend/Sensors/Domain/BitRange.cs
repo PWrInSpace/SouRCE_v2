@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace backend.Sensors;
+namespace backend.Sensors.Domain;
 
 public readonly record struct BitRange
 {
