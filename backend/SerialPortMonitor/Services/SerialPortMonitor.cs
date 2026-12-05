@@ -1,4 +1,3 @@
-using System.Buffers;
 using System.IO.Ports;
 using System.Threading.Channels;
 using backend.SerialPortMonitor.Configuration;
@@ -18,29 +17,26 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
     private readonly Lock _writeLock = new();
 
     private CancellationTokenSource? _readCts;
-    private Task? _readLoopTask;
+    private Task? _readTask;
     private long _droppedBytesCount;
     private bool _disposed;
 
     public string PortName { get; }
-    public ChannelReader<byte> DataReader => _messageChannel.Reader;
+    public ChannelReader<byte> MessageChannel => _messageChannel.Reader;
     public bool IsOpen => !_disposed && _serialPort.IsOpen;
 
-    public SerialPortMonitor(
-        string portName,
-        SerialPortSettings settings,
-        ILogger<SerialPortMonitor> logger)
+    public SerialPortMonitor(string portName, SerialPortOptions options, ILogger<SerialPortMonitor> logger)
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(portName);
-        ArgumentNullException.ThrowIfNull(settings);
+        ArgumentNullException.ThrowIfNull(options);
         ArgumentNullException.ThrowIfNull(logger);
-        settings.Validate();
+        options.Validate();
 
         PortName = portName.Trim();
         _logger = logger;
-        _readBufferSize = settings.ReadBufferSize;
+        _readBufferSize = options.ReadBufferSize;
 
-        BoundedChannelOptions channelOptions = new(settings.ChannelCapacity)
+        BoundedChannelOptions channelOptions = new(options.ChannelCapacity)
         {
             SingleWriter = true,
             SingleReader = false,
@@ -48,12 +44,9 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
         };
         _messageChannel = Channel.CreateBounded<byte>(channelOptions, OnChannelItemDropped);
 
-        _serialPort = new SerialPort(PortName, settings.BaudRate, settings.Parity, settings.DataBits, settings.StopBits)
+        _serialPort = new SerialPort(PortName, options.BaudRate)
         {
-            Handshake = settings.Handshake,
-            DtrEnable = settings.DtrEnable,
-            RtsEnable = settings.RtsEnable,
-            WriteTimeout = settings.WriteTimeoutMs
+            WriteTimeout = options.WriteTimeoutMs
         };
         _serialPort.ErrorReceived += OnErrorReceived;
     }
@@ -72,15 +65,15 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
 
             _serialPort.Open();
             _readCts = new CancellationTokenSource();
-            _readLoopTask = Task.Run(() => ReadLoopAsync(_readCts.Token));
+            _readTask = Task.Run(() => ReadLoopAsync(_readCts.Token));
             LogPortOpened(PortName, _serialPort.BaudRate);
         }
     }
 
     public void Close()
     {
-        CancellationTokenSource? ctsToCancel;
-        Task? loopTask;
+        CancellationTokenSource? cts;
+        Task? task;
 
         lock (_lifecycleLock)
         {
@@ -89,17 +82,17 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
                 return;
             }
 
-            ctsToCancel = _readCts;
-            loopTask = _readLoopTask;
+            cts = _readCts;
+            task = _readTask;
             _readCts = null;
-            _readLoopTask = null;
+            _readTask = null;
 
-            ctsToCancel?.Cancel();
+            cts?.Cancel();
             _serialPort.Close();
             LogPortClosed(PortName);
         }
 
-        WaitForReadLoopCleanup(loopTask, ctsToCancel);
+        WaitForReadLoopCleanup(task, cts);
     }
 
     public void Write(byte[] message)
@@ -140,9 +133,9 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
 
             _disposed = true;
             ctsToCancel = _readCts;
-            loopTask = _readLoopTask;
+            loopTask = _readTask;
             _readCts = null;
-            _readLoopTask = null;
+            _readTask = null;
 
             _serialPort.ErrorReceived -= OnErrorReceived;
             ctsToCancel?.Cancel();
@@ -162,13 +155,14 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
 
     private async Task ReadLoopAsync(CancellationToken cancellationToken)
     {
-        byte[] buffer = ArrayPool<byte>.Shared.Rent(_readBufferSize);
+        byte[] buffer = new byte[_readBufferSize];
         try
         {
             Stream stream = _serialPort.BaseStream;
             while (!cancellationToken.IsCancellationRequested)
             {
-                int bytesRead = await stream.ReadAsync(buffer.AsMemory(0, _readBufferSize), cancellationToken)
+                int bytesRead = await stream
+                    .ReadAsync(buffer, cancellationToken)
                     .ConfigureAwait(false);
 
                 if (bytesRead == 0)
@@ -184,7 +178,6 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
         }
         catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
         {
-            // Normalne zamknięcie portu
         }
         catch (Exception ex) when (ex is IOException or InvalidOperationException or ObjectDisposedException)
         {
@@ -194,13 +187,9 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
                 _messageChannel.Writer.TryComplete(ex);
             }
         }
-        finally
-        {
-            ArrayPool<byte>.Shared.Return(buffer);
-        }
     }
 
-    private void WaitForReadLoopCleanup(Task? loopTask, CancellationTokenSource? cts)
+    private static void WaitForReadLoopCleanup(Task? loopTask, CancellationTokenSource? cts)
     {
         try
         {
@@ -208,7 +197,6 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
         }
         catch (AggregateException)
         {
-            // Błędy odczytu zostały już zalogowane w ReadLoopAsync
         }
         finally
         {
