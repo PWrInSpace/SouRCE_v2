@@ -1,4 +1,3 @@
-using System.Collections.Concurrent;
 using System.Diagnostics.CodeAnalysis;
 using backend.SerialPortMonitor.Domain;
 
@@ -11,7 +10,7 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
 
     private readonly ISerialPortFactory _factory;
     private readonly ILogger<SerialPortManager> _logger;
-    private readonly ConcurrentDictionary<string, IDataProvider<byte, byte[]>> _connections = new(s_portNameComparer);
+    private readonly Dictionary<string, IDataProvider<byte, byte[]>> _connections = new(s_portNameComparer);
     private readonly Lock _syncLock = new();
     private bool _disposed;
 
@@ -26,14 +25,21 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
 
     public IReadOnlyList<string> GetAvailablePorts()
     {
-        ObjectDisposedException.ThrowIf(_disposed, this);
+        lock (_syncLock)
+        {
+            ObjectDisposedException.ThrowIf(_disposed, this);
+        }
+
         return _factory.GetAvailablePorts();
     }
 
     public IReadOnlyList<string> GetUsedPorts()
     {
-        ObjectDisposedException.ThrowIf(_disposed, this);
-        return _connections.Keys.ToArray();
+        lock (_syncLock)
+        {
+            ObjectDisposedException.ThrowIf(_disposed, this);
+            return _connections.Keys.ToArray();
+        }
     }
 
     public IDataProvider<byte, byte[]> Connect(string portName)
@@ -81,7 +87,7 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
         {
             ObjectDisposedException.ThrowIf(_disposed, this);
 
-            if (!_connections.TryRemove(normalizedPortName, out provider))
+            if (!_connections.Remove(normalizedPortName, out provider))
             {
                 return false;
             }
@@ -112,15 +118,18 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
 
     public bool TryGetConnection(string portName, [NotNullWhen(true)] out IDataProvider<byte, byte[]>? connection)
     {
-        ObjectDisposedException.ThrowIf(_disposed, this);
-
-        if (string.IsNullOrWhiteSpace(portName))
+        lock (_syncLock)
         {
-            connection = null;
-            return false;
-        }
+            ObjectDisposedException.ThrowIf(_disposed, this);
 
-        return _connections.TryGetValue(portName.Trim(), out connection);
+            if (string.IsNullOrWhiteSpace(portName))
+            {
+                connection = null;
+                return false;
+            }
+
+            return _connections.TryGetValue(portName.Trim(), out connection);
+        }
     }
 
     public void Dispose()
