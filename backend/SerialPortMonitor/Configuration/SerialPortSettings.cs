@@ -1,6 +1,6 @@
 using System.IO.Ports;
 
-namespace backend.SerialPortManager.Configuration;
+namespace backend.SerialPortMonitor.Configuration;
 
 public record SerialPortSettings
 {
