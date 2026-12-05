@@ -4,7 +4,7 @@ namespace backend.SerialPortMonitor.Domain;
 
 public interface IDataProvider<TReceive, in TSend> : IDisposable
 {
-    ChannelReader<TReceive> DataReader { get; }
+    ChannelReader<TReceive> MessageChannel { get; }
     bool IsOpen { get; }
 
     void Open();

@@ -6,5 +6,5 @@ namespace backend.SerialPortMonitor.Services;
 public interface ISerialPortFactory
 {
     IReadOnlyList<string> GetAvailablePorts();
-    IDataProvider<byte, byte[]> Create(string portName, SerialPortSettings settings);
+    IDataProvider<byte, byte[]> Create(string portName);
 }
