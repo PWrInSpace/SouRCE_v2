@@ -5,7 +5,8 @@ namespace backend.Sensors;
 
 public static class SensorServiceCollectionExtensions
 {
-    public static IServiceCollection AddSensorsInfrastructure(this IServiceCollection services,
+    public static IServiceCollection AddSensorsInfrastructure(
+        this IServiceCollection services,
         IConfiguration configuration)
     {
         services.Configure<SensorOptions>(configuration.GetSection(SensorOptions.SectionName));
