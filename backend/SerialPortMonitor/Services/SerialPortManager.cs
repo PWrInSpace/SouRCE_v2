@@ -1,35 +1,26 @@
 using System.Collections.Concurrent;
 using System.Diagnostics.CodeAnalysis;
-using backend.SerialPortMonitor.Configuration;
 using backend.SerialPortMonitor.Domain;
-using Microsoft.Extensions.Options;
 
 namespace backend.SerialPortMonitor.Services;
 
 public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
 {
-    private static readonly StringComparer SPortNameComparer =
+    private static readonly StringComparer s_portNameComparer =
         OperatingSystem.IsWindows() ? StringComparer.OrdinalIgnoreCase : StringComparer.Ordinal;
 
     private readonly ISerialPortFactory _factory;
-    private readonly SerialPortSettings _defaultSettings;
     private readonly ILogger<SerialPortManager> _logger;
-    private readonly ConcurrentDictionary<string, IDataProvider<byte, byte[]>> _connections = new(SPortNameComparer);
+    private readonly ConcurrentDictionary<string, IDataProvider<byte, byte[]>> _connections = new(s_portNameComparer);
     private readonly Lock _syncLock = new();
     private bool _disposed;
 
-    public SerialPortManager(
-        ISerialPortFactory factory,
-        IOptions<SerialPortOptions> options,
-        ILogger<SerialPortManager> logger)
+    public SerialPortManager(ISerialPortFactory factory, ILogger<SerialPortManager> logger)
     {
         ArgumentNullException.ThrowIfNull(factory);
-        ArgumentNullException.ThrowIfNull(options);
         ArgumentNullException.ThrowIfNull(logger);
 
         _factory = factory;
-        _defaultSettings = options.Value.DefaultSettings;
-        _defaultSettings.Validate();
         _logger = logger;
     }
 
@@ -45,13 +36,11 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
         return _connections.Keys.ToArray();
     }
 
-    public IDataProvider<byte, byte[]> Connect(string portName, SerialPortSettings? settings = null)
+    public IDataProvider<byte, byte[]> Connect(string portName)
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(portName);
 
         string normalizedPortName = portName.Trim();
-        SerialPortSettings effectiveSettings = settings ?? _defaultSettings;
-        effectiveSettings.Validate();
 
         lock (_syncLock)
         {
@@ -63,7 +52,7 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
                 throw new InvalidOperationException($"Serial port '{normalizedPortName}' is already connected.");
             }
 
-            IDataProvider<byte, byte[]> provider = _factory.Create(normalizedPortName, effectiveSettings);
+            IDataProvider<byte, byte[]> provider = _factory.Create(normalizedPortName);
             try
             {
                 provider.Open();
@@ -76,7 +65,7 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
             }
 
             _connections[normalizedPortName] = provider;
-            LogPortConnected(normalizedPortName, effectiveSettings.BaudRate);
+            LogPortConnected(normalizedPortName);
             return provider;
         }
     }
@@ -168,8 +157,8 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
         }
     }
 
-    [LoggerMessage(LogLevel.Information, "Connected to serial port {PortName} at {BaudRate} bps.")]
-    partial void LogPortConnected(string portName, int baudRate);
+    [LoggerMessage(LogLevel.Information, "Connected to serial port {PortName}.")]
+    partial void LogPortConnected(string portName);
 
     [LoggerMessage(LogLevel.Warning, "Serial port {PortName} is already connected.")]
     partial void LogPortAlreadyConnected(string portName);
