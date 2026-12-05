@@ -1,19 +1,14 @@
-using backend.Extensions;
 using backend.Sensors;
+using backend.Sensors.Services;
 
-var builder = WebApplication.CreateBuilder(args);
+WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddOpenApi();
-
-builder.Configuration.AddJsonFile("SensorConfig.json", optional: false, reloadOnChange: true);
-
 builder.Services.AddSensorsInfrastructure(builder.Configuration);
 
-var app = builder.Build();
+WebApplication app = builder.Build();
 
-// LOG SENSORÓW
-app.LogSensorDebug();
-// -------------------------------------
+_ = app.Services.GetRequiredService<ISensorRegistry>();
 
 if (app.Environment.IsDevelopment())
 {

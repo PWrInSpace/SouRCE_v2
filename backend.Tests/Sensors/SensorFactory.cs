@@ -12,7 +12,7 @@ public class SensorFactoryTests
     {
         // Arrange
         var factory = new SensorFactory();
-        var dto = new SensorDTO(); // Pusty DTO, brak Sensors i SensorsKeys
+        var dto = new SensorDto(); // Pusty DTO, brak Sensors i SensorsKeys
 
         // Act
         var sensor = factory.Build("uptime_ms", dto);
@@ -27,7 +27,7 @@ public class SensorFactoryTests
     {
         // Arrange
         var factory = new SensorFactory();
-        var dto = new SensorDTO
+        var dto = new SensorDto
         {
             SensorsKeys = new List<string> { "axis_x", "axis_y" }
         };
@@ -49,11 +49,11 @@ public class SensorFactoryTests
     {
         // Arrange
         var factory = new SensorFactory();
-        var dto = new SensorDTO
+        var dto = new SensorDto
         {
-            Sensors = new List<SensorDTO>
+            Sensors = new List<SensorDto>
             {
-                new SensorDTO { Range = "0-3" } // Oczekujemy 4 pustych sensorów: Bit_0 do Bit_3
+                new SensorDto { Range = "0-3" } // Oczekujemy 4 pustych sensorów: Bit_0 do Bit_3
             }
         };
 
@@ -74,11 +74,11 @@ public class SensorFactoryTests
     {
         // Arrange
         var factory = new SensorFactory();
-        var dto = new SensorDTO
+        var dto = new SensorDto
         {
-            Sensors = new List<SensorDTO>
+            Sensors = new List<SensorDto>
             {
-                new SensorDTO { Name = "N2_PRESSURE", Range = "16-18" } // Oczekujemy 3 sensorów (16, 17, 18)
+                new SensorDto { Name = "N2_PRESSURE", Range = "16-18" } // Oczekujemy 3 sensorów (16, 17, 18)
             }
         };
 
