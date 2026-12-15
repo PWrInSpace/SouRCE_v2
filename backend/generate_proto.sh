@@ -1,1 +1,1 @@
-﻿protoc -I=Protobuf --csharp_out=Protobuf Protobuf/frames.proto
+﻿protoc -I=proto --csharp_out=backend/Protobuf/Generated proto/frames.proto

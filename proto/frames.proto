@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package lora;
 
-option csharp_namespace = "Protobuf.Lora.Frames";
+option csharp_namespace = "backend.Protobuf.Generated";
 
 message MCBFrame {
   // === MCB ===

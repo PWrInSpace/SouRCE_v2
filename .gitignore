@@ -44,10 +44,12 @@ playwright-report/
 
 # User-specific files
 *.rsuser
-*.suo
 *.user
 *.userosscache
-*.sln.docstates
+docs
+.agents
+skills-lock.json
+AGENTS.md
 
 # NuGet Packages
 *.nupkg
@@ -59,7 +61,6 @@ project.assets.json
 _ReSharper*/
 *.[Rr]e[Ss]harper
 *.DotSettings.user
-.idea/
 riderModule.iml
 
 # Opcjonalne ignorowanie lokalnych konfiguracji (np. hasła do DB)

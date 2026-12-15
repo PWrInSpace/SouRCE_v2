@@ -9,7 +9,7 @@ using pb = global::Google.Protobuf;
 using pbc = global::Google.Protobuf.Collections;
 using pbr = global::Google.Protobuf.Reflection;
 using scg = global::System.Collections.Generic;
-namespace Protobuf.Lora.Frames {
+namespace backend.Protobuf.Generated {
 
   /// <summary>Holder for reflection information generated from frames.proto</summary>
   public static partial class FramesReflection {
@@ -24,84 +24,76 @@ namespace Protobuf.Lora.Frames {
     static FramesReflection() {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
-            "CgxmcmFtZXMucHJvdG8SBGxvcmEi1AwKCE1DQkZyYW1lEhYKCW1jYl9zdGF0",
+            "CgxmcmFtZXMucHJvdG8SBGxvcmEipgoKCE1DQkZyYW1lEhYKCW1jYl9zdGF0",
             "ZRgBIAEoDUgAiAEBEhYKCXVwdGltZV9tcxgCIAEoDUgBiAEBEhsKDmZsaWdo",
-            "dF90aW1lX21zGAMgASgRSAKIAQESFQoIbWNiX2JhdHQYBCABKA1IA4gBARIU",
-            "CgdncHNfbGF0GAUgASgCSASIAQESFQoIZ3BzX2xvbmcYBiABKAJIBYgBARIX",
-            "CgpncHNfc2F0X29rGAcgASgISAaIAQESFwoKYWx0aXR1ZGVfbRgIIAEoEUgH",
-            "iAEBEhkKDHZlbG9jaXR5X21fcxgJIAEoEUgIiAEBEhwKD21jYl90ZW1wZXJh",
-            "dHVyZRgKIAEoEUgJiAEBEhUKCGV1bGVyX2ZpGAsgASgCSAqIAQESFgoJZXVs",
-            "ZXJfcHNpGAwgASgCSAuIAQESGAoLZXVsZXJfdGhldGEYDSABKAJIDIgBARIb",
-            "Cg5yZWNvdmVyeV9mbGFncxgOIAEoB0gNiAEBEhoKDXBpdG90X2JhdHRlcnkY",
-            "DyABKA1IDogBARIbCg5waXRvdF9hbHRpdHVkZRgQIAEoEUgPiAEBEhsKDnBp",
-            "dG90X3ZlbG9jaXR5GBEgASgRSBCIAQESHgoRcGl0b3RfdGVtcGVyYXR1cmUY",
-            "EiABKBFIEYgBARIcCg9tYWluX3ZlbnRfZmxhZ3MYEyABKAdIEogBARIfChJu",
-            "Ml92ZW50X2JpdF9kYXRhX2EYFCABKAdIE4gBARIoChtveF92ZW50X2V0aF9t",
-            "YWluX2JpdF9kYXRhX2EYFSABKAdIFIgBARIoChtveF92ZW50X2V0aF9tYWlu",
-            "X2JpdF9kYXRhX2IYFiABKAdIFYgBARIoChtveF92ZW50X2V0aF9tYWluX2Jp",
-            "dF9kYXRhX2MYFyABKAdIFogBARIfChJveF9tYWluX2JpdF9kYXRhX2EYGCAB",
-            "KAdIF4gBARIfChJveF9tYWluX2JpdF9kYXRhX2IYGSABKAdIGIgBARIoChtl",
-            "dGhfdmVudF9uMl9tYWluX2JpdF9kYXRhX2EYGiABKAdIGYgBARIoChtldGhf",
-            "dmVudF9uMl9tYWluX2JpdF9kYXRhX2IYGyABKAdIGogBARIeChFhdXRvX3Zl",
-            "bnRfc2V0dGluZxgcIAEoDUgbiAEBEhwKD3BheWxvYWRfYmF0dGVyeRgdIAEo",
-            "DUgciAEBEiQKF2VzcF9ub3dfY29ubmVjdGVkX2ZsYWdzGB4gASgHSB2IAQES",
-            "HwoSZXNwX25vd193a3VwX2ZsYWdzGB8gASgHSB6IAQESEwoGZXJyb3JzGCAg",
-            "ASgHSB+IAQFCDAoKX21jYl9zdGF0ZUIMCgpfdXB0aW1lX21zQhEKD19mbGln",
-            "aHRfdGltZV9tc0ILCglfbWNiX2JhdHRCCgoIX2dwc19sYXRCCwoJX2dwc19s",
-            "b25nQg0KC19ncHNfc2F0X29rQg0KC19hbHRpdHVkZV9tQg8KDV92ZWxvY2l0",
-            "eV9tX3NCEgoQX21jYl90ZW1wZXJhdHVyZUILCglfZXVsZXJfZmlCDAoKX2V1",
-            "bGVyX3BzaUIOCgxfZXVsZXJfdGhldGFCEQoPX3JlY292ZXJ5X2ZsYWdzQhAK",
-            "Dl9waXRvdF9iYXR0ZXJ5QhEKD19waXRvdF9hbHRpdHVkZUIRCg9fcGl0b3Rf",
-            "dmVsb2NpdHlCFAoSX3BpdG90X3RlbXBlcmF0dXJlQhIKEF9tYWluX3ZlbnRf",
-            "ZmxhZ3NCFQoTX24yX3ZlbnRfYml0X2RhdGFfYUIeChxfb3hfdmVudF9ldGhf",
-            "bWFpbl9iaXRfZGF0YV9hQh4KHF9veF92ZW50X2V0aF9tYWluX2JpdF9kYXRh",
-            "X2JCHgocX294X3ZlbnRfZXRoX21haW5fYml0X2RhdGFfY0IVChNfb3hfbWFp",
-            "bl9iaXRfZGF0YV9hQhUKE19veF9tYWluX2JpdF9kYXRhX2JCHgocX2V0aF92",
-            "ZW50X24yX21haW5fYml0X2RhdGFfYUIeChxfZXRoX3ZlbnRfbjJfbWFpbl9i",
-            "aXRfZGF0YV9iQhQKEl9hdXRvX3ZlbnRfc2V0dGluZ0ISChBfcGF5bG9hZF9i",
-            "YXR0ZXJ5QhoKGF9lc3Bfbm93X2Nvbm5lY3RlZF9mbGFnc0IVChNfZXNwX25v",
-            "d193a3VwX2ZsYWdzQgkKB19lcnJvcnMi8AYKClRhbndhRnJhbWUSGgoNdGFu",
-            "d2FfYmF0dGVyeRgBIAEoB0gAiAEBEhgKC3RhbndhX3N0YXRlGAIgASgNSAGI",
-            "AQESGAoLdGFud2FfZmxhZ3MYAyABKAdIAogBARIZCgx0YW53YV90aHJ1c3QY",
-            "BCABKBFIA4gBARIeChF0YW53YV90YW5rX3dlaWdodBgFIAEoDUgEiAEBEiUK",
-            "GHRhbndhX3RlbXBfcG9zdF9uMm9fZmlsbBgGIAEoEUgFiAEBEiQKF3Rhbndh",
-            "X3RlbXBfZmlsbGluZ193YWxsGAcgASgRSAaIAQESJQoYdGFud2FfcG9zdF9m",
-            "aWxsX24yb19wcmVzGAggASgNSAeIAQESIgoVdGFud2FfY3V0b2ZmX24yb19w",
-            "cmVzGAkgASgNSAiIAQESIQoUdGFud2FfZHJvaWRfbjJvX3ByZXMYCiABKA1I",
-            "CYgBARIiChV0YW53YV9wcmVfcmVnX24yX3ByZXMYCyABKA1ICogBARIjChZ0",
-            "YW53YV9wb3N0X3JlZ19uMl9wcmVzGAwgASgNSAuIAQESJAoXdGFud2FfcG9z",
-            "dF9maWxsX24yX3ByZXMYDSABKA1IDIgBARIgChN0YW53YV9kcm9pZF9uMl9w",
-            "cmVzGA4gASgNSA2IAQESJAoXdGFud2FfY29tYl9jaGFtYmVyX3ByZXMYDyAB",
-            "KA1IDogBAUIQCg5fdGFud2FfYmF0dGVyeUIOCgxfdGFud2Ffc3RhdGVCDgoM",
-            "X3RhbndhX2ZsYWdzQg8KDV90YW53YV90aHJ1c3RCFAoSX3RhbndhX3Rhbmtf",
-            "d2VpZ2h0QhsKGV90YW53YV90ZW1wX3Bvc3RfbjJvX2ZpbGxCGgoYX3Rhbndh",
-            "X3RlbXBfZmlsbGluZ193YWxsQhsKGV90YW53YV9wb3N0X2ZpbGxfbjJvX3By",
-            "ZXNCGAoWX3RhbndhX2N1dG9mZl9uMm9fcHJlc0IXChVfdGFud2FfZHJvaWRf",
-            "bjJvX3ByZXNCGAoWX3RhbndhX3ByZV9yZWdfbjJfcHJlc0IZChdfdGFud2Ff",
-            "cG9zdF9yZWdfbjJfcHJlc0IaChhfdGFud2FfcG9zdF9maWxsX24yX3ByZXNC",
-            "FgoUX3RhbndhX2Ryb2lkX24yX3ByZXNCGgoYX3RhbndhX2NvbWJfY2hhbWJl",
-            "cl9wcmVzIqABCghBcHBGcmFtZRIYCgtsb3JhX2Rldl9pZBgBIAEoDUgAiAEB",
-            "EhcKCnN5c19kZXZfaWQYAiABKA1IAYgBARIUCgdjb21tYW5kGAMgASgNSAKI",
-            "AQESFAoHcGF5bG9hZBgEIAEoBUgDiAEBQg4KDF9sb3JhX2Rldl9pZEINCgtf",
-            "c3lzX2Rldl9pZEIKCghfY29tbWFuZEIKCghfcGF5bG9hZCKHAQoJTG9SYUZy",
-            "YW1lEiMKCW1jYl9mcmFtZRgBIAEoCzIOLmxvcmEuTUNCRnJhbWVIABInCgt0",
-            "YW53YV9mcmFtZRgCIAEoCzIQLmxvcmEuVGFud2FGcmFtZUgAEiMKCWFwcF9m",
-            "cmFtZRgDIAEoCzIOLmxvcmEuQXBwRnJhbWVIAEIHCgVmcmFtZUIXqgIUUHJv",
-            "dG9idWYuTG9yYS5GcmFtZXNiBnByb3RvMw=="));
+            "dF90aW1lX21zGAMgASgRSAKIAQESGAoLbWNiX2JhdHRlcnkYBCABKA1IA4gB",
+            "ARIUCgdncHNfbGF0GAUgASgCSASIAQESFQoIZ3BzX2xvbmcYBiABKAJIBYgB",
+            "ARIXCgphbHRpdHVkZV9tGAggASgRSAaIAQESGQoMdmVsb2NpdHlfbV9zGAkg",
+            "ASgRSAeIAQESHAoPbWNiX3RlbXBlcmF0dXJlGAogASgRSAiIAQESGwoOcmVj",
+            "b3ZlcnlfZmxhZ3MYDiABKAdICYgBARIaCg1waXRvdF9iYXR0ZXJ5GA8gASgN",
+            "SAqIAQESHgoRcGl0b3RfdGVtcGVyYXR1cmUYEiABKBFIC4gBARIcCg9tYWlu",
+            "X3ZlbnRfZmxhZ3MYEyABKAdIDIgBARIfChJuMl92ZW50X2JpdF9kYXRhX2EY",
+            "FCABKAdIDYgBARIoChtveF92ZW50X2V0aF9tYWluX2JpdF9kYXRhX2EYFSAB",
+            "KAdIDogBARIoChtveF92ZW50X2V0aF9tYWluX2JpdF9kYXRhX2IYFiABKAdI",
+            "D4gBARIoChtveF92ZW50X2V0aF9tYWluX2JpdF9kYXRhX2MYFyABKAdIEIgB",
+            "ARIfChJveF9tYWluX2JpdF9kYXRhX2EYGCABKAdIEYgBARIfChJveF9tYWlu",
+            "X2JpdF9kYXRhX2IYGSABKAdIEogBARIoChtldGhfdmVudF9uMl9tYWluX2Jp",
+            "dF9kYXRhX2EYGiABKAdIE4gBARIoChtldGhfdmVudF9uMl9tYWluX2JpdF9k",
+            "YXRhX2IYGyABKAdIFIgBARIeChFhdXRvX3ZlbnRfc2V0dGluZxgcIAEoDUgV",
+            "iAEBEhwKD3BheWxvYWRfYmF0dGVyeRgdIAEoDUgWiAEBEiQKF2VzcF9ub3df",
+            "Y29ubmVjdGVkX2ZsYWdzGB4gASgHSBeIAQESEwoGZXJyb3JzGCAgASgHSBiI",
+            "AQFCDAoKX21jYl9zdGF0ZUIMCgpfdXB0aW1lX21zQhEKD19mbGlnaHRfdGlt",
+            "ZV9tc0IOCgxfbWNiX2JhdHRlcnlCCgoIX2dwc19sYXRCCwoJX2dwc19sb25n",
+            "Qg0KC19hbHRpdHVkZV9tQg8KDV92ZWxvY2l0eV9tX3NCEgoQX21jYl90ZW1w",
+            "ZXJhdHVyZUIRCg9fcmVjb3ZlcnlfZmxhZ3NCEAoOX3BpdG90X2JhdHRlcnlC",
+            "FAoSX3BpdG90X3RlbXBlcmF0dXJlQhIKEF9tYWluX3ZlbnRfZmxhZ3NCFQoT",
+            "X24yX3ZlbnRfYml0X2RhdGFfYUIeChxfb3hfdmVudF9ldGhfbWFpbl9iaXRf",
+            "ZGF0YV9hQh4KHF9veF92ZW50X2V0aF9tYWluX2JpdF9kYXRhX2JCHgocX294",
+            "X3ZlbnRfZXRoX21haW5fYml0X2RhdGFfY0IVChNfb3hfbWFpbl9iaXRfZGF0",
+            "YV9hQhUKE19veF9tYWluX2JpdF9kYXRhX2JCHgocX2V0aF92ZW50X24yX21h",
+            "aW5fYml0X2RhdGFfYUIeChxfZXRoX3ZlbnRfbjJfbWFpbl9iaXRfZGF0YV9i",
+            "QhQKEl9hdXRvX3ZlbnRfc2V0dGluZ0ISChBfcGF5bG9hZF9iYXR0ZXJ5QhoK",
+            "GF9lc3Bfbm93X2Nvbm5lY3RlZF9mbGFnc0IJCgdfZXJyb3JzIvAGCgpUYW53",
+            "YUZyYW1lEhoKDXRhbndhX2JhdHRlcnkYASABKAdIAIgBARIYCgt0YW53YV9z",
+            "dGF0ZRgCIAEoDUgBiAEBEhgKC3RhbndhX2ZsYWdzGAMgASgHSAKIAQESGQoM",
+            "dGFud2FfdGhydXN0GAQgASgRSAOIAQESHgoRdGFud2FfdGFua193ZWlnaHQY",
+            "BSABKA1IBIgBARIlChh0YW53YV90ZW1wX3Bvc3RfbjJvX2ZpbGwYBiABKBFI",
+            "BYgBARIkChd0YW53YV90ZW1wX2ZpbGxpbmdfd2FsbBgHIAEoEUgGiAEBEiUK",
+            "GHRhbndhX3Bvc3RfZmlsbF9uMm9fcHJlcxgIIAEoDUgHiAEBEiIKFXRhbndh",
+            "X2N1dG9mZl9uMm9fcHJlcxgJIAEoDUgIiAEBEiEKFHRhbndhX2Ryb2lkX24y",
+            "b19wcmVzGAogASgNSAmIAQESIgoVdGFud2FfcHJlX3JlZ19uMl9wcmVzGAsg",
+            "ASgNSAqIAQESIwoWdGFud2FfcG9zdF9yZWdfbjJfcHJlcxgMIAEoDUgLiAEB",
+            "EiQKF3RhbndhX3Bvc3RfZmlsbF9uMl9wcmVzGA0gASgNSAyIAQESIAoTdGFu",
+            "d2FfZHJvaWRfbjJfcHJlcxgOIAEoDUgNiAEBEiQKF3RhbndhX2NvbWJfY2hh",
+            "bWJlcl9wcmVzGA8gASgNSA6IAQFCEAoOX3RhbndhX2JhdHRlcnlCDgoMX3Rh",
+            "bndhX3N0YXRlQg4KDF90YW53YV9mbGFnc0IPCg1fdGFud2FfdGhydXN0QhQK",
+            "El90YW53YV90YW5rX3dlaWdodEIbChlfdGFud2FfdGVtcF9wb3N0X24yb19m",
+            "aWxsQhoKGF90YW53YV90ZW1wX2ZpbGxpbmdfd2FsbEIbChlfdGFud2FfcG9z",
+            "dF9maWxsX24yb19wcmVzQhgKFl90YW53YV9jdXRvZmZfbjJvX3ByZXNCFwoV",
+            "X3RhbndhX2Ryb2lkX24yb19wcmVzQhgKFl90YW53YV9wcmVfcmVnX24yX3By",
+            "ZXNCGQoXX3RhbndhX3Bvc3RfcmVnX24yX3ByZXNCGgoYX3RhbndhX3Bvc3Rf",
+            "ZmlsbF9uMl9wcmVzQhYKFF90YW53YV9kcm9pZF9uMl9wcmVzQhoKGF90YW53",
+            "YV9jb21iX2NoYW1iZXJfcHJlcyKgAQoIQXBwRnJhbWUSGAoLbG9yYV9kZXZf",
+            "aWQYASABKA1IAIgBARIXCgpzeXNfZGV2X2lkGAIgASgNSAGIAQESFAoHY29t",
+            "bWFuZBgDIAEoDUgCiAEBEhQKB3BheWxvYWQYBCABKAVIA4gBAUIOCgxfbG9y",
+            "YV9kZXZfaWRCDQoLX3N5c19kZXZfaWRCCgoIX2NvbW1hbmRCCgoIX3BheWxv",
+            "YWQihwEKCUxvUmFGcmFtZRIjCgltY2JfZnJhbWUYASABKAsyDi5sb3JhLk1D",
+            "QkZyYW1lSAASJwoLdGFud2FfZnJhbWUYAiABKAsyEC5sb3JhLlRhbndhRnJh",
+            "bWVIABIjCglhcHBfZnJhbWUYAyABKAsyDi5sb3JhLkFwcEZyYW1lSABCBwoF",
+            "ZnJhbWVCHaoCGmJhY2tlbmQuUHJvdG9idWYuR2VuZXJhdGVkYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Protobuf.Lora.Frames.MCBFrame), global::Protobuf.Lora.Frames.MCBFrame.Parser, new[]{ "McbState", "UptimeMs", "FlightTimeMs", "McbBatt", "GpsLat", "GpsLong", "GpsSatOk", "AltitudeM", "VelocityMS", "McbTemperature", "EulerFi", "EulerPsi", "EulerTheta", "RecoveryFlags", "PitotBattery", "PitotAltitude", "PitotVelocity", "PitotTemperature", "MainVentFlags", "N2VentBitDataA", "OxVentEthMainBitDataA", "OxVentEthMainBitDataB", "OxVentEthMainBitDataC", "OxMainBitDataA", "OxMainBitDataB", "EthVentN2MainBitDataA", "EthVentN2MainBitDataB", "AutoVentSetting", "PayloadBattery", "EspNowConnectedFlags", "EspNowWkupFlags", "Errors" }, new[]{ "McbState", "UptimeMs", "FlightTimeMs", "McbBatt", "GpsLat", "GpsLong", "GpsSatOk", "AltitudeM", "VelocityMS", "McbTemperature", "EulerFi", "EulerPsi", "EulerTheta", "RecoveryFlags", "PitotBattery", "PitotAltitude", "PitotVelocity", "PitotTemperature", "MainVentFlags", "N2VentBitDataA", "OxVentEthMainBitDataA", "OxVentEthMainBitDataB", "OxVentEthMainBitDataC", "OxMainBitDataA", "OxMainBitDataB", "EthVentN2MainBitDataA", "EthVentN2MainBitDataB", "AutoVentSetting", "PayloadBattery", "EspNowConnectedFlags", "EspNowWkupFlags", "Errors" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Protobuf.Lora.Frames.TanwaFrame), global::Protobuf.Lora.Frames.TanwaFrame.Parser, new[]{ "TanwaBattery", "TanwaState", "TanwaFlags", "TanwaThrust", "TanwaTankWeight", "TanwaTempPostN2OFill", "TanwaTempFillingWall", "TanwaPostFillN2OPres", "TanwaCutoffN2OPres", "TanwaDroidN2OPres", "TanwaPreRegN2Pres", "TanwaPostRegN2Pres", "TanwaPostFillN2Pres", "TanwaDroidN2Pres", "TanwaCombChamberPres" }, new[]{ "TanwaBattery", "TanwaState", "TanwaFlags", "TanwaThrust", "TanwaTankWeight", "TanwaTempPostN2OFill", "TanwaTempFillingWall", "TanwaPostFillN2OPres", "TanwaCutoffN2OPres", "TanwaDroidN2OPres", "TanwaPreRegN2Pres", "TanwaPostRegN2Pres", "TanwaPostFillN2Pres", "TanwaDroidN2Pres", "TanwaCombChamberPres" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Protobuf.Lora.Frames.AppFrame), global::Protobuf.Lora.Frames.AppFrame.Parser, new[]{ "LoraDevId", "SysDevId", "Command", "Payload" }, new[]{ "LoraDevId", "SysDevId", "Command", "Payload" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Protobuf.Lora.Frames.LoRaFrame), global::Protobuf.Lora.Frames.LoRaFrame.Parser, new[]{ "McbFrame", "TanwaFrame", "AppFrame" }, new[]{ "Frame" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::backend.Protobuf.Generated.MCBFrame), global::backend.Protobuf.Generated.MCBFrame.Parser, new[]{ "McbState", "UptimeMs", "FlightTimeMs", "McbBattery", "GpsLat", "GpsLong", "AltitudeM", "VelocityMS", "McbTemperature", "RecoveryFlags", "PitotBattery", "PitotTemperature", "MainVentFlags", "N2VentBitDataA", "OxVentEthMainBitDataA", "OxVentEthMainBitDataB", "OxVentEthMainBitDataC", "OxMainBitDataA", "OxMainBitDataB", "EthVentN2MainBitDataA", "EthVentN2MainBitDataB", "AutoVentSetting", "PayloadBattery", "EspNowConnectedFlags", "Errors" }, new[]{ "McbState", "UptimeMs", "FlightTimeMs", "McbBattery", "GpsLat", "GpsLong", "AltitudeM", "VelocityMS", "McbTemperature", "RecoveryFlags", "PitotBattery", "PitotTemperature", "MainVentFlags", "N2VentBitDataA", "OxVentEthMainBitDataA", "OxVentEthMainBitDataB", "OxVentEthMainBitDataC", "OxMainBitDataA", "OxMainBitDataB", "EthVentN2MainBitDataA", "EthVentN2MainBitDataB", "AutoVentSetting", "PayloadBattery", "EspNowConnectedFlags", "Errors" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::backend.Protobuf.Generated.TanwaFrame), global::backend.Protobuf.Generated.TanwaFrame.Parser, new[]{ "TanwaBattery", "TanwaState", "TanwaFlags", "TanwaThrust", "TanwaTankWeight", "TanwaTempPostN2OFill", "TanwaTempFillingWall", "TanwaPostFillN2OPres", "TanwaCutoffN2OPres", "TanwaDroidN2OPres", "TanwaPreRegN2Pres", "TanwaPostRegN2Pres", "TanwaPostFillN2Pres", "TanwaDroidN2Pres", "TanwaCombChamberPres" }, new[]{ "TanwaBattery", "TanwaState", "TanwaFlags", "TanwaThrust", "TanwaTankWeight", "TanwaTempPostN2OFill", "TanwaTempFillingWall", "TanwaPostFillN2OPres", "TanwaCutoffN2OPres", "TanwaDroidN2OPres", "TanwaPreRegN2Pres", "TanwaPostRegN2Pres", "TanwaPostFillN2Pres", "TanwaDroidN2Pres", "TanwaCombChamberPres" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::backend.Protobuf.Generated.AppFrame), global::backend.Protobuf.Generated.AppFrame.Parser, new[]{ "LoraDevId", "SysDevId", "Command", "Payload" }, new[]{ "LoraDevId", "SysDevId", "Command", "Payload" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::backend.Protobuf.Generated.LoRaFrame), global::backend.Protobuf.Generated.LoRaFrame.Parser, new[]{ "McbFrame", "TanwaFrame", "AppFrame" }, new[]{ "Frame" }, null, null, null)
           }));
     }
     #endregion
 
   }
   #region Messages
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class MCBFrame : pb::IMessage<MCBFrame>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -117,7 +109,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Protobuf.Lora.Frames.FramesReflection.Descriptor.MessageTypes[0]; }
+      get { return global::backend.Protobuf.Generated.FramesReflection.Descriptor.MessageTypes[0]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -141,20 +133,14 @@ namespace Protobuf.Lora.Frames {
       mcbState_ = other.mcbState_;
       uptimeMs_ = other.uptimeMs_;
       flightTimeMs_ = other.flightTimeMs_;
-      mcbBatt_ = other.mcbBatt_;
+      mcbBattery_ = other.mcbBattery_;
       gpsLat_ = other.gpsLat_;
       gpsLong_ = other.gpsLong_;
-      gpsSatOk_ = other.gpsSatOk_;
       altitudeM_ = other.altitudeM_;
       velocityMS_ = other.velocityMS_;
       mcbTemperature_ = other.mcbTemperature_;
-      eulerFi_ = other.eulerFi_;
-      eulerPsi_ = other.eulerPsi_;
-      eulerTheta_ = other.eulerTheta_;
       recoveryFlags_ = other.recoveryFlags_;
       pitotBattery_ = other.pitotBattery_;
-      pitotAltitude_ = other.pitotAltitude_;
-      pitotVelocity_ = other.pitotVelocity_;
       pitotTemperature_ = other.pitotTemperature_;
       mainVentFlags_ = other.mainVentFlags_;
       n2VentBitDataA_ = other.n2VentBitDataA_;
@@ -168,7 +154,6 @@ namespace Protobuf.Lora.Frames {
       autoVentSetting_ = other.autoVentSetting_;
       payloadBattery_ = other.payloadBattery_;
       espNowConnectedFlags_ = other.espNowConnectedFlags_;
-      espNowWkupFlags_ = other.espNowWkupFlags_;
       errors_ = other.errors_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -181,8 +166,6 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "mcb_state" field.</summary>
     public const int McbStateFieldNumber = 1;
-    private readonly static uint McbStateDefaultValue = 0;
-
     private uint mcbState_;
     /// <summary>
     /// === MCB ===
@@ -190,7 +173,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint McbState {
-      get { if ((_hasBits0 & 1) != 0) { return mcbState_; } else { return McbStateDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return mcbState_; } else { return 0; } }
       set {
         _hasBits0 |= 1;
         mcbState_ = value;
@@ -211,13 +194,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "uptime_ms" field.</summary>
     public const int UptimeMsFieldNumber = 2;
-    private readonly static uint UptimeMsDefaultValue = 0;
-
     private uint uptimeMs_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint UptimeMs {
-      get { if ((_hasBits0 & 2) != 0) { return uptimeMs_; } else { return UptimeMsDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return uptimeMs_; } else { return 0; } }
       set {
         _hasBits0 |= 2;
         uptimeMs_ = value;
@@ -238,13 +219,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "flight_time_ms" field.</summary>
     public const int FlightTimeMsFieldNumber = 3;
-    private readonly static int FlightTimeMsDefaultValue = 0;
-
     private int flightTimeMs_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int FlightTimeMs {
-      get { if ((_hasBits0 & 4) != 0) { return flightTimeMs_; } else { return FlightTimeMsDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return flightTimeMs_; } else { return 0; } }
       set {
         _hasBits0 |= 4;
         flightTimeMs_ = value;
@@ -263,42 +242,38 @@ namespace Protobuf.Lora.Frames {
       _hasBits0 &= ~4;
     }
 
-    /// <summary>Field number for the "mcb_batt" field.</summary>
-    public const int McbBattFieldNumber = 4;
-    private readonly static uint McbBattDefaultValue = 0;
-
-    private uint mcbBatt_;
+    /// <summary>Field number for the "mcb_battery" field.</summary>
+    public const int McbBatteryFieldNumber = 4;
+    private uint mcbBattery_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public uint McbBatt {
-      get { if ((_hasBits0 & 8) != 0) { return mcbBatt_; } else { return McbBattDefaultValue; } }
+    public uint McbBattery {
+      get { if ((_hasBits0 & 8) != 0) { return mcbBattery_; } else { return 0; } }
       set {
         _hasBits0 |= 8;
-        mcbBatt_ = value;
+        mcbBattery_ = value;
       }
     }
-    /// <summary>Gets whether the "mcb_batt" field is set</summary>
+    /// <summary>Gets whether the "mcb_battery" field is set</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasMcbBatt {
+    public bool HasMcbBattery {
       get { return (_hasBits0 & 8) != 0; }
     }
-    /// <summary>Clears the value of the "mcb_batt" field</summary>
+    /// <summary>Clears the value of the "mcb_battery" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearMcbBatt() {
+    public void ClearMcbBattery() {
       _hasBits0 &= ~8;
     }
 
     /// <summary>Field number for the "gps_lat" field.</summary>
     public const int GpsLatFieldNumber = 5;
-    private readonly static float GpsLatDefaultValue = 0F;
-
     private float gpsLat_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public float GpsLat {
-      get { if ((_hasBits0 & 16) != 0) { return gpsLat_; } else { return GpsLatDefaultValue; } }
+      get { if ((_hasBits0 & 16) != 0) { return gpsLat_; } else { return 0F; } }
       set {
         _hasBits0 |= 16;
         gpsLat_ = value;
@@ -319,13 +294,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "gps_long" field.</summary>
     public const int GpsLongFieldNumber = 6;
-    private readonly static float GpsLongDefaultValue = 0F;
-
     private float gpsLong_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public float GpsLong {
-      get { if ((_hasBits0 & 32) != 0) { return gpsLong_; } else { return GpsLongDefaultValue; } }
+      get { if ((_hasBits0 & 32) != 0) { return gpsLong_; } else { return 0F; } }
       set {
         _hasBits0 |= 32;
         gpsLong_ = value;
@@ -344,44 +317,15 @@ namespace Protobuf.Lora.Frames {
       _hasBits0 &= ~32;
     }
 
-    /// <summary>Field number for the "gps_sat_ok" field.</summary>
-    public const int GpsSatOkFieldNumber = 7;
-    private readonly static bool GpsSatOkDefaultValue = false;
-
-    private bool gpsSatOk_;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool GpsSatOk {
-      get { if ((_hasBits0 & 64) != 0) { return gpsSatOk_; } else { return GpsSatOkDefaultValue; } }
-      set {
-        _hasBits0 |= 64;
-        gpsSatOk_ = value;
-      }
-    }
-    /// <summary>Gets whether the "gps_sat_ok" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasGpsSatOk {
-      get { return (_hasBits0 & 64) != 0; }
-    }
-    /// <summary>Clears the value of the "gps_sat_ok" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearGpsSatOk() {
-      _hasBits0 &= ~64;
-    }
-
     /// <summary>Field number for the "altitude_m" field.</summary>
     public const int AltitudeMFieldNumber = 8;
-    private readonly static int AltitudeMDefaultValue = 0;
-
     private int altitudeM_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int AltitudeM {
-      get { if ((_hasBits0 & 128) != 0) { return altitudeM_; } else { return AltitudeMDefaultValue; } }
+      get { if ((_hasBits0 & 64) != 0) { return altitudeM_; } else { return 0; } }
       set {
-        _hasBits0 |= 128;
+        _hasBits0 |= 64;
         altitudeM_ = value;
       }
     }
@@ -389,26 +333,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasAltitudeM {
-      get { return (_hasBits0 & 128) != 0; }
+      get { return (_hasBits0 & 64) != 0; }
     }
     /// <summary>Clears the value of the "altitude_m" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearAltitudeM() {
-      _hasBits0 &= ~128;
+      _hasBits0 &= ~64;
     }
 
     /// <summary>Field number for the "velocity_m_s" field.</summary>
     public const int VelocityMSFieldNumber = 9;
-    private readonly static int VelocityMSDefaultValue = 0;
-
     private int velocityMS_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int VelocityMS {
-      get { if ((_hasBits0 & 256) != 0) { return velocityMS_; } else { return VelocityMSDefaultValue; } }
+      get { if ((_hasBits0 & 128) != 0) { return velocityMS_; } else { return 0; } }
       set {
-        _hasBits0 |= 256;
+        _hasBits0 |= 128;
         velocityMS_ = value;
       }
     }
@@ -416,26 +358,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasVelocityMS {
-      get { return (_hasBits0 & 256) != 0; }
+      get { return (_hasBits0 & 128) != 0; }
     }
     /// <summary>Clears the value of the "velocity_m_s" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearVelocityMS() {
-      _hasBits0 &= ~256;
+      _hasBits0 &= ~128;
     }
 
     /// <summary>Field number for the "mcb_temperature" field.</summary>
     public const int McbTemperatureFieldNumber = 10;
-    private readonly static int McbTemperatureDefaultValue = 0;
-
     private int mcbTemperature_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int McbTemperature {
-      get { if ((_hasBits0 & 512) != 0) { return mcbTemperature_; } else { return McbTemperatureDefaultValue; } }
+      get { if ((_hasBits0 & 256) != 0) { return mcbTemperature_; } else { return 0; } }
       set {
-        _hasBits0 |= 512;
+        _hasBits0 |= 256;
         mcbTemperature_ = value;
       }
     }
@@ -443,100 +383,17 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasMcbTemperature {
-      get { return (_hasBits0 & 512) != 0; }
+      get { return (_hasBits0 & 256) != 0; }
     }
     /// <summary>Clears the value of the "mcb_temperature" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearMcbTemperature() {
-      _hasBits0 &= ~512;
-    }
-
-    /// <summary>Field number for the "euler_fi" field.</summary>
-    public const int EulerFiFieldNumber = 11;
-    private readonly static float EulerFiDefaultValue = 0F;
-
-    private float eulerFi_;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float EulerFi {
-      get { if ((_hasBits0 & 1024) != 0) { return eulerFi_; } else { return EulerFiDefaultValue; } }
-      set {
-        _hasBits0 |= 1024;
-        eulerFi_ = value;
-      }
-    }
-    /// <summary>Gets whether the "euler_fi" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasEulerFi {
-      get { return (_hasBits0 & 1024) != 0; }
-    }
-    /// <summary>Clears the value of the "euler_fi" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearEulerFi() {
-      _hasBits0 &= ~1024;
-    }
-
-    /// <summary>Field number for the "euler_psi" field.</summary>
-    public const int EulerPsiFieldNumber = 12;
-    private readonly static float EulerPsiDefaultValue = 0F;
-
-    private float eulerPsi_;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float EulerPsi {
-      get { if ((_hasBits0 & 2048) != 0) { return eulerPsi_; } else { return EulerPsiDefaultValue; } }
-      set {
-        _hasBits0 |= 2048;
-        eulerPsi_ = value;
-      }
-    }
-    /// <summary>Gets whether the "euler_psi" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasEulerPsi {
-      get { return (_hasBits0 & 2048) != 0; }
-    }
-    /// <summary>Clears the value of the "euler_psi" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearEulerPsi() {
-      _hasBits0 &= ~2048;
-    }
-
-    /// <summary>Field number for the "euler_theta" field.</summary>
-    public const int EulerThetaFieldNumber = 13;
-    private readonly static float EulerThetaDefaultValue = 0F;
-
-    private float eulerTheta_;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public float EulerTheta {
-      get { if ((_hasBits0 & 4096) != 0) { return eulerTheta_; } else { return EulerThetaDefaultValue; } }
-      set {
-        _hasBits0 |= 4096;
-        eulerTheta_ = value;
-      }
-    }
-    /// <summary>Gets whether the "euler_theta" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasEulerTheta {
-      get { return (_hasBits0 & 4096) != 0; }
-    }
-    /// <summary>Clears the value of the "euler_theta" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearEulerTheta() {
-      _hasBits0 &= ~4096;
+      _hasBits0 &= ~256;
     }
 
     /// <summary>Field number for the "recovery_flags" field.</summary>
     public const int RecoveryFlagsFieldNumber = 14;
-    private readonly static uint RecoveryFlagsDefaultValue = 0;
-
     private uint recoveryFlags_;
     /// <summary>
     /// === Recovery bitfield ===
@@ -554,9 +411,9 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint RecoveryFlags {
-      get { if ((_hasBits0 & 8192) != 0) { return recoveryFlags_; } else { return RecoveryFlagsDefaultValue; } }
+      get { if ((_hasBits0 & 512) != 0) { return recoveryFlags_; } else { return 0; } }
       set {
-        _hasBits0 |= 8192;
+        _hasBits0 |= 512;
         recoveryFlags_ = value;
       }
     }
@@ -564,19 +421,17 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasRecoveryFlags {
-      get { return (_hasBits0 & 8192) != 0; }
+      get { return (_hasBits0 & 512) != 0; }
     }
     /// <summary>Clears the value of the "recovery_flags" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearRecoveryFlags() {
-      _hasBits0 &= ~8192;
+      _hasBits0 &= ~512;
     }
 
     /// <summary>Field number for the "pitot_battery" field.</summary>
     public const int PitotBatteryFieldNumber = 15;
-    private readonly static uint PitotBatteryDefaultValue = 0;
-
     private uint pitotBattery_;
     /// <summary>
     /// === Pitot ===
@@ -584,9 +439,9 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint PitotBattery {
-      get { if ((_hasBits0 & 16384) != 0) { return pitotBattery_; } else { return PitotBatteryDefaultValue; } }
+      get { if ((_hasBits0 & 1024) != 0) { return pitotBattery_; } else { return 0; } }
       set {
-        _hasBits0 |= 16384;
+        _hasBits0 |= 1024;
         pitotBattery_ = value;
       }
     }
@@ -594,80 +449,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasPitotBattery {
-      get { return (_hasBits0 & 16384) != 0; }
+      get { return (_hasBits0 & 1024) != 0; }
     }
     /// <summary>Clears the value of the "pitot_battery" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearPitotBattery() {
-      _hasBits0 &= ~16384;
-    }
-
-    /// <summary>Field number for the "pitot_altitude" field.</summary>
-    public const int PitotAltitudeFieldNumber = 16;
-    private readonly static int PitotAltitudeDefaultValue = 0;
-
-    private int pitotAltitude_;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int PitotAltitude {
-      get { if ((_hasBits0 & 32768) != 0) { return pitotAltitude_; } else { return PitotAltitudeDefaultValue; } }
-      set {
-        _hasBits0 |= 32768;
-        pitotAltitude_ = value;
-      }
-    }
-    /// <summary>Gets whether the "pitot_altitude" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasPitotAltitude {
-      get { return (_hasBits0 & 32768) != 0; }
-    }
-    /// <summary>Clears the value of the "pitot_altitude" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearPitotAltitude() {
-      _hasBits0 &= ~32768;
-    }
-
-    /// <summary>Field number for the "pitot_velocity" field.</summary>
-    public const int PitotVelocityFieldNumber = 17;
-    private readonly static int PitotVelocityDefaultValue = 0;
-
-    private int pitotVelocity_;
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public int PitotVelocity {
-      get { if ((_hasBits0 & 65536) != 0) { return pitotVelocity_; } else { return PitotVelocityDefaultValue; } }
-      set {
-        _hasBits0 |= 65536;
-        pitotVelocity_ = value;
-      }
-    }
-    /// <summary>Gets whether the "pitot_velocity" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasPitotVelocity {
-      get { return (_hasBits0 & 65536) != 0; }
-    }
-    /// <summary>Clears the value of the "pitot_velocity" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearPitotVelocity() {
-      _hasBits0 &= ~65536;
+      _hasBits0 &= ~1024;
     }
 
     /// <summary>Field number for the "pitot_temperature" field.</summary>
     public const int PitotTemperatureFieldNumber = 18;
-    private readonly static int PitotTemperatureDefaultValue = 0;
-
     private int pitotTemperature_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int PitotTemperature {
-      get { if ((_hasBits0 & 131072) != 0) { return pitotTemperature_; } else { return PitotTemperatureDefaultValue; } }
+      get { if ((_hasBits0 & 2048) != 0) { return pitotTemperature_; } else { return 0; } }
       set {
-        _hasBits0 |= 131072;
+        _hasBits0 |= 2048;
         pitotTemperature_ = value;
       }
     }
@@ -675,19 +474,17 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasPitotTemperature {
-      get { return (_hasBits0 & 131072) != 0; }
+      get { return (_hasBits0 & 2048) != 0; }
     }
     /// <summary>Clears the value of the "pitot_temperature" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearPitotTemperature() {
-      _hasBits0 &= ~131072;
+      _hasBits0 &= ~2048;
     }
 
     /// <summary>Field number for the "main_vent_flags" field.</summary>
     public const int MainVentFlagsFieldNumber = 19;
-    private readonly static uint MainVentFlagsDefaultValue = 0;
-
     private uint mainVentFlags_;
     /// <summary>
     /// === Main/Vent bitfield ===
@@ -701,9 +498,9 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint MainVentFlags {
-      get { if ((_hasBits0 & 262144) != 0) { return mainVentFlags_; } else { return MainVentFlagsDefaultValue; } }
+      get { if ((_hasBits0 & 4096) != 0) { return mainVentFlags_; } else { return 0; } }
       set {
-        _hasBits0 |= 262144;
+        _hasBits0 |= 4096;
         mainVentFlags_ = value;
       }
     }
@@ -711,26 +508,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasMainVentFlags {
-      get { return (_hasBits0 & 262144) != 0; }
+      get { return (_hasBits0 & 4096) != 0; }
     }
     /// <summary>Clears the value of the "main_vent_flags" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearMainVentFlags() {
-      _hasBits0 &= ~262144;
+      _hasBits0 &= ~4096;
     }
 
     /// <summary>Field number for the "n2_vent_bit_data_a" field.</summary>
     public const int N2VentBitDataAFieldNumber = 20;
-    private readonly static uint N2VentBitDataADefaultValue = 0;
-
     private uint n2VentBitDataA_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint N2VentBitDataA {
-      get { if ((_hasBits0 & 524288) != 0) { return n2VentBitDataA_; } else { return N2VentBitDataADefaultValue; } }
+      get { if ((_hasBits0 & 8192) != 0) { return n2VentBitDataA_; } else { return 0; } }
       set {
-        _hasBits0 |= 524288;
+        _hasBits0 |= 8192;
         n2VentBitDataA_ = value;
       }
     }
@@ -738,26 +533,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasN2VentBitDataA {
-      get { return (_hasBits0 & 524288) != 0; }
+      get { return (_hasBits0 & 8192) != 0; }
     }
     /// <summary>Clears the value of the "n2_vent_bit_data_a" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearN2VentBitDataA() {
-      _hasBits0 &= ~524288;
+      _hasBits0 &= ~8192;
     }
 
     /// <summary>Field number for the "ox_vent_eth_main_bit_data_a" field.</summary>
     public const int OxVentEthMainBitDataAFieldNumber = 21;
-    private readonly static uint OxVentEthMainBitDataADefaultValue = 0;
-
     private uint oxVentEthMainBitDataA_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint OxVentEthMainBitDataA {
-      get { if ((_hasBits0 & 1048576) != 0) { return oxVentEthMainBitDataA_; } else { return OxVentEthMainBitDataADefaultValue; } }
+      get { if ((_hasBits0 & 16384) != 0) { return oxVentEthMainBitDataA_; } else { return 0; } }
       set {
-        _hasBits0 |= 1048576;
+        _hasBits0 |= 16384;
         oxVentEthMainBitDataA_ = value;
       }
     }
@@ -765,26 +558,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasOxVentEthMainBitDataA {
-      get { return (_hasBits0 & 1048576) != 0; }
+      get { return (_hasBits0 & 16384) != 0; }
     }
     /// <summary>Clears the value of the "ox_vent_eth_main_bit_data_a" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearOxVentEthMainBitDataA() {
-      _hasBits0 &= ~1048576;
+      _hasBits0 &= ~16384;
     }
 
     /// <summary>Field number for the "ox_vent_eth_main_bit_data_b" field.</summary>
     public const int OxVentEthMainBitDataBFieldNumber = 22;
-    private readonly static uint OxVentEthMainBitDataBDefaultValue = 0;
-
     private uint oxVentEthMainBitDataB_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint OxVentEthMainBitDataB {
-      get { if ((_hasBits0 & 2097152) != 0) { return oxVentEthMainBitDataB_; } else { return OxVentEthMainBitDataBDefaultValue; } }
+      get { if ((_hasBits0 & 32768) != 0) { return oxVentEthMainBitDataB_; } else { return 0; } }
       set {
-        _hasBits0 |= 2097152;
+        _hasBits0 |= 32768;
         oxVentEthMainBitDataB_ = value;
       }
     }
@@ -792,26 +583,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasOxVentEthMainBitDataB {
-      get { return (_hasBits0 & 2097152) != 0; }
+      get { return (_hasBits0 & 32768) != 0; }
     }
     /// <summary>Clears the value of the "ox_vent_eth_main_bit_data_b" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearOxVentEthMainBitDataB() {
-      _hasBits0 &= ~2097152;
+      _hasBits0 &= ~32768;
     }
 
     /// <summary>Field number for the "ox_vent_eth_main_bit_data_c" field.</summary>
     public const int OxVentEthMainBitDataCFieldNumber = 23;
-    private readonly static uint OxVentEthMainBitDataCDefaultValue = 0;
-
     private uint oxVentEthMainBitDataC_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint OxVentEthMainBitDataC {
-      get { if ((_hasBits0 & 4194304) != 0) { return oxVentEthMainBitDataC_; } else { return OxVentEthMainBitDataCDefaultValue; } }
+      get { if ((_hasBits0 & 65536) != 0) { return oxVentEthMainBitDataC_; } else { return 0; } }
       set {
-        _hasBits0 |= 4194304;
+        _hasBits0 |= 65536;
         oxVentEthMainBitDataC_ = value;
       }
     }
@@ -819,26 +608,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasOxVentEthMainBitDataC {
-      get { return (_hasBits0 & 4194304) != 0; }
+      get { return (_hasBits0 & 65536) != 0; }
     }
     /// <summary>Clears the value of the "ox_vent_eth_main_bit_data_c" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearOxVentEthMainBitDataC() {
-      _hasBits0 &= ~4194304;
+      _hasBits0 &= ~65536;
     }
 
     /// <summary>Field number for the "ox_main_bit_data_a" field.</summary>
     public const int OxMainBitDataAFieldNumber = 24;
-    private readonly static uint OxMainBitDataADefaultValue = 0;
-
     private uint oxMainBitDataA_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint OxMainBitDataA {
-      get { if ((_hasBits0 & 8388608) != 0) { return oxMainBitDataA_; } else { return OxMainBitDataADefaultValue; } }
+      get { if ((_hasBits0 & 131072) != 0) { return oxMainBitDataA_; } else { return 0; } }
       set {
-        _hasBits0 |= 8388608;
+        _hasBits0 |= 131072;
         oxMainBitDataA_ = value;
       }
     }
@@ -846,26 +633,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasOxMainBitDataA {
-      get { return (_hasBits0 & 8388608) != 0; }
+      get { return (_hasBits0 & 131072) != 0; }
     }
     /// <summary>Clears the value of the "ox_main_bit_data_a" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearOxMainBitDataA() {
-      _hasBits0 &= ~8388608;
+      _hasBits0 &= ~131072;
     }
 
     /// <summary>Field number for the "ox_main_bit_data_b" field.</summary>
     public const int OxMainBitDataBFieldNumber = 25;
-    private readonly static uint OxMainBitDataBDefaultValue = 0;
-
     private uint oxMainBitDataB_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint OxMainBitDataB {
-      get { if ((_hasBits0 & 16777216) != 0) { return oxMainBitDataB_; } else { return OxMainBitDataBDefaultValue; } }
+      get { if ((_hasBits0 & 262144) != 0) { return oxMainBitDataB_; } else { return 0; } }
       set {
-        _hasBits0 |= 16777216;
+        _hasBits0 |= 262144;
         oxMainBitDataB_ = value;
       }
     }
@@ -873,26 +658,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasOxMainBitDataB {
-      get { return (_hasBits0 & 16777216) != 0; }
+      get { return (_hasBits0 & 262144) != 0; }
     }
     /// <summary>Clears the value of the "ox_main_bit_data_b" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearOxMainBitDataB() {
-      _hasBits0 &= ~16777216;
+      _hasBits0 &= ~262144;
     }
 
     /// <summary>Field number for the "eth_vent_n2_main_bit_data_a" field.</summary>
     public const int EthVentN2MainBitDataAFieldNumber = 26;
-    private readonly static uint EthVentN2MainBitDataADefaultValue = 0;
-
     private uint ethVentN2MainBitDataA_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint EthVentN2MainBitDataA {
-      get { if ((_hasBits0 & 33554432) != 0) { return ethVentN2MainBitDataA_; } else { return EthVentN2MainBitDataADefaultValue; } }
+      get { if ((_hasBits0 & 524288) != 0) { return ethVentN2MainBitDataA_; } else { return 0; } }
       set {
-        _hasBits0 |= 33554432;
+        _hasBits0 |= 524288;
         ethVentN2MainBitDataA_ = value;
       }
     }
@@ -900,26 +683,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasEthVentN2MainBitDataA {
-      get { return (_hasBits0 & 33554432) != 0; }
+      get { return (_hasBits0 & 524288) != 0; }
     }
     /// <summary>Clears the value of the "eth_vent_n2_main_bit_data_a" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearEthVentN2MainBitDataA() {
-      _hasBits0 &= ~33554432;
+      _hasBits0 &= ~524288;
     }
 
     /// <summary>Field number for the "eth_vent_n2_main_bit_data_b" field.</summary>
     public const int EthVentN2MainBitDataBFieldNumber = 27;
-    private readonly static uint EthVentN2MainBitDataBDefaultValue = 0;
-
     private uint ethVentN2MainBitDataB_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint EthVentN2MainBitDataB {
-      get { if ((_hasBits0 & 67108864) != 0) { return ethVentN2MainBitDataB_; } else { return EthVentN2MainBitDataBDefaultValue; } }
+      get { if ((_hasBits0 & 1048576) != 0) { return ethVentN2MainBitDataB_; } else { return 0; } }
       set {
-        _hasBits0 |= 67108864;
+        _hasBits0 |= 1048576;
         ethVentN2MainBitDataB_ = value;
       }
     }
@@ -927,26 +708,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasEthVentN2MainBitDataB {
-      get { return (_hasBits0 & 67108864) != 0; }
+      get { return (_hasBits0 & 1048576) != 0; }
     }
     /// <summary>Clears the value of the "eth_vent_n2_main_bit_data_b" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearEthVentN2MainBitDataB() {
-      _hasBits0 &= ~67108864;
+      _hasBits0 &= ~1048576;
     }
 
     /// <summary>Field number for the "auto_vent_setting" field.</summary>
     public const int AutoVentSettingFieldNumber = 28;
-    private readonly static uint AutoVentSettingDefaultValue = 0;
-
     private uint autoVentSetting_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint AutoVentSetting {
-      get { if ((_hasBits0 & 134217728) != 0) { return autoVentSetting_; } else { return AutoVentSettingDefaultValue; } }
+      get { if ((_hasBits0 & 2097152) != 0) { return autoVentSetting_; } else { return 0; } }
       set {
-        _hasBits0 |= 134217728;
+        _hasBits0 |= 2097152;
         autoVentSetting_ = value;
       }
     }
@@ -954,19 +733,17 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasAutoVentSetting {
-      get { return (_hasBits0 & 134217728) != 0; }
+      get { return (_hasBits0 & 2097152) != 0; }
     }
     /// <summary>Clears the value of the "auto_vent_setting" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearAutoVentSetting() {
-      _hasBits0 &= ~134217728;
+      _hasBits0 &= ~2097152;
     }
 
     /// <summary>Field number for the "payload_battery" field.</summary>
     public const int PayloadBatteryFieldNumber = 29;
-    private readonly static uint PayloadBatteryDefaultValue = 0;
-
     private uint payloadBattery_;
     /// <summary>
     /// === Payload ===
@@ -974,9 +751,9 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint PayloadBattery {
-      get { if ((_hasBits0 & 268435456) != 0) { return payloadBattery_; } else { return PayloadBatteryDefaultValue; } }
+      get { if ((_hasBits0 & 4194304) != 0) { return payloadBattery_; } else { return 0; } }
       set {
-        _hasBits0 |= 268435456;
+        _hasBits0 |= 4194304;
         payloadBattery_ = value;
       }
     }
@@ -984,19 +761,17 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasPayloadBattery {
-      get { return (_hasBits0 & 268435456) != 0; }
+      get { return (_hasBits0 & 4194304) != 0; }
     }
     /// <summary>Clears the value of the "payload_battery" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearPayloadBattery() {
-      _hasBits0 &= ~268435456;
+      _hasBits0 &= ~4194304;
     }
 
     /// <summary>Field number for the "esp_now_connected_flags" field.</summary>
     public const int EspNowConnectedFlagsFieldNumber = 30;
-    private readonly static uint EspNowConnectedFlagsDefaultValue = 0;
-
     private uint espNowConnectedFlags_;
     /// <summary>
     /// === ESP-NOW connection bitfield ===
@@ -1011,9 +786,9 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint EspNowConnectedFlags {
-      get { if ((_hasBits0 & 536870912) != 0) { return espNowConnectedFlags_; } else { return EspNowConnectedFlagsDefaultValue; } }
+      get { if ((_hasBits0 & 8388608) != 0) { return espNowConnectedFlags_; } else { return 0; } }
       set {
-        _hasBits0 |= 536870912;
+        _hasBits0 |= 8388608;
         espNowConnectedFlags_ = value;
       }
     }
@@ -1021,62 +796,24 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasEspNowConnectedFlags {
-      get { return (_hasBits0 & 536870912) != 0; }
+      get { return (_hasBits0 & 8388608) != 0; }
     }
     /// <summary>Clears the value of the "esp_now_connected_flags" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearEspNowConnectedFlags() {
-      _hasBits0 &= ~536870912;
-    }
-
-    /// <summary>Field number for the "esp_now_wkup_flags" field.</summary>
-    public const int EspNowWkupFlagsFieldNumber = 31;
-    private readonly static uint EspNowWkupFlagsDefaultValue = 0;
-
-    private uint espNowWkupFlags_;
-    /// <summary>
-    /// === ESP-NOW wake-up bitfield ===
-    /// bit0: payload_wkup
-    /// bit1: eth_vent_valve_wkup
-    /// bit2: ox_main_wkup
-    /// bit3: ox_vent_eth_main_wkup
-    /// bit4: n2_vent_wkup
-    /// bit5: pitot_wkup
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public uint EspNowWkupFlags {
-      get { if ((_hasBits0 & 1073741824) != 0) { return espNowWkupFlags_; } else { return EspNowWkupFlagsDefaultValue; } }
-      set {
-        _hasBits0 |= 1073741824;
-        espNowWkupFlags_ = value;
-      }
-    }
-    /// <summary>Gets whether the "esp_now_wkup_flags" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasEspNowWkupFlags {
-      get { return (_hasBits0 & 1073741824) != 0; }
-    }
-    /// <summary>Clears the value of the "esp_now_wkup_flags" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearEspNowWkupFlags() {
-      _hasBits0 &= ~1073741824;
+      _hasBits0 &= ~8388608;
     }
 
     /// <summary>Field number for the "errors" field.</summary>
     public const int ErrorsFieldNumber = 32;
-    private readonly static uint ErrorsDefaultValue = 0;
-
     private uint errors_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint Errors {
-      get { if ((_hasBits0 & -2147483648) != 0) { return errors_; } else { return ErrorsDefaultValue; } }
+      get { if ((_hasBits0 & 16777216) != 0) { return errors_; } else { return 0; } }
       set {
-        _hasBits0 |= -2147483648;
+        _hasBits0 |= 16777216;
         errors_ = value;
       }
     }
@@ -1084,13 +821,13 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasErrors {
-      get { return (_hasBits0 & -2147483648) != 0; }
+      get { return (_hasBits0 & 16777216) != 0; }
     }
     /// <summary>Clears the value of the "errors" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearErrors() {
-      _hasBits0 &= ~-2147483648;
+      _hasBits0 &= ~16777216;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1111,20 +848,14 @@ namespace Protobuf.Lora.Frames {
       if (McbState != other.McbState) return false;
       if (UptimeMs != other.UptimeMs) return false;
       if (FlightTimeMs != other.FlightTimeMs) return false;
-      if (McbBatt != other.McbBatt) return false;
+      if (McbBattery != other.McbBattery) return false;
       if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(GpsLat, other.GpsLat)) return false;
       if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(GpsLong, other.GpsLong)) return false;
-      if (GpsSatOk != other.GpsSatOk) return false;
       if (AltitudeM != other.AltitudeM) return false;
       if (VelocityMS != other.VelocityMS) return false;
       if (McbTemperature != other.McbTemperature) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EulerFi, other.EulerFi)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EulerPsi, other.EulerPsi)) return false;
-      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EulerTheta, other.EulerTheta)) return false;
       if (RecoveryFlags != other.RecoveryFlags) return false;
       if (PitotBattery != other.PitotBattery) return false;
-      if (PitotAltitude != other.PitotAltitude) return false;
-      if (PitotVelocity != other.PitotVelocity) return false;
       if (PitotTemperature != other.PitotTemperature) return false;
       if (MainVentFlags != other.MainVentFlags) return false;
       if (N2VentBitDataA != other.N2VentBitDataA) return false;
@@ -1138,7 +869,6 @@ namespace Protobuf.Lora.Frames {
       if (AutoVentSetting != other.AutoVentSetting) return false;
       if (PayloadBattery != other.PayloadBattery) return false;
       if (EspNowConnectedFlags != other.EspNowConnectedFlags) return false;
-      if (EspNowWkupFlags != other.EspNowWkupFlags) return false;
       if (Errors != other.Errors) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -1150,20 +880,14 @@ namespace Protobuf.Lora.Frames {
       if (HasMcbState) hash ^= McbState.GetHashCode();
       if (HasUptimeMs) hash ^= UptimeMs.GetHashCode();
       if (HasFlightTimeMs) hash ^= FlightTimeMs.GetHashCode();
-      if (HasMcbBatt) hash ^= McbBatt.GetHashCode();
+      if (HasMcbBattery) hash ^= McbBattery.GetHashCode();
       if (HasGpsLat) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(GpsLat);
       if (HasGpsLong) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(GpsLong);
-      if (HasGpsSatOk) hash ^= GpsSatOk.GetHashCode();
       if (HasAltitudeM) hash ^= AltitudeM.GetHashCode();
       if (HasVelocityMS) hash ^= VelocityMS.GetHashCode();
       if (HasMcbTemperature) hash ^= McbTemperature.GetHashCode();
-      if (HasEulerFi) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(EulerFi);
-      if (HasEulerPsi) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(EulerPsi);
-      if (HasEulerTheta) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(EulerTheta);
       if (HasRecoveryFlags) hash ^= RecoveryFlags.GetHashCode();
       if (HasPitotBattery) hash ^= PitotBattery.GetHashCode();
-      if (HasPitotAltitude) hash ^= PitotAltitude.GetHashCode();
-      if (HasPitotVelocity) hash ^= PitotVelocity.GetHashCode();
       if (HasPitotTemperature) hash ^= PitotTemperature.GetHashCode();
       if (HasMainVentFlags) hash ^= MainVentFlags.GetHashCode();
       if (HasN2VentBitDataA) hash ^= N2VentBitDataA.GetHashCode();
@@ -1177,7 +901,6 @@ namespace Protobuf.Lora.Frames {
       if (HasAutoVentSetting) hash ^= AutoVentSetting.GetHashCode();
       if (HasPayloadBattery) hash ^= PayloadBattery.GetHashCode();
       if (HasEspNowConnectedFlags) hash ^= EspNowConnectedFlags.GetHashCode();
-      if (HasEspNowWkupFlags) hash ^= EspNowWkupFlags.GetHashCode();
       if (HasErrors) hash ^= Errors.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -1209,9 +932,9 @@ namespace Protobuf.Lora.Frames {
         output.WriteRawTag(24);
         output.WriteSInt32(FlightTimeMs);
       }
-      if (HasMcbBatt) {
+      if (HasMcbBattery) {
         output.WriteRawTag(32);
-        output.WriteUInt32(McbBatt);
+        output.WriteUInt32(McbBattery);
       }
       if (HasGpsLat) {
         output.WriteRawTag(45);
@@ -1220,10 +943,6 @@ namespace Protobuf.Lora.Frames {
       if (HasGpsLong) {
         output.WriteRawTag(53);
         output.WriteFloat(GpsLong);
-      }
-      if (HasGpsSatOk) {
-        output.WriteRawTag(56);
-        output.WriteBool(GpsSatOk);
       }
       if (HasAltitudeM) {
         output.WriteRawTag(64);
@@ -1237,18 +956,6 @@ namespace Protobuf.Lora.Frames {
         output.WriteRawTag(80);
         output.WriteSInt32(McbTemperature);
       }
-      if (HasEulerFi) {
-        output.WriteRawTag(93);
-        output.WriteFloat(EulerFi);
-      }
-      if (HasEulerPsi) {
-        output.WriteRawTag(101);
-        output.WriteFloat(EulerPsi);
-      }
-      if (HasEulerTheta) {
-        output.WriteRawTag(109);
-        output.WriteFloat(EulerTheta);
-      }
       if (HasRecoveryFlags) {
         output.WriteRawTag(117);
         output.WriteFixed32(RecoveryFlags);
@@ -1256,14 +963,6 @@ namespace Protobuf.Lora.Frames {
       if (HasPitotBattery) {
         output.WriteRawTag(120);
         output.WriteUInt32(PitotBattery);
-      }
-      if (HasPitotAltitude) {
-        output.WriteRawTag(128, 1);
-        output.WriteSInt32(PitotAltitude);
-      }
-      if (HasPitotVelocity) {
-        output.WriteRawTag(136, 1);
-        output.WriteSInt32(PitotVelocity);
       }
       if (HasPitotTemperature) {
         output.WriteRawTag(144, 1);
@@ -1316,10 +1015,6 @@ namespace Protobuf.Lora.Frames {
       if (HasEspNowConnectedFlags) {
         output.WriteRawTag(245, 1);
         output.WriteFixed32(EspNowConnectedFlags);
-      }
-      if (HasEspNowWkupFlags) {
-        output.WriteRawTag(253, 1);
-        output.WriteFixed32(EspNowWkupFlags);
       }
       if (HasErrors) {
         output.WriteRawTag(133, 2);
@@ -1347,9 +1042,9 @@ namespace Protobuf.Lora.Frames {
         output.WriteRawTag(24);
         output.WriteSInt32(FlightTimeMs);
       }
-      if (HasMcbBatt) {
+      if (HasMcbBattery) {
         output.WriteRawTag(32);
-        output.WriteUInt32(McbBatt);
+        output.WriteUInt32(McbBattery);
       }
       if (HasGpsLat) {
         output.WriteRawTag(45);
@@ -1358,10 +1053,6 @@ namespace Protobuf.Lora.Frames {
       if (HasGpsLong) {
         output.WriteRawTag(53);
         output.WriteFloat(GpsLong);
-      }
-      if (HasGpsSatOk) {
-        output.WriteRawTag(56);
-        output.WriteBool(GpsSatOk);
       }
       if (HasAltitudeM) {
         output.WriteRawTag(64);
@@ -1375,18 +1066,6 @@ namespace Protobuf.Lora.Frames {
         output.WriteRawTag(80);
         output.WriteSInt32(McbTemperature);
       }
-      if (HasEulerFi) {
-        output.WriteRawTag(93);
-        output.WriteFloat(EulerFi);
-      }
-      if (HasEulerPsi) {
-        output.WriteRawTag(101);
-        output.WriteFloat(EulerPsi);
-      }
-      if (HasEulerTheta) {
-        output.WriteRawTag(109);
-        output.WriteFloat(EulerTheta);
-      }
       if (HasRecoveryFlags) {
         output.WriteRawTag(117);
         output.WriteFixed32(RecoveryFlags);
@@ -1394,14 +1073,6 @@ namespace Protobuf.Lora.Frames {
       if (HasPitotBattery) {
         output.WriteRawTag(120);
         output.WriteUInt32(PitotBattery);
-      }
-      if (HasPitotAltitude) {
-        output.WriteRawTag(128, 1);
-        output.WriteSInt32(PitotAltitude);
-      }
-      if (HasPitotVelocity) {
-        output.WriteRawTag(136, 1);
-        output.WriteSInt32(PitotVelocity);
       }
       if (HasPitotTemperature) {
         output.WriteRawTag(144, 1);
@@ -1455,10 +1126,6 @@ namespace Protobuf.Lora.Frames {
         output.WriteRawTag(245, 1);
         output.WriteFixed32(EspNowConnectedFlags);
       }
-      if (HasEspNowWkupFlags) {
-        output.WriteRawTag(253, 1);
-        output.WriteFixed32(EspNowWkupFlags);
-      }
       if (HasErrors) {
         output.WriteRawTag(133, 2);
         output.WriteFixed32(Errors);
@@ -1482,17 +1149,14 @@ namespace Protobuf.Lora.Frames {
       if (HasFlightTimeMs) {
         size += 1 + pb::CodedOutputStream.ComputeSInt32Size(FlightTimeMs);
       }
-      if (HasMcbBatt) {
-        size += 1 + pb::CodedOutputStream.ComputeUInt32Size(McbBatt);
+      if (HasMcbBattery) {
+        size += 1 + pb::CodedOutputStream.ComputeUInt32Size(McbBattery);
       }
       if (HasGpsLat) {
         size += 1 + 4;
       }
       if (HasGpsLong) {
         size += 1 + 4;
-      }
-      if (HasGpsSatOk) {
-        size += 1 + 1;
       }
       if (HasAltitudeM) {
         size += 1 + pb::CodedOutputStream.ComputeSInt32Size(AltitudeM);
@@ -1503,26 +1167,11 @@ namespace Protobuf.Lora.Frames {
       if (HasMcbTemperature) {
         size += 1 + pb::CodedOutputStream.ComputeSInt32Size(McbTemperature);
       }
-      if (HasEulerFi) {
-        size += 1 + 4;
-      }
-      if (HasEulerPsi) {
-        size += 1 + 4;
-      }
-      if (HasEulerTheta) {
-        size += 1 + 4;
-      }
       if (HasRecoveryFlags) {
         size += 1 + 4;
       }
       if (HasPitotBattery) {
         size += 1 + pb::CodedOutputStream.ComputeUInt32Size(PitotBattery);
-      }
-      if (HasPitotAltitude) {
-        size += 2 + pb::CodedOutputStream.ComputeSInt32Size(PitotAltitude);
-      }
-      if (HasPitotVelocity) {
-        size += 2 + pb::CodedOutputStream.ComputeSInt32Size(PitotVelocity);
       }
       if (HasPitotTemperature) {
         size += 2 + pb::CodedOutputStream.ComputeSInt32Size(PitotTemperature);
@@ -1563,9 +1212,6 @@ namespace Protobuf.Lora.Frames {
       if (HasEspNowConnectedFlags) {
         size += 2 + 4;
       }
-      if (HasEspNowWkupFlags) {
-        size += 2 + 4;
-      }
       if (HasErrors) {
         size += 2 + 4;
       }
@@ -1590,17 +1236,14 @@ namespace Protobuf.Lora.Frames {
       if (other.HasFlightTimeMs) {
         FlightTimeMs = other.FlightTimeMs;
       }
-      if (other.HasMcbBatt) {
-        McbBatt = other.McbBatt;
+      if (other.HasMcbBattery) {
+        McbBattery = other.McbBattery;
       }
       if (other.HasGpsLat) {
         GpsLat = other.GpsLat;
       }
       if (other.HasGpsLong) {
         GpsLong = other.GpsLong;
-      }
-      if (other.HasGpsSatOk) {
-        GpsSatOk = other.GpsSatOk;
       }
       if (other.HasAltitudeM) {
         AltitudeM = other.AltitudeM;
@@ -1611,26 +1254,11 @@ namespace Protobuf.Lora.Frames {
       if (other.HasMcbTemperature) {
         McbTemperature = other.McbTemperature;
       }
-      if (other.HasEulerFi) {
-        EulerFi = other.EulerFi;
-      }
-      if (other.HasEulerPsi) {
-        EulerPsi = other.EulerPsi;
-      }
-      if (other.HasEulerTheta) {
-        EulerTheta = other.EulerTheta;
-      }
       if (other.HasRecoveryFlags) {
         RecoveryFlags = other.RecoveryFlags;
       }
       if (other.HasPitotBattery) {
         PitotBattery = other.PitotBattery;
-      }
-      if (other.HasPitotAltitude) {
-        PitotAltitude = other.PitotAltitude;
-      }
-      if (other.HasPitotVelocity) {
-        PitotVelocity = other.PitotVelocity;
       }
       if (other.HasPitotTemperature) {
         PitotTemperature = other.PitotTemperature;
@@ -1671,9 +1299,6 @@ namespace Protobuf.Lora.Frames {
       if (other.HasEspNowConnectedFlags) {
         EspNowConnectedFlags = other.EspNowConnectedFlags;
       }
-      if (other.HasEspNowWkupFlags) {
-        EspNowWkupFlags = other.EspNowWkupFlags;
-      }
       if (other.HasErrors) {
         Errors = other.Errors;
       }
@@ -1688,11 +1313,7 @@ namespace Protobuf.Lora.Frames {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -1709,7 +1330,7 @@ namespace Protobuf.Lora.Frames {
             break;
           }
           case 32: {
-            McbBatt = input.ReadUInt32();
+            McbBattery = input.ReadUInt32();
             break;
           }
           case 45: {
@@ -1718,10 +1339,6 @@ namespace Protobuf.Lora.Frames {
           }
           case 53: {
             GpsLong = input.ReadFloat();
-            break;
-          }
-          case 56: {
-            GpsSatOk = input.ReadBool();
             break;
           }
           case 64: {
@@ -1736,32 +1353,12 @@ namespace Protobuf.Lora.Frames {
             McbTemperature = input.ReadSInt32();
             break;
           }
-          case 93: {
-            EulerFi = input.ReadFloat();
-            break;
-          }
-          case 101: {
-            EulerPsi = input.ReadFloat();
-            break;
-          }
-          case 109: {
-            EulerTheta = input.ReadFloat();
-            break;
-          }
           case 117: {
             RecoveryFlags = input.ReadFixed32();
             break;
           }
           case 120: {
             PitotBattery = input.ReadUInt32();
-            break;
-          }
-          case 128: {
-            PitotAltitude = input.ReadSInt32();
-            break;
-          }
-          case 136: {
-            PitotVelocity = input.ReadSInt32();
             break;
           }
           case 144: {
@@ -1814,10 +1411,6 @@ namespace Protobuf.Lora.Frames {
           }
           case 245: {
             EspNowConnectedFlags = input.ReadFixed32();
-            break;
-          }
-          case 253: {
-            EspNowWkupFlags = input.ReadFixed32();
             break;
           }
           case 261: {
@@ -1835,11 +1428,7 @@ namespace Protobuf.Lora.Frames {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -1856,7 +1445,7 @@ namespace Protobuf.Lora.Frames {
             break;
           }
           case 32: {
-            McbBatt = input.ReadUInt32();
+            McbBattery = input.ReadUInt32();
             break;
           }
           case 45: {
@@ -1865,10 +1454,6 @@ namespace Protobuf.Lora.Frames {
           }
           case 53: {
             GpsLong = input.ReadFloat();
-            break;
-          }
-          case 56: {
-            GpsSatOk = input.ReadBool();
             break;
           }
           case 64: {
@@ -1883,32 +1468,12 @@ namespace Protobuf.Lora.Frames {
             McbTemperature = input.ReadSInt32();
             break;
           }
-          case 93: {
-            EulerFi = input.ReadFloat();
-            break;
-          }
-          case 101: {
-            EulerPsi = input.ReadFloat();
-            break;
-          }
-          case 109: {
-            EulerTheta = input.ReadFloat();
-            break;
-          }
           case 117: {
             RecoveryFlags = input.ReadFixed32();
             break;
           }
           case 120: {
             PitotBattery = input.ReadUInt32();
-            break;
-          }
-          case 128: {
-            PitotAltitude = input.ReadSInt32();
-            break;
-          }
-          case 136: {
-            PitotVelocity = input.ReadSInt32();
             break;
           }
           case 144: {
@@ -1963,10 +1528,6 @@ namespace Protobuf.Lora.Frames {
             EspNowConnectedFlags = input.ReadFixed32();
             break;
           }
-          case 253: {
-            EspNowWkupFlags = input.ReadFixed32();
-            break;
-          }
           case 261: {
             Errors = input.ReadFixed32();
             break;
@@ -1978,7 +1539,6 @@ namespace Protobuf.Lora.Frames {
 
   }
 
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class TanwaFrame : pb::IMessage<TanwaFrame>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -1994,7 +1554,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Protobuf.Lora.Frames.FramesReflection.Descriptor.MessageTypes[1]; }
+      get { return global::backend.Protobuf.Generated.FramesReflection.Descriptor.MessageTypes[1]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2041,8 +1601,6 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_battery" field.</summary>
     public const int TanwaBatteryFieldNumber = 1;
-    private readonly static uint TanwaBatteryDefaultValue = 0;
-
     private uint tanwaBattery_;
     /// <summary>
     /// === Tanwa ===
@@ -2050,7 +1608,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaBattery {
-      get { if ((_hasBits0 & 1) != 0) { return tanwaBattery_; } else { return TanwaBatteryDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return tanwaBattery_; } else { return 0; } }
       set {
         _hasBits0 |= 1;
         tanwaBattery_ = value;
@@ -2071,13 +1629,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_state" field.</summary>
     public const int TanwaStateFieldNumber = 2;
-    private readonly static uint TanwaStateDefaultValue = 0;
-
     private uint tanwaState_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaState {
-      get { if ((_hasBits0 & 2) != 0) { return tanwaState_; } else { return TanwaStateDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return tanwaState_; } else { return 0; } }
       set {
         _hasBits0 |= 2;
         tanwaState_ = value;
@@ -2098,8 +1654,6 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_flags" field.</summary>
     public const int TanwaFlagsFieldNumber = 3;
-    private readonly static uint TanwaFlagsDefaultValue = 0;
-
     private uint tanwaFlags_;
     /// <summary>
     /// === Tanwa CAN connections &amp; status ===
@@ -2124,7 +1678,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaFlags {
-      get { if ((_hasBits0 & 4) != 0) { return tanwaFlags_; } else { return TanwaFlagsDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return tanwaFlags_; } else { return 0; } }
       set {
         _hasBits0 |= 4;
         tanwaFlags_ = value;
@@ -2145,13 +1699,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_thrust" field.</summary>
     public const int TanwaThrustFieldNumber = 4;
-    private readonly static int TanwaThrustDefaultValue = 0;
-
     private int tanwaThrust_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int TanwaThrust {
-      get { if ((_hasBits0 & 8) != 0) { return tanwaThrust_; } else { return TanwaThrustDefaultValue; } }
+      get { if ((_hasBits0 & 8) != 0) { return tanwaThrust_; } else { return 0; } }
       set {
         _hasBits0 |= 8;
         tanwaThrust_ = value;
@@ -2172,13 +1724,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_tank_weight" field.</summary>
     public const int TanwaTankWeightFieldNumber = 5;
-    private readonly static uint TanwaTankWeightDefaultValue = 0;
-
     private uint tanwaTankWeight_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaTankWeight {
-      get { if ((_hasBits0 & 16) != 0) { return tanwaTankWeight_; } else { return TanwaTankWeightDefaultValue; } }
+      get { if ((_hasBits0 & 16) != 0) { return tanwaTankWeight_; } else { return 0; } }
       set {
         _hasBits0 |= 16;
         tanwaTankWeight_ = value;
@@ -2199,13 +1749,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_temp_post_n2o_fill" field.</summary>
     public const int TanwaTempPostN2OFillFieldNumber = 6;
-    private readonly static int TanwaTempPostN2OFillDefaultValue = 0;
-
     private int tanwaTempPostN2OFill_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int TanwaTempPostN2OFill {
-      get { if ((_hasBits0 & 32) != 0) { return tanwaTempPostN2OFill_; } else { return TanwaTempPostN2OFillDefaultValue; } }
+      get { if ((_hasBits0 & 32) != 0) { return tanwaTempPostN2OFill_; } else { return 0; } }
       set {
         _hasBits0 |= 32;
         tanwaTempPostN2OFill_ = value;
@@ -2226,13 +1774,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_temp_filling_wall" field.</summary>
     public const int TanwaTempFillingWallFieldNumber = 7;
-    private readonly static int TanwaTempFillingWallDefaultValue = 0;
-
     private int tanwaTempFillingWall_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int TanwaTempFillingWall {
-      get { if ((_hasBits0 & 64) != 0) { return tanwaTempFillingWall_; } else { return TanwaTempFillingWallDefaultValue; } }
+      get { if ((_hasBits0 & 64) != 0) { return tanwaTempFillingWall_; } else { return 0; } }
       set {
         _hasBits0 |= 64;
         tanwaTempFillingWall_ = value;
@@ -2253,8 +1799,6 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_post_fill_n2o_pres" field.</summary>
     public const int TanwaPostFillN2OPresFieldNumber = 8;
-    private readonly static uint TanwaPostFillN2OPresDefaultValue = 0;
-
     private uint tanwaPostFillN2OPres_;
     /// <summary>
     /// Tanwa pressures
@@ -2262,7 +1806,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaPostFillN2OPres {
-      get { if ((_hasBits0 & 128) != 0) { return tanwaPostFillN2OPres_; } else { return TanwaPostFillN2OPresDefaultValue; } }
+      get { if ((_hasBits0 & 128) != 0) { return tanwaPostFillN2OPres_; } else { return 0; } }
       set {
         _hasBits0 |= 128;
         tanwaPostFillN2OPres_ = value;
@@ -2283,13 +1827,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_cutoff_n2o_pres" field.</summary>
     public const int TanwaCutoffN2OPresFieldNumber = 9;
-    private readonly static uint TanwaCutoffN2OPresDefaultValue = 0;
-
     private uint tanwaCutoffN2OPres_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaCutoffN2OPres {
-      get { if ((_hasBits0 & 256) != 0) { return tanwaCutoffN2OPres_; } else { return TanwaCutoffN2OPresDefaultValue; } }
+      get { if ((_hasBits0 & 256) != 0) { return tanwaCutoffN2OPres_; } else { return 0; } }
       set {
         _hasBits0 |= 256;
         tanwaCutoffN2OPres_ = value;
@@ -2310,13 +1852,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_droid_n2o_pres" field.</summary>
     public const int TanwaDroidN2OPresFieldNumber = 10;
-    private readonly static uint TanwaDroidN2OPresDefaultValue = 0;
-
     private uint tanwaDroidN2OPres_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaDroidN2OPres {
-      get { if ((_hasBits0 & 512) != 0) { return tanwaDroidN2OPres_; } else { return TanwaDroidN2OPresDefaultValue; } }
+      get { if ((_hasBits0 & 512) != 0) { return tanwaDroidN2OPres_; } else { return 0; } }
       set {
         _hasBits0 |= 512;
         tanwaDroidN2OPres_ = value;
@@ -2337,13 +1877,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_pre_reg_n2_pres" field.</summary>
     public const int TanwaPreRegN2PresFieldNumber = 11;
-    private readonly static uint TanwaPreRegN2PresDefaultValue = 0;
-
     private uint tanwaPreRegN2Pres_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaPreRegN2Pres {
-      get { if ((_hasBits0 & 1024) != 0) { return tanwaPreRegN2Pres_; } else { return TanwaPreRegN2PresDefaultValue; } }
+      get { if ((_hasBits0 & 1024) != 0) { return tanwaPreRegN2Pres_; } else { return 0; } }
       set {
         _hasBits0 |= 1024;
         tanwaPreRegN2Pres_ = value;
@@ -2364,13 +1902,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_post_reg_n2_pres" field.</summary>
     public const int TanwaPostRegN2PresFieldNumber = 12;
-    private readonly static uint TanwaPostRegN2PresDefaultValue = 0;
-
     private uint tanwaPostRegN2Pres_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaPostRegN2Pres {
-      get { if ((_hasBits0 & 2048) != 0) { return tanwaPostRegN2Pres_; } else { return TanwaPostRegN2PresDefaultValue; } }
+      get { if ((_hasBits0 & 2048) != 0) { return tanwaPostRegN2Pres_; } else { return 0; } }
       set {
         _hasBits0 |= 2048;
         tanwaPostRegN2Pres_ = value;
@@ -2391,13 +1927,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_post_fill_n2_pres" field.</summary>
     public const int TanwaPostFillN2PresFieldNumber = 13;
-    private readonly static uint TanwaPostFillN2PresDefaultValue = 0;
-
     private uint tanwaPostFillN2Pres_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaPostFillN2Pres {
-      get { if ((_hasBits0 & 4096) != 0) { return tanwaPostFillN2Pres_; } else { return TanwaPostFillN2PresDefaultValue; } }
+      get { if ((_hasBits0 & 4096) != 0) { return tanwaPostFillN2Pres_; } else { return 0; } }
       set {
         _hasBits0 |= 4096;
         tanwaPostFillN2Pres_ = value;
@@ -2418,13 +1952,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_droid_n2_pres" field.</summary>
     public const int TanwaDroidN2PresFieldNumber = 14;
-    private readonly static uint TanwaDroidN2PresDefaultValue = 0;
-
     private uint tanwaDroidN2Pres_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaDroidN2Pres {
-      get { if ((_hasBits0 & 8192) != 0) { return tanwaDroidN2Pres_; } else { return TanwaDroidN2PresDefaultValue; } }
+      get { if ((_hasBits0 & 8192) != 0) { return tanwaDroidN2Pres_; } else { return 0; } }
       set {
         _hasBits0 |= 8192;
         tanwaDroidN2Pres_ = value;
@@ -2445,13 +1977,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "tanwa_comb_chamber_pres" field.</summary>
     public const int TanwaCombChamberPresFieldNumber = 15;
-    private readonly static uint TanwaCombChamberPresDefaultValue = 0;
-
     private uint tanwaCombChamberPres_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint TanwaCombChamberPres {
-      get { if ((_hasBits0 & 16384) != 0) { return tanwaCombChamberPres_; } else { return TanwaCombChamberPresDefaultValue; } }
+      get { if ((_hasBits0 & 16384) != 0) { return tanwaCombChamberPres_; } else { return 0; } }
       set {
         _hasBits0 |= 16384;
         tanwaCombChamberPres_ = value;
@@ -2793,11 +2323,7 @@ namespace Protobuf.Lora.Frames {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -2872,11 +2398,7 @@ namespace Protobuf.Lora.Frames {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -2947,7 +2469,6 @@ namespace Protobuf.Lora.Frames {
 
   }
 
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class AppFrame : pb::IMessage<AppFrame>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -2963,7 +2484,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Protobuf.Lora.Frames.FramesReflection.Descriptor.MessageTypes[2]; }
+      get { return global::backend.Protobuf.Generated.FramesReflection.Descriptor.MessageTypes[2]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2999,13 +2520,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "lora_dev_id" field.</summary>
     public const int LoraDevIdFieldNumber = 1;
-    private readonly static uint LoraDevIdDefaultValue = 0;
-
     private uint loraDevId_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint LoraDevId {
-      get { if ((_hasBits0 & 1) != 0) { return loraDevId_; } else { return LoraDevIdDefaultValue; } }
+      get { if ((_hasBits0 & 1) != 0) { return loraDevId_; } else { return 0; } }
       set {
         _hasBits0 |= 1;
         loraDevId_ = value;
@@ -3026,13 +2545,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "sys_dev_id" field.</summary>
     public const int SysDevIdFieldNumber = 2;
-    private readonly static uint SysDevIdDefaultValue = 0;
-
     private uint sysDevId_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint SysDevId {
-      get { if ((_hasBits0 & 2) != 0) { return sysDevId_; } else { return SysDevIdDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return sysDevId_; } else { return 0; } }
       set {
         _hasBits0 |= 2;
         sysDevId_ = value;
@@ -3053,13 +2570,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "command" field.</summary>
     public const int CommandFieldNumber = 3;
-    private readonly static uint CommandDefaultValue = 0;
-
     private uint command_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public uint Command {
-      get { if ((_hasBits0 & 4) != 0) { return command_; } else { return CommandDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return command_; } else { return 0; } }
       set {
         _hasBits0 |= 4;
         command_ = value;
@@ -3080,13 +2595,11 @@ namespace Protobuf.Lora.Frames {
 
     /// <summary>Field number for the "payload" field.</summary>
     public const int PayloadFieldNumber = 4;
-    private readonly static int PayloadDefaultValue = 0;
-
     private int payload_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int Payload {
-      get { if ((_hasBits0 & 8) != 0) { return payload_; } else { return PayloadDefaultValue; } }
+      get { if ((_hasBits0 & 8) != 0) { return payload_; } else { return 0; } }
       set {
         _hasBits0 |= 8;
         payload_ = value;
@@ -3252,11 +2765,7 @@ namespace Protobuf.Lora.Frames {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
@@ -3287,11 +2796,7 @@ namespace Protobuf.Lora.Frames {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
@@ -3318,7 +2823,6 @@ namespace Protobuf.Lora.Frames {
 
   }
 
-  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LoRaFrame : pb::IMessage<LoRaFrame>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -3333,7 +2837,7 @@ namespace Protobuf.Lora.Frames {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Protobuf.Lora.Frames.FramesReflection.Descriptor.MessageTypes[3]; }
+      get { return global::backend.Protobuf.Generated.FramesReflection.Descriptor.MessageTypes[3]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3378,8 +2882,8 @@ namespace Protobuf.Lora.Frames {
     public const int McbFrameFieldNumber = 1;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::Protobuf.Lora.Frames.MCBFrame McbFrame {
-      get { return frameCase_ == FrameOneofCase.McbFrame ? (global::Protobuf.Lora.Frames.MCBFrame) frame_ : null; }
+    public global::backend.Protobuf.Generated.MCBFrame McbFrame {
+      get { return frameCase_ == FrameOneofCase.McbFrame ? (global::backend.Protobuf.Generated.MCBFrame) frame_ : null; }
       set {
         frame_ = value;
         frameCase_ = value == null ? FrameOneofCase.None : FrameOneofCase.McbFrame;
@@ -3390,8 +2894,8 @@ namespace Protobuf.Lora.Frames {
     public const int TanwaFrameFieldNumber = 2;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::Protobuf.Lora.Frames.TanwaFrame TanwaFrame {
-      get { return frameCase_ == FrameOneofCase.TanwaFrame ? (global::Protobuf.Lora.Frames.TanwaFrame) frame_ : null; }
+    public global::backend.Protobuf.Generated.TanwaFrame TanwaFrame {
+      get { return frameCase_ == FrameOneofCase.TanwaFrame ? (global::backend.Protobuf.Generated.TanwaFrame) frame_ : null; }
       set {
         frame_ = value;
         frameCase_ = value == null ? FrameOneofCase.None : FrameOneofCase.TanwaFrame;
@@ -3402,8 +2906,8 @@ namespace Protobuf.Lora.Frames {
     public const int AppFrameFieldNumber = 3;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public global::Protobuf.Lora.Frames.AppFrame AppFrame {
-      get { return frameCase_ == FrameOneofCase.AppFrame ? (global::Protobuf.Lora.Frames.AppFrame) frame_ : null; }
+    public global::backend.Protobuf.Generated.AppFrame AppFrame {
+      get { return frameCase_ == FrameOneofCase.AppFrame ? (global::backend.Protobuf.Generated.AppFrame) frame_ : null; }
       set {
         frame_ = value;
         frameCase_ = value == null ? FrameOneofCase.None : FrameOneofCase.AppFrame;
@@ -3548,19 +3052,19 @@ namespace Protobuf.Lora.Frames {
       switch (other.FrameCase) {
         case FrameOneofCase.McbFrame:
           if (McbFrame == null) {
-            McbFrame = new global::Protobuf.Lora.Frames.MCBFrame();
+            McbFrame = new global::backend.Protobuf.Generated.MCBFrame();
           }
           McbFrame.MergeFrom(other.McbFrame);
           break;
         case FrameOneofCase.TanwaFrame:
           if (TanwaFrame == null) {
-            TanwaFrame = new global::Protobuf.Lora.Frames.TanwaFrame();
+            TanwaFrame = new global::backend.Protobuf.Generated.TanwaFrame();
           }
           TanwaFrame.MergeFrom(other.TanwaFrame);
           break;
         case FrameOneofCase.AppFrame:
           if (AppFrame == null) {
-            AppFrame = new global::Protobuf.Lora.Frames.AppFrame();
+            AppFrame = new global::backend.Protobuf.Generated.AppFrame();
           }
           AppFrame.MergeFrom(other.AppFrame);
           break;
@@ -3577,16 +3081,12 @@ namespace Protobuf.Lora.Frames {
     #else
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
           case 10: {
-            global::Protobuf.Lora.Frames.MCBFrame subBuilder = new global::Protobuf.Lora.Frames.MCBFrame();
+            global::backend.Protobuf.Generated.MCBFrame subBuilder = new global::backend.Protobuf.Generated.MCBFrame();
             if (frameCase_ == FrameOneofCase.McbFrame) {
               subBuilder.MergeFrom(McbFrame);
             }
@@ -3595,7 +3095,7 @@ namespace Protobuf.Lora.Frames {
             break;
           }
           case 18: {
-            global::Protobuf.Lora.Frames.TanwaFrame subBuilder = new global::Protobuf.Lora.Frames.TanwaFrame();
+            global::backend.Protobuf.Generated.TanwaFrame subBuilder = new global::backend.Protobuf.Generated.TanwaFrame();
             if (frameCase_ == FrameOneofCase.TanwaFrame) {
               subBuilder.MergeFrom(TanwaFrame);
             }
@@ -3604,7 +3104,7 @@ namespace Protobuf.Lora.Frames {
             break;
           }
           case 26: {
-            global::Protobuf.Lora.Frames.AppFrame subBuilder = new global::Protobuf.Lora.Frames.AppFrame();
+            global::backend.Protobuf.Generated.AppFrame subBuilder = new global::backend.Protobuf.Generated.AppFrame();
             if (frameCase_ == FrameOneofCase.AppFrame) {
               subBuilder.MergeFrom(AppFrame);
             }
@@ -3623,16 +3123,12 @@ namespace Protobuf.Lora.Frames {
     void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
       uint tag;
       while ((tag = input.ReadTag()) != 0) {
-      if ((tag & 7) == 4) {
-        // Abort on any end group tag.
-        return;
-      }
-      switch(tag) {
+        switch(tag) {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
           case 10: {
-            global::Protobuf.Lora.Frames.MCBFrame subBuilder = new global::Protobuf.Lora.Frames.MCBFrame();
+            global::backend.Protobuf.Generated.MCBFrame subBuilder = new global::backend.Protobuf.Generated.MCBFrame();
             if (frameCase_ == FrameOneofCase.McbFrame) {
               subBuilder.MergeFrom(McbFrame);
             }
@@ -3641,7 +3137,7 @@ namespace Protobuf.Lora.Frames {
             break;
           }
           case 18: {
-            global::Protobuf.Lora.Frames.TanwaFrame subBuilder = new global::Protobuf.Lora.Frames.TanwaFrame();
+            global::backend.Protobuf.Generated.TanwaFrame subBuilder = new global::backend.Protobuf.Generated.TanwaFrame();
             if (frameCase_ == FrameOneofCase.TanwaFrame) {
               subBuilder.MergeFrom(TanwaFrame);
             }
@@ -3650,7 +3146,7 @@ namespace Protobuf.Lora.Frames {
             break;
           }
           case 26: {
-            global::Protobuf.Lora.Frames.AppFrame subBuilder = new global::Protobuf.Lora.Frames.AppFrame();
+            global::backend.Protobuf.Generated.AppFrame subBuilder = new global::backend.Protobuf.Generated.AppFrame();
             if (frameCase_ == FrameOneofCase.AppFrame) {
               subBuilder.MergeFrom(AppFrame);
             }
