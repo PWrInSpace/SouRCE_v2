@@ -1,10 +1,9 @@
-using backend.Sensors.Domain;
-
 namespace backend.Sensors.Services;
 
 public interface ISensorRegistry
 {
-    IReadOnlyDictionary<string, ISensor> SensorsByProtoKey { get; }
-    IReadOnlyList<ValueSensor> ValueSensors { get; }
+    IReadOnlySet<string> ProtoKeys { get; }
+    IReadOnlyList<string> SensorNames { get; }
+    void ApplyUpdates(ReadOnlySpan<(string ProtoKey, double Value)> updates);
     IReadOnlyDictionary<string, double> GetSnapshot();
 }
