@@ -23,6 +23,8 @@ public abstract partial class LoRaParser<T>
 
     private int UnreadCount => _tail - _head;
     private int FreeSpace => _buffer.Length - _tail;
+    public LoRaParseStatistics Statistics =>
+        new(_framesParsed, _invalidLengthErrors, _checksumErrors, _payloadParseErrors);
 
     protected LoRaParser(ProtobufOptions options, ILogger logger)
     {
@@ -35,9 +37,6 @@ public abstract partial class LoRaParser<T>
         _errorLogThrottleInterval = options.ErrorLogThrottleInterval;
         _logger = logger;
     }
-
-    public LoRaParseStatistics Statistics =>
-        new(_framesParsed, _invalidLengthErrors, _checksumErrors, _payloadParseErrors);
 
     public void ParseIncomingData(ReadOnlySpan<byte> data, ICollection<T> parsedFrames)
     {
@@ -63,7 +62,7 @@ public abstract partial class LoRaParser<T>
 
     private void ParseBuffer(ICollection<T> parsedFrames)
     {
-        while (UnreadCount >= LoRaFraming.SFrameOverhead)
+        while (UnreadCount >= LoRaFraming.FrameOverhead)
         {
             ReadOnlySpan<byte> unread = _buffer.AsSpan(_head, UnreadCount);
             int startOffset = unread.IndexOf(_startByte);
@@ -79,7 +78,7 @@ public abstract partial class LoRaParser<T>
                 continue;
             }
 
-            byte payloadLength = _buffer[_head + LoRaFraming.SStartByteLength];
+            byte payloadLength = _buffer[_head + LoRaFraming.StartByteLength];
             if (payloadLength == 0 || payloadLength > _maxPayloadSize)
             {
                 _invalidLengthErrors++;
@@ -92,14 +91,14 @@ public abstract partial class LoRaParser<T>
                 continue;
             }
 
-            int totalFrameSize = LoRaFraming.SFrameOverhead + payloadLength;
+            int totalFrameSize = LoRaFraming.FrameOverhead + payloadLength;
             if (UnreadCount < totalFrameSize)
             {
                 break;
             }
 
-            ReadOnlySpan<byte> payload = _buffer.AsSpan(_head + LoRaFraming.SHeaderLength, payloadLength);
-            byte expectedChecksum = _buffer[_head + LoRaFraming.SHeaderLength + payloadLength];
+            ReadOnlySpan<byte> payload = _buffer.AsSpan(_head + LoRaFraming.HeaderLength, payloadLength);
+            byte expectedChecksum = _buffer[_head + LoRaFraming.HeaderLength + payloadLength];
             byte calculatedChecksum = LoRaFraming.CalculateChecksum(payload);
 
             if (calculatedChecksum != expectedChecksum)
@@ -136,8 +135,7 @@ public abstract partial class LoRaParser<T>
             return;
         }
 
-        _head = 0;
-        _tail = 0;
+        Reset();
     }
 
     private void CompactBuffer()

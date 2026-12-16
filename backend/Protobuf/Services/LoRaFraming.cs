@@ -2,12 +2,12 @@ namespace backend.Protobuf.Services;
 
 internal static class LoRaFraming
 {
-    public const int SStartByteLength = 1;
-    public const int SLengthPrefixLength = 1;
-    public const int SChecksumLength = 1;
-    public const int SMaxPayloadSize = 252;
-    public const int SHeaderLength = SStartByteLength + SLengthPrefixLength;
-    public const int SFrameOverhead = SHeaderLength + SChecksumLength;
+    public const int StartByteLength = 1;
+    public const int LengthPrefixLength = 1;
+    public const int ChecksumLength = 1;
+    public const int MaxPayloadSize = 252;
+    public const int HeaderLength = StartByteLength + LengthPrefixLength;
+    public const int FrameOverhead = HeaderLength + ChecksumLength;
 
     public static byte CalculateChecksum(ReadOnlySpan<byte> payload)
     {
