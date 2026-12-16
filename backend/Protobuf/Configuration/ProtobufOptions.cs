@@ -10,9 +10,8 @@ public sealed class ProtobufOptions
 
     public void Validate()
     {
-        ArgumentOutOfRangeException.ThrowIfNegative(StartByte);
         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(MaxPayloadSize);
-        ArgumentOutOfRangeException.ThrowIfGreaterThan(252, MaxPayloadSize);
+        ArgumentOutOfRangeException.ThrowIfGreaterThan(MaxPayloadSize, 252);
         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(ErrorLogThrottleInterval);
     }
 }

@@ -33,9 +33,7 @@ public sealed class SensorRegistry : ISensorRegistry
 
             if (dto is null)
             {
-                throw new ArgumentException(
-                    $"Sensor definition for key '{protoKey}' cannot be null.",
-                    nameof(config));
+                throw new ArgumentException($"Sensor definition for key '{protoKey}' cannot be null.", nameof(config));
             }
 
             ISensor sensor = factory.Build(dto);
