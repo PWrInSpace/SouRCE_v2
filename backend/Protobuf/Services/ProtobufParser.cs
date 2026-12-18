@@ -5,7 +5,8 @@ using Google.Protobuf;
 
 namespace backend.Protobuf.Services;
 
-public partial class ProtobufParser(ProtobufOptions options, ILogger logger) : LoRaParser<LoRaFrame>(options, logger)
+public sealed class ProtobufParser(ProtobufOptions options, ILogger<ProtobufParser> logger)
+    : LoRaParser<LoRaFrame>(options, logger)
 {
     protected override bool TryParsePayload(ReadOnlySpan<byte> payload, [NotNullWhen(true)] out LoRaFrame? frame)
     {
@@ -27,7 +28,4 @@ public partial class ProtobufParser(ProtobufOptions options, ILogger logger) : L
             return false;
         }
     }
-
-    [LoggerMessage(LogLevel.Warning, "Invalid LoRa frame type {LoRaFrameType}.")]
-    partial void LogInvalidLoRaFrameType(string loraFrameType);
 }
