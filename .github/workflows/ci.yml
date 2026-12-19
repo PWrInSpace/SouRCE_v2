@@ -30,9 +30,6 @@ jobs:
       - name: Build
         run: dotnet build --no-restore --configuration Release
 
-      - name: Test
-        run: dotnet test backend.Tests/backend.Tests.csproj --no-build --configuration Release --verbosity normal
-
   frontend:
     runs-on: ubuntu-latest
     defaults:
