@@ -60,7 +60,7 @@ project.assets.json
 # Rider / ReSharper
 _ReSharper*/
 *.[Rr]e[Ss]harper
-*.DotSettings.user
+*.DotSettings*
 riderModule.iml
 
 # Opcjonalne ignorowanie lokalnych konfiguracji (np. hasła do DB)
