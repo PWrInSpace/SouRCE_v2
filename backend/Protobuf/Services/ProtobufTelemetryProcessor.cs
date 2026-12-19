@@ -6,9 +6,22 @@ using Google.Protobuf.Reflection;
 
 namespace backend.Protobuf.Services;
 
-public sealed partial class ProtobufTelemetryProcessor(ISensorRegistry sensorRegistry, ILogger logger)
-    : ITelemetryFrameProcessor
+public sealed partial class ProtobufTelemetryProcessor : ITelemetryFrameProcessor
 {
+    private readonly ISensorRegistry _sensorRegistry;
+    private readonly ILogger<ProtobufTelemetryProcessor> _logger;
+
+    public ProtobufTelemetryProcessor(ISensorRegistry sensorRegistry, ILogger<ProtobufTelemetryProcessor> logger)
+    {
+        ArgumentNullException.ThrowIfNull(sensorRegistry);
+        ArgumentNullException.ThrowIfNull(logger);
+
+        _sensorRegistry = sensorRegistry;
+        _logger = logger;
+
+        Validate();
+    }
+
     public void Process(LoRaFrame frame)
     {
         ArgumentNullException.ThrowIfNull(frame);
@@ -35,7 +48,7 @@ public sealed partial class ProtobufTelemetryProcessor(ISensorRegistry sensorReg
 
         foreach (FieldDescriptor field in message.Descriptor.Fields.InFieldNumberOrder())
         {
-            if (!field.Accessor.HasValue(message) || !sensorRegistry.ProtoKeys.Contains(field.Name))
+            if (!field.Accessor.HasValue(message) || !_sensorRegistry.ProtoKeys.Contains(field.Name))
             {
                 continue;
             }
@@ -50,18 +63,44 @@ public sealed partial class ProtobufTelemetryProcessor(ISensorRegistry sensorReg
             updates.Add((field.Name, value));
         }
 
-        if (updates.Count != 0)
+        if (updates.Count == 0)
         {
             return;
         }
 
         try
         {
-            sensorRegistry.ApplyUpdates(CollectionsMarshal.AsSpan(updates));
+            _sensorRegistry.ApplyUpdates(CollectionsMarshal.AsSpan(updates));
         }
         catch (ArgumentException ex)
         {
             LogSensorUpdateFailed(message.Descriptor.Name, ex);
+        }
+    }
+
+    private void Validate()
+    {
+        HashSet<string> protoKeys = new(_sensorRegistry.ProtoKeys, StringComparer.Ordinal);
+
+        foreach (FieldDescriptor field in MCBFrame.Descriptor.Fields.InFieldNumberOrder())
+        {
+            if (!protoKeys.Remove(field.Name))
+            {
+                LogLoRaFrameFieldInvalid(field.Name);
+            }
+        }
+
+        foreach (FieldDescriptor field in TanwaFrame.Descriptor.Fields.InFieldNumberOrder())
+        {
+            if (!protoKeys.Remove(field.Name))
+            {
+                LogLoRaFrameFieldInvalid(field.Name);
+            }
+        }
+
+        foreach (string protoKey in protoKeys)
+        {
+            LogSensorFieldInvalid(protoKey);
         }
     }
 
@@ -75,7 +114,13 @@ public sealed partial class ProtobufTelemetryProcessor(ISensorRegistry sensorReg
         _ => null
     };
 
-    [LoggerMessage (LogLevel.Warning, "Invalid LoRa frame type {LoRaFrameType}")]
+    [LoggerMessage(LogLevel.Warning, "LoRa frame field {FieldName} doesn't have a registered sensor.")]
+    partial void LogLoRaFrameFieldInvalid(string fieldName);
+
+    [LoggerMessage(LogLevel.Warning, "Sensor {ProtoKey} doesn't have a registered LoRa field.")]
+    partial void LogSensorFieldInvalid(string protoKey);
+
+    [LoggerMessage(LogLevel.Warning, "Invalid LoRa frame type {LoRaFrameType}")]
     partial void LogInvalidLoraFrameType(LoRaFrame.FrameOneofCase loRaFrameType);
 
     [LoggerMessage(LogLevel.Warning, "Failed to convert protobuf field {FieldName} with value {RawValue} to double.")]

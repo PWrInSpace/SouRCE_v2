@@ -13,9 +13,9 @@ public abstract partial class LoRaParser<T>
     private readonly ILogger _logger;
     private readonly int _maxPayloadSize;
     private readonly byte _startByte;
+
     private long _checksumErrors;
     private long _framesParsed;
-
     private int _head;
     private long _invalidLengthErrors;
     private long _payloadParseErrors;
