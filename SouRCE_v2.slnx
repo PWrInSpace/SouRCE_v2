@@ -11,7 +11,8 @@
     <File Path=".gitignore" />
     <File Path="proto/frames.proto" />
     <File Path="README.md" />
-    <File Path=".github/workflows/ci.yml"/>
+    <File Path=".github/workflows/ci.yml" />
   </Folder>
   <Project Path="backend/backend.csproj" />
+  <Project Path="backend.Tests/backend.Tests.csproj" />
 </Solution>
