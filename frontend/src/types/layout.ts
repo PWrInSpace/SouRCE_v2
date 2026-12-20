@@ -1,8 +1,4 @@
-interface BaseWidget {
-  id: string
-}
-
-export interface MetricTileWidget extends BaseWidget {
+export type MetricTileWidget = {
   type: 'metric-tile'
   sensorId: string
   title: string
@@ -14,27 +10,27 @@ export interface MetricTileWidget extends BaseWidget {
   warnMax?: number
 }
 
-export interface IndicatorItem {
+export type IndicatorItem = {
   sensorId: string
   label: string
   activeWhen?: number
 }
 
-export interface IndicatorGroupWidget extends BaseWidget {
+export type IndicatorGroupWidget = {
   type: 'indicator-group'
   title?: string
   orientation?: 'horizontal' | 'vertical'
   items: IndicatorItem[]
 }
 
-export interface ActuatorAction {
+export type ActuatorAction = {
   label: string
   commandId: string
   payload?: string
   variant?: 'primary' | 'secondary' | 'danger'
 }
 
-export interface ActuatorRowWidget extends BaseWidget {
+export type ActuatorRowWidget = {
   type: 'actuator-row'
   label: string
   indicatorSensorId?: string
@@ -46,7 +42,7 @@ export interface ActuatorRowWidget extends BaseWidget {
   }
 }
 
-export interface CommandInputWidget extends BaseWidget {
+export type CommandInputWidget = {
   type: 'command-input'
   label: string
   commandId: string
@@ -55,7 +51,7 @@ export interface CommandInputWidget extends BaseWidget {
   placeholder?: string
 }
 
-export interface ChartTileWidget extends BaseWidget {
+export type ChartTileWidget = {
   type: 'chart-tile'
   title: string
   sensorIds: string[]
@@ -63,7 +59,7 @@ export interface ChartTileWidget extends BaseWidget {
   windowSeconds?: number
 }
 
-export interface MapWidgetConfig extends BaseWidget {
+export type MapWidgetConfig = {
   type: 'map-widget'
   title?: string
   latSensorId: string
