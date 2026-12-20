@@ -25,13 +25,13 @@ jobs:
           dotnet-version: 10.0.x
 
       - name: Restore dependencies
-        run: dotnet restore
+        run: dotnet restore SouRCE_v2.slnx
 
       - name: Build
-        run: dotnet build --no-restore --configuration Release
+        run: dotnet build SouRCE_v2.slnx --no-restore --configuration Release
 
       - name: Test
-        run: dotnet test backend.Tests/backend.Tests.csproj --no-build --configuration Release --verbosity normal
+        run: dotnet test SouRCE_v2.slnx --no-build --configuration Release --verbosity normal
 
   frontend:
     runs-on: ubuntu-latest
