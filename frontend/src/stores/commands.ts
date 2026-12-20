@@ -10,5 +10,8 @@ export const useCommandsStore = defineStore('commands', () => {
     return values.value[commandId]
   }
 
-  return { values, getValue }
+  return {
+    values,
+    getValue,
+  }
 })

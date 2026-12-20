@@ -27,5 +27,13 @@ export const useConnectionsStore = defineStore('connections', () => {
     activeSourceName.value = null
   }
 
-  return { status, lastError, activeSourceName, isConnected, setStatus, setSourceName, reset }
+  return {
+    status,
+    lastError,
+    activeSourceName,
+    isConnected,
+    setStatus,
+    setSourceName,
+    reset
+  }
 })

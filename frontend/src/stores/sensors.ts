@@ -1,10 +1,11 @@
 import { defineStore } from 'pinia'
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import type { SensorSnapshot, SensorValue } from '@/types/sensors'
 
 export const useSensorsStore = defineStore('sensors', () => {
   const values = ref<SensorSnapshot>({})
   const lastUpdatedAt = ref<number | null>(null)
+  const sensorCount = computed(() => Object.keys(values).length)
 
   function applySnapshot(snapshot: SensorSnapshot, timestamp: number = Date.now()): void {
     Object.assign(values.value, snapshot)
@@ -29,5 +30,14 @@ export const useSensorsStore = defineStore('sensors', () => {
     lastUpdatedAt.value = null
   }
 
-  return { values, lastUpdatedAt, applySnapshot, replaceSnapshot, getValue, isActive, reset }
+  return {
+    values,
+    lastUpdatedAt,
+    sensorCount,
+    applySnapshot,
+    replaceSnapshot,
+    getValue,
+    isActive,
+    reset,
+  }
 })
