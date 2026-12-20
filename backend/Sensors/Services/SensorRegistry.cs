@@ -6,8 +6,12 @@ namespace backend.Sensors.Services;
 
 public sealed class SensorRegistry : ISensorRegistry
 {
-    public IReadOnlyDictionary<string, ISensor> SensorsByProtoKey { get; }
-    public IReadOnlyList<ValueSensor> ValueSensors { get; }
+    private readonly Lock _stateLock = new();
+    private readonly Dictionary<string, ISensor> _sensorsByProtoKey;
+    private readonly ValueSensor[] _valueSensors;
+
+    public IReadOnlySet<string> ProtoKeys { get; }
+    public IReadOnlyList<string> SensorNames { get; }
 
     public SensorRegistry(SensorConfigDto config, SensorFactory factory)
     {
@@ -17,6 +21,7 @@ public sealed class SensorRegistry : ISensorRegistry
 
         Dictionary<string, ISensor> byProtoKey = new(StringComparer.Ordinal);
         List<ValueSensor> valueSensors = [];
+        List<string> sensorNames = [];
         HashSet<string> seenNames = new(StringComparer.Ordinal);
 
         foreach ((string protoKey, SensorDto dto) in config.Sensors)
@@ -28,9 +33,7 @@ public sealed class SensorRegistry : ISensorRegistry
 
             if (dto is null)
             {
-                throw new ArgumentException(
-                    $"Sensor definition for key '{protoKey}' cannot be null.",
-                    nameof(config));
+                throw new ArgumentException($"Sensor definition for key '{protoKey}' cannot be null.", nameof(config));
             }
 
             ISensor sensor = factory.Build(dto);
@@ -45,13 +48,65 @@ public sealed class SensorRegistry : ISensorRegistry
                 }
 
                 valueSensors.Add(leaf);
+                sensorNames.Add(leaf.Name);
             }
         }
 
-        SensorsByProtoKey = new ReadOnlyDictionary<string, ISensor>(byProtoKey);
-        ValueSensors = valueSensors.AsReadOnly();
+        _sensorsByProtoKey = byProtoKey;
+        _valueSensors = [.. valueSensors];
+        ProtoKeys = new ReadOnlySet<string>(new HashSet<string>(byProtoKey.Keys, StringComparer.Ordinal));
+        SensorNames = sensorNames.AsReadOnly();
     }
 
-    public IReadOnlyDictionary<string, double> GetSnapshot() =>
-        ValueSensors.ToDictionary(sensor => sensor.Name, sensor => sensor.Value);
+    public void ApplyUpdates(ReadOnlySpan<(string ProtoKey, double Value)> updates)
+    {
+        if (updates.IsEmpty)
+        {
+            return;
+        }
+
+        (ISensor Sensor, double Value)[] resolved = new (ISensor Sensor, double Value)[updates.Length];
+        for (int i = 0; i < updates.Length; i++)
+        {
+            (string protoKey, double value) = updates[i];
+            if (string.IsNullOrWhiteSpace(protoKey))
+            {
+                throw new ArgumentException("Protobuf sensor key cannot be null or whitespace.", nameof(updates));
+            }
+
+            if (!_sensorsByProtoKey.TryGetValue(protoKey, out ISensor? sensor))
+            {
+                throw new KeyNotFoundException($"Sensor with protobuf key '{protoKey}' is not registered.");
+            }
+
+            if (sensor is CompositeSensor)
+            {
+                CompositeSensor.ValidateValue(value);
+            }
+
+            resolved[i] = (sensor, value);
+        }
+
+        lock (_stateLock)
+        {
+            foreach ((ISensor sensor, double value) in resolved)
+            {
+                sensor.UpdateValue(value);
+            }
+        }
+    }
+
+    public IReadOnlyDictionary<string, double> GetSnapshot()
+    {
+        lock (_stateLock)
+        {
+            Dictionary<string, double> snapshot = new(_valueSensors.Length, StringComparer.Ordinal);
+            foreach (ValueSensor sensor in _valueSensors)
+            {
+                snapshot.Add(sensor.Name, sensor.Value);
+            }
+
+            return snapshot;
+        }
+    }
 }

@@ -20,6 +20,26 @@ public sealed class CompositeSensor : ISensor
         _children = childList;
     }
 
+    public void UpdateValue(double newValue)
+    {
+        ValidateValue(newValue);
+        UpdateValue((uint)newValue);
+    }
+
+    public IEnumerable<ValueSensor> GetValueSensors() => _children.Select(child => child.Sensor);
+
+    public static void ValidateValue(double newValue)
+    {
+        if (!double.IsFinite(newValue) || newValue < uint.MinValue || newValue > uint.MaxValue ||
+            !double.IsInteger(newValue))
+        {
+            throw new ArgumentOutOfRangeException(
+                nameof(newValue),
+                newValue,
+                "CompositeSensor requires an exact 32-bit unsigned integer (fixed32) value.");
+        }
+    }
+
     private void UpdateValue(uint rawValue)
     {
         foreach (BitFieldSensor child in _children)
@@ -28,20 +48,6 @@ public sealed class CompositeSensor : ISensor
             child.Sensor.UpdateValue(extractedValue);
         }
     }
-
-    public void UpdateValue(double newValue)
-    {
-        if (!double.IsFinite(newValue) || newValue < uint.MinValue || newValue > uint.MaxValue ||
-            !double.IsInteger(newValue))
-        {
-            throw new ArgumentOutOfRangeException(nameof(newValue), newValue,
-                "CompositeSensor requires an exact 32-bit unsigned integer (fixed32) value.");
-        }
-
-        UpdateValue((uint)newValue);
-    }
-
-    public IEnumerable<ValueSensor> GetValueSensors() => _children.Select(child => child.Sensor);
 
     private static void ValidateChildren(IReadOnlyList<BitFieldSensor> children)
     {
