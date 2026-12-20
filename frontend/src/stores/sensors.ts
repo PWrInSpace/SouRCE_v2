@@ -5,7 +5,7 @@ import type { SensorSnapshot, SensorValue } from '@/types/sensors'
 export const useSensorsStore = defineStore('sensors', () => {
   const snapshot = ref<SensorSnapshot>({})
   const lastUpdatedAt = ref<number | null>(null)
-  const sensorCount = computed(() => Object.keys(snapshot).length)
+  const sensorCount = computed(() => Object.keys(snapshot.value).length)
 
   function applySnapshot(nextSnapshot: SensorSnapshot, timestamp: number = Date.now()): void {
     Object.assign(snapshot.value, nextSnapshot)
