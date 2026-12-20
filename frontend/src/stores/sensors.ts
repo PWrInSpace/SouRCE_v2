@@ -29,5 +29,5 @@ export const useSensorsStore = defineStore('sensors', () => {
     lastUpdatedAt.value = null
   }
 
-  return { lastUpdatedAt, applySnapshot, replaceSnapshot, getValue, isActive, reset }
+  return { values, lastUpdatedAt, applySnapshot, replaceSnapshot, getValue, isActive, reset }
 })
