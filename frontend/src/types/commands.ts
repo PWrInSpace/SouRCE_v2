@@ -19,6 +19,8 @@ export interface StandardCommandDefinition extends BaseCommandDefinition {
 
 export type CommandDefinition = ProtobufCommandDefinition | StandardCommandDefinition
 
+export type CommandCatalog = Record<string, CommandDefinition>
+
 export interface CommandExecutionRequest {
   commandId: string
   payload?: string
