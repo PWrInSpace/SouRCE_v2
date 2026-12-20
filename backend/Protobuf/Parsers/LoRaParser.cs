@@ -1,8 +1,9 @@
 using System.Diagnostics.CodeAnalysis;
 using backend.Protobuf.Configuration;
 using backend.Protobuf.Domain;
+using backend.Protobuf.Services;
 
-namespace backend.Protobuf.Services;
+namespace backend.Protobuf.Parsers;
 
 public abstract partial class LoRaParser<T>
 {
@@ -58,7 +59,7 @@ public abstract partial class LoRaParser<T>
         }
     }
 
-    protected abstract bool TryParsePayload(ReadOnlySpan<byte> payload, [NotNullWhen(true)] out T? frame);
+    protected abstract bool TryDecode(ReadOnlySpan<byte> payload, [NotNullWhen(true)] out T? frame);
 
     private void ParseBuffer(ICollection<T> parsedFrames)
     {
@@ -113,7 +114,7 @@ public abstract partial class LoRaParser<T>
                 continue;
             }
 
-            if (!TryParsePayload(payload, out T? frame))
+            if (!TryDecode(payload, out T? frame))
             {
                 _payloadParseErrors++;
                 if (ShouldLogError(_payloadParseErrors))

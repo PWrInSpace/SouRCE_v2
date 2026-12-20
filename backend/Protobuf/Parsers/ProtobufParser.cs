@@ -1,24 +1,23 @@
 using System.Diagnostics.CodeAnalysis;
 using backend.Protobuf.Configuration;
 using backend.Protobuf.Generated;
+using backend.Protobuf.Services;
 using Google.Protobuf;
 
-namespace backend.Protobuf.Services;
+namespace backend.Protobuf.Parsers;
 
-public sealed class ProtobufParser(ProtobufOptions options, ILogger<ProtobufParser> logger)
+public sealed class ProtobufParser(
+    ProtobufOptions options,
+    ITelemetryFrameProcessor frameProcessor,
+    ILogger<ProtobufParser> logger)
     : LoRaParser<LoRaFrame>(options, logger)
 {
-    protected override bool TryParsePayload(ReadOnlySpan<byte> payload, [NotNullWhen(true)] out LoRaFrame? frame)
+    protected override bool TryDecode(ReadOnlySpan<byte> payload, [NotNullWhen(true)] out LoRaFrame? frame)
     {
         try
         {
             LoRaFrame parsed = LoRaFrame.Parser.ParseFrom(payload);
-            if (parsed.FrameCase == LoRaFrame.FrameOneofCase.None)
-            {
-                frame = null;
-                return false;
-            }
-
+            frameProcessor.Process(parsed);
             frame = parsed;
             return true;
         }
