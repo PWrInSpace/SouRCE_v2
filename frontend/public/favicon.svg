@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="68 68 888 888" role="img" aria-label="PWr in Space SouRCE v2 logo">
+  <defs>
+    <clipPath id="shield-inner">
+      <path d="M 244.1,184.3 Q 256.2,171.0 274.2,171.0 L 749.8,171.0 Q 767.8,171.0 779.9,184.3 L 843.6,254.7 Q 853.0,265.1 853.0,279.1 L 853.0,587.0 Q 853.0,605.0 844.0,620.6 L 721.2,833.9 Q 710.3,853.0 688.3,853.0 L 335.7,853.0 Q 313.7,853.0 302.8,833.9 L 180.0,620.6 Q 171.0,605.0 171.0,587.0 L 171.0,279.1 Q 171.0,265.1 180.4,254.7 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer mission shield border -->
+  <path d="M 185.8,120.6 Q 218.0,85.0 266.0,85.0 L 758.0,85.0 Q 806.0,85.0 838.2,120.6 L 910.8,200.9 Q 939.0,232.0 939.0,274.0 L 939.0,582.0 Q 939.0,628.0 916.1,667.9 L 787.9,890.5 Q 760.0,939.0 704.0,939.0 L 320.0,939.0 Q 264.0,939.0 236.1,890.5 L 107.9,667.9 Q 85.0,628.0 85.0,582.0 L 85.0,274.0 Q 85.0,232.0 113.2,200.9 Z" fill="#000000"/>
+
+  <!-- Inner artwork window -->
+  <g clip-path="url(#shield-inner)">
+    <!-- Deep navy sky -->
+    <rect x="160" y="160" width="704" height="704" fill="#061324"/>
+
+    <!-- Concentric radar rings -->
+    <circle cx="512" cy="512" r="342" fill="#092A3F"/>
+    <circle cx="512" cy="512" r="288" fill="#0E5A76"/>
+    <circle cx="512" cy="512" r="215" fill="#00B0D6"/>
+    <circle cx="512" cy="512" r="148" fill="#01E29F"/>
+
+    <!-- Radar crosshair grid and inner reticle -->
+    <g fill="none" stroke="#16607B" stroke-width="4" opacity="0.9">
+      <line x1="512" y1="168" x2="512" y2="856"/>
+      <line x1="168" y1="512" x2="856" y2="512"/>
+      <line x1="180" y1="180" x2="844" y2="844"/>
+      <line x1="844" y1="180" x2="180" y2="844"/>
+      <circle cx="512" cy="512" r="76"/>
+      <circle cx="512" cy="512" r="148"/>
+    </g>
+
+    <!-- Upper corner 4-point stars -->
+    <g fill="#FFFFFF">
+      <path d="M 232.0,320.0 L 236.2,339.8 L 256.0,344.0 L 236.2,348.2 L 232.0,368.0 L 227.8,348.2 L 208.0,344.0 L 227.8,339.8 Z"/>
+    <path d="M 285.0,223.0 L 287.8,235.2 L 300.0,238.0 L 287.8,240.8 L 285.0,253.0 L 282.2,240.8 L 270.0,238.0 L 282.2,235.2 Z"/>
+    <path d="M 365.0,294.0 L 366.8,302.2 L 375.0,304.0 L 366.8,305.8 L 365.0,314.0 L 363.2,305.8 L 355.0,304.0 L 363.2,302.2 Z"/>
+    <path d="M 694.0,221.0 L 696.8,233.2 L 709.0,236.0 L 696.8,238.8 L 694.0,251.0 L 691.2,238.8 L 679.0,236.0 L 691.2,233.2 Z"/>
+    <path d="M 792.0,318.0 L 794.4,328.6 L 805.0,331.0 L 794.4,333.4 L 792.0,344.0 L 789.6,333.4 L 779.0,331.0 L 789.6,328.6 Z"/>
+    </g>
+
+    <!-- Left uplink radio wave arcs (orange) -->
+    <g fill="none" stroke="#FE9003" stroke-width="16" stroke-linecap="butt">
+      <path d="M 362.20,571.01 A 161.0,161.0 0 0 1 362.20,452.99"/>
+    <path d="M 331.48,598.10 A 200.0,200.0 0 0 1 331.48,425.90"/>
+    <path d="M 302.09,628.35 A 240.0,240.0 0 0 1 302.09,395.65"/>
+    </g>
+
+    <!-- Right downlink radio wave arcs (cyan) -->
+    <g fill="none" stroke="#04D8FD" stroke-width="16" stroke-linecap="butt">
+      <path d="M 661.80,452.99 A 161.0,161.0 0 0 1 661.80,571.01"/>
+    <path d="M 692.52,425.90 A 200.0,200.0 0 0 1 692.52,598.10"/>
+    <path d="M 721.91,395.65 A 240.0,240.0 0 0 1 721.91,628.35"/>
+    </g>
+
+    <!-- Bottom telemetry oscilloscope waveform -->
+    <g fill="none" stroke="#08E3A3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 220,751 L 274,751 L 288,720 L 305,774 L 324,681 L 347,809 L 373,666 L 391,776 L 408,718 L 424,751 L 460,751"/>
+      <path d="M 804,751 L 750,751 L 736,720 L 719,774 L 700,681 L 677,809 L 651,666 L 633,776 L 616,718 L 600,751 L 564,751"/>
+    </g>
+
+    <!-- Solid black sounding rocket silhouette (GNIAZDO style) -->
+    <path d="M 512,256 C 526,282 537,326 537,372 L 537,670 L 583,740 L 583,779 L 537,764 L 537,780 L 523,780 L 520,788 L 504,788 L 501,780 L 487,780 L 487,764 L 441,779 L 441,740 L 487,670 L 487,372 C 487,326 498,282 512,256 Z" fill="#000000"/>
+  </g>
+
+  <!-- Crisp white inner shield outline -->
+  <path d="M 244.1,184.3 Q 256.2,171.0 274.2,171.0 L 749.8,171.0 Q 767.8,171.0 779.9,184.3 L 843.6,254.7 Q 853.0,265.1 853.0,279.1 L 853.0,587.0 Q 853.0,605.0 844.0,620.6 L 721.2,833.9 Q 710.3,853.0 688.3,853.0 L 335.7,853.0 Q 313.7,853.0 302.8,833.9 L 180.0,620.6 Q 171.0,605.0 171.0,587.0 L 171.0,279.1 Q 171.0,265.1 180.4,254.7 Z" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round"/>
+
+  <!-- Left Polish flag bar (white top, red bottom) -->
+  <rect x="102" y="303" width="48" height="119" fill="#FFFFFF"/>
+  <rect x="102" y="422" width="48" height="119" fill="#EC041E"/>
+
+  <!-- Right Polish flag bar (white top, red bottom) -->
+  <rect x="874" y="303" width="48" height="119" fill="#FFFFFF"/>
+  <rect x="874" y="422" width="48" height="119" fill="#EC041E"/>
+
+  <!-- Pure vector border typography (zero external fonts) -->
+  <g transform="translate(332.60,108.00) scale(0.3900)" fill="none" stroke="#FFFFFF" stroke-width="20.51" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M 8,100 L 8,8 Q 8,4 12,4 L 52,4 Q 70,4 70,22 L 70,38 Q 70,56 52,56 L 8,56" transform="translate(0.0,0)"/>
+    <path d="M 6,0 L 22,92 Q 23,96 27,96 Q 31,96 32,92 L 51,22 Q 53,16 55,22 L 74,92 Q 75,96 79,96 Q 83,96 84,92 L 100,0" transform="translate(92.0,0)"/>
+    <path d="M 8,100 L 8,36 Q 8,30 14,30 L 46,30" transform="translate(214.0,0)"/>
+    <path d="M 11,0 L 11,17" transform="translate(336.0,0)"/>
+    <path d="M 11,34 L 11,100" transform="translate(336.0,0)"/>
+    <path d="M 8,100 L 8,30" transform="translate(374.0,0)"/>
+    <path d="M 8,44 Q 8,30 22,30 L 44,30 Q 58,30 58,44 L 58,100" transform="translate(374.0,0)"/>
+    <path d="M 70,18 Q 70,4 54,4 L 24,4 Q 8,4 8,20 L 8,32 Q 8,48 24,48 L 54,48 Q 70,48 70,64 L 70,80 Q 70,96 54,96 L 24,96 Q 8,96 8,80" transform="translate(512.0,0)"/>
+    <path d="M 8,128 L 8,30" transform="translate(606.0,0)"/>
+    <path d="M 8,44 Q 8,30 22,30 L 46,30 Q 60,30 60,44 L 60,82 Q 60,96 46,96 L 22,96 Q 8,96 8,82" transform="translate(606.0,0)"/>
+    <path d="M 12,30 L 46,30 Q 60,30 60,44 L 60,100" transform="translate(690.0,0)"/>
+    <path d="M 60,64 L 22,64 Q 8,64 8,78 L 8,82 Q 8,96 22,96 L 46,96 Q 60,96 60,84" transform="translate(690.0,0)"/>
+    <path d="M 58,44 Q 58,30 44,30 L 22,30 Q 8,30 8,44 L 8,82 Q 8,96 22,96 L 44,96 Q 58,96 58,82" transform="translate(774.0,0)"/>
+    <path d="M 8,63 L 58,63 L 58,44 Q 58,30 44,30 L 22,30 Q 8,30 8,44 L 8,82 Q 8,96 22,96 L 46,96 Q 56,96 58,86" transform="translate(854.0,0)"/>
+  </g>
+  <g transform="translate(361.85,876.00) scale(0.3900)" fill="none" stroke="#FFFFFF" stroke-width="20.51" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M 70,18 Q 70,4 54,4 L 24,4 Q 8,4 8,20 L 8,32 Q 8,48 24,48 L 54,48 Q 70,48 70,64 L 70,80 Q 70,96 54,96 L 24,96 Q 8,96 8,80" transform="translate(0.0,0)"/>
+    <path d="M 22,30 L 46,30 Q 60,30 60,44 L 60,82 Q 60,96 46,96 L 22,96 Q 8,96 8,82 L 8,44 Q 8,30 22,30 Z" transform="translate(96.0,0)"/>
+    <path d="M 8,30 L 8,82 Q 8,96 22,96 L 44,96 Q 58,96 58,82 L 58,30" transform="translate(182.0,0)"/>
+    <path d="M 58,82 L 58,100" transform="translate(182.0,0)"/>
+    <path d="M 8,100 L 8,8 Q 8,4 12,4 L 52,4 Q 70,4 70,22 L 70,36 Q 70,54 52,54 L 8,54" transform="translate(266.0,0)"/>
+    <path d="M 44,54 L 70,100" transform="translate(266.0,0)"/>
+    <path d="M 70,22 Q 70,4 52,4 L 26,4 Q 8,4 8,22 L 8,78 Q 8,96 26,96 L 52,96 Q 70,96 70,78" transform="translate(362.0,0)"/>
+    <path d="M 70,4 L 12,4 Q 8,4 8,8 L 8,92 Q 8,96 12,96 L 70,96" transform="translate(456.0,0)"/>
+    <path d="M 8,50 L 60,50" transform="translate(456.0,0)"/>
+    <path d="M 5,28 L 32,92 Q 34,96 36,92 L 63,28" transform="translate(606.0,0)"/>
+    <path d="M 8,20 Q 8,4 24,4 L 54,4 Q 70,4 70,20 L 70,34 Q 70,50 54,50 L 24,50 Q 8,50 8,66 L 8,96 L 74,96" transform="translate(692.0,0)"/>
+  </g>
+</svg>

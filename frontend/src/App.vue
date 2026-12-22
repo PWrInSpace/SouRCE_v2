@@ -2,7 +2,7 @@
 
 <template>
   <main>
-    <h1>SouRCE_v2</h1>
+    <h1>SouRCE v2 - Sounding Rocket Control Environment v2</h1>
   </main>
 </template>
 
