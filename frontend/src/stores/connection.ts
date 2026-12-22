@@ -2,7 +2,7 @@ import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 import type { ConnectionStatus } from '@/types/connections'
 
-export const useConnectionsStore = defineStore('connections', () => {
+export const useConnectionStore = defineStore('connection', () => {
   const status = ref<ConnectionStatus>('disconnected')
   const lastError = ref<string | null>(null)
   const activeSourceName = ref<string | null>(null)

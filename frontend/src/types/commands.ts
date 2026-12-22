@@ -1,23 +1,23 @@
-interface BaseCommandDefinition {
+interface BaseCommandConfig {
   id: string
   description: string
   isFinal: boolean
   payload?: string
 }
 
-export interface ProtobufCommandDefinition extends BaseCommandDefinition {
+export interface ProtobufCommandConfig extends BaseCommandConfig {
   kind: 'protobuf'
   device: string
   system: string
   command: string
 }
 
-export interface StandardCommandDefinition extends BaseCommandDefinition {
+export interface StandardCommandConfig extends BaseCommandConfig {
   kind: 'standard'
   value: string
 }
 
-export type CommandDefinition = ProtobufCommandDefinition | StandardCommandDefinition
+export type CommandDefinition = ProtobufCommandConfig | StandardCommandConfig
 
 export type CommandCatalog = Record<string, CommandDefinition>
 
