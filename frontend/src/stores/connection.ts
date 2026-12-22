@@ -34,6 +34,6 @@ export const useConnectionStore = defineStore('connection', () => {
     isConnected,
     setStatus,
     setSourceName,
-    reset
+    reset,
   }
 })
