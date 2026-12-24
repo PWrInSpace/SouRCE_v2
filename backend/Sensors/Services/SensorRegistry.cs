@@ -36,7 +36,7 @@ public sealed class SensorRegistry : ISensorRegistry
             ISensor sensor = factory.Build(dto);
             byProtoKey.Add(protoKey, sensor);
 
-            foreach (ValueSensor leaf in sensor.GetValueSensors())
+            foreach (ValueSensor leaf in sensor.ValueSensors())
             {
                 if (!seenNames.Add(leaf.Name))
                 {

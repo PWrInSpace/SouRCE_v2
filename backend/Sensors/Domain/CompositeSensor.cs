@@ -41,7 +41,7 @@ public sealed class CompositeSensor : ISensor
         UpdateValue((uint)newValue);
     }
 
-    public IEnumerable<ValueSensor> GetValueSensors() => _children.Select(child => child.Sensor);
+    public IEnumerable<ValueSensor> ValueSensors() => _children.Select(child => child.Sensor);
 
     private static void ValidateChildren(IReadOnlyList<BitFieldSensor> children)
     {

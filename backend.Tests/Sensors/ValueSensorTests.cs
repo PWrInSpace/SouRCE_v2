@@ -54,7 +54,7 @@ public sealed class ValueSensorTests
     {
         ValueSensor sensor = new("temperature");
 
-        ValueSensor[] leaves = sensor.GetValueSensors().ToArray();
+        ValueSensor[] leaves = sensor.ValueSensors().ToArray();
 
         ValueSensor leaf = Assert.Single(leaves);
         Assert.Same(sensor, leaf);
