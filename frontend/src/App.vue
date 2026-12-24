@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import GlobalBar from '@/components/shell/GlobalBar.vue'
-import TopNavBar from '@/components/shell/TopNavBar.vue'
 import { MockSensorSource } from '@/services/mockSensorSource'
 import type { SensorSource } from '@/services/sensorSource'
 import { useConnectionStore } from '@/stores/connection'
 import { useLayoutStore } from '@/stores/layout'
 import { useSensorsStore } from '@/stores/sensors'
+import TopNavBar from '@/components/shell/TopNavBar.vue'
+import BottomBar from '@/components/shell/BottomBar.vue'
+import LeftBar from '@/components/shell/LeftBar.vue'
+import RightBar from '@/components/shell/RightBar.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -41,10 +43,14 @@ onUnmounted(() => {
 <template>
   <div class="app-shell">
     <TopNavBar />
-    <main class="app-main">
-      <RouterView />
-    </main>
-    <GlobalBar />
+    <div class="app-body">
+      <LeftBar />
+      <main class="app-main">
+        <RouterView />
+      </main>
+      <RightBar />
+    </div>
+    <BottomBar />
   </div>
 </template>
 
@@ -53,6 +59,11 @@ onUnmounted(() => {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
 }
 
 .app-main {

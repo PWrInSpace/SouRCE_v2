@@ -17,6 +17,28 @@ export const INITIAL_MOCK_SNAPSHOT: SensorSnapshot = {
 export const MOCK_WORKSPACE: WorkspaceConfig = {
   version: '1.0',
   title: 'SouRCE Mission Control (Mock)',
+  leftBar: {
+    id: 'left-bar',
+    type: 'columns',
+    columns: [
+      {
+        id: 'bb-sep-1',
+        type: 'widget',
+        widget: { type: 'indicator', sensorId: 'SEP_1', label: 'SEP 1' },
+      },
+    ],
+  },
+  rightBar: {
+    id: 'right-bar',
+    type: 'columns',
+    columns: [
+      {
+        id: 'bb-sep-1',
+        type: 'widget',
+        widget: { type: 'indicator', sensorId: 'SEP_1', label: 'SEP 1' },
+      },
+    ],
+  },
   bottomBar: {
     id: 'bottom-bar',
     type: 'columns',
