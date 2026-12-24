@@ -20,10 +20,7 @@ public sealed class SerialPortFactory : ISerialPortFactory
         _loggerFactory = loggerFactory;
     }
 
-    public IReadOnlyList<string> GetAvailablePorts()
-    {
-        return SerialPort.GetPortNames();
-    }
+    public IReadOnlyList<string> GetAvailablePorts() => SerialPort.GetPortNames();
 
     public IDataProvider<byte, byte[]> Create(string portName)
     {

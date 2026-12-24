@@ -213,10 +213,8 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
         }
     }
 
-    private void OnErrorReceived(object sender, SerialErrorReceivedEventArgs e)
-    {
+    private void OnErrorReceived(object sender, SerialErrorReceivedEventArgs e) =>
         LogSerialHardwareError(PortName, e.EventType);
-    }
 
     [LoggerMessage(LogLevel.Information, "Port {PortName} is already open.")]
     partial void LogPortIsAlreadyOpen(string portName);
@@ -230,7 +228,8 @@ public sealed partial class SerialPortMonitor : IDataProvider<byte, byte[]>
     [LoggerMessage(LogLevel.Warning, "Attempted to write to closed port {PortName}.")]
     partial void LogWriteOnClosedPort(string portName);
 
-    [LoggerMessage(LogLevel.Warning, "Channel buffer overflow on port {PortName}. Total dropped bytes: {TotalDropped}.")]
+    [LoggerMessage(LogLevel.Warning,
+        "Channel buffer overflow on port {PortName}. Total dropped bytes: {TotalDropped}.")]
     partial void LogChannelBytesDropped(string portName, long totalDropped);
 
     [LoggerMessage(LogLevel.Warning, "Serial hardware error {ErrorType} on port {PortName}.")]

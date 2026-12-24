@@ -8,9 +8,9 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
     private static readonly StringComparer s_portNameComparer =
         OperatingSystem.IsWindows() ? StringComparer.OrdinalIgnoreCase : StringComparer.Ordinal;
 
+    private readonly Dictionary<string, IDataProvider<byte, byte[]>> _connections = new(s_portNameComparer);
     private readonly ISerialPortFactory _factory;
     private readonly ILogger<SerialPortManager> _logger;
-    private readonly Dictionary<string, IDataProvider<byte, byte[]>> _connections = new(s_portNameComparer);
     private readonly Lock _syncLock = new();
     private bool _disposed;
 
@@ -21,6 +21,28 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
 
         _factory = factory;
         _logger = logger;
+    }
+
+    public void Dispose()
+    {
+        KeyValuePair<string, IDataProvider<byte, byte[]>>[] snapshot;
+
+        lock (_syncLock)
+        {
+            if (_disposed)
+            {
+                return;
+            }
+
+            _disposed = true;
+            snapshot = [.. _connections];
+            _connections.Clear();
+        }
+
+        foreach (KeyValuePair<string, IDataProvider<byte, byte[]>> entry in snapshot)
+        {
+            DisposeProviderSafely(entry.Key, entry.Value);
+        }
     }
 
     public IReadOnlyList<string> GetAvailablePorts()
@@ -38,7 +60,7 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
         lock (_syncLock)
         {
             ObjectDisposedException.ThrowIf(_disposed, this);
-            return _connections.Keys.ToArray();
+            return [.. _connections.Keys];
         }
     }
 
@@ -105,7 +127,7 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
         lock (_syncLock)
         {
             ObjectDisposedException.ThrowIf(_disposed, this);
-            snapshot = _connections.ToArray();
+            snapshot = [.. _connections];
             _connections.Clear();
         }
 
@@ -129,28 +151,6 @@ public sealed partial class SerialPortManager : ISerialPortManager, IDisposable
             }
 
             return _connections.TryGetValue(portName.Trim(), out connection);
-        }
-    }
-
-    public void Dispose()
-    {
-        KeyValuePair<string, IDataProvider<byte, byte[]>>[] snapshot;
-
-        lock (_syncLock)
-        {
-            if (_disposed)
-            {
-                return;
-            }
-
-            _disposed = true;
-            snapshot = _connections.ToArray();
-            _connections.Clear();
-        }
-
-        foreach (KeyValuePair<string, IDataProvider<byte, byte[]>> entry in snapshot)
-        {
-            DisposeProviderSafely(entry.Key, entry.Value);
         }
     }
 

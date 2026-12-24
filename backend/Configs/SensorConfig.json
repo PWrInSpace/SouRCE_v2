@@ -11,18 +11,39 @@
     "recovery_flags": {
       "type": "composite",
       "children": [
-        { "name": "SEP_1", "range": "0" },
-        { "name": "SEP_2", "range": "1" },
-        { "name": "STAGE_1_DONE", "range": "2" },
-        { "name": "STAGE_2_DONE", "range": "3" }
+        {
+          "name": "SEP_1",
+          "range": "0"
+        },
+        {
+          "name": "SEP_2",
+          "range": "1"
+        },
+        {
+          "name": "STAGE_1_DONE",
+          "range": "2"
+        },
+        {
+          "name": "STAGE_2_DONE",
+          "range": "3"
+        }
       ]
     },
     "n2_vent_bit_data_a": {
       "type": "composite",
       "children": [
-        { "name": "N2_VENT_CHARGER_TEMP", "range": "7-14" },
-        { "name": "N2_VENT_CHARGING", "range": "15" },
-        { "name": "N2_VENT_CONSUMPTION", "range": "16-23" }
+        {
+          "name": "N2_VENT_CHARGER_TEMP",
+          "range": "7-14"
+        },
+        {
+          "name": "N2_VENT_CHARGING",
+          "range": "15"
+        },
+        {
+          "name": "N2_VENT_CONSUMPTION",
+          "range": "16-23"
+        }
       ]
     }
   }
