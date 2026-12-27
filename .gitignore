@@ -46,10 +46,6 @@ playwright-report/
 *.rsuser
 *.user
 *.userosscache
-docs
-.agents
-skills-lock.json
-AGENTS.md
 
 # NuGet Packages
 *.nupkg
@@ -71,3 +67,10 @@ secrets.json
 # Mac OS / Windows (systemowe śmieci)
 .DS_Store
 Thumbs.db
+
+# External AI skills (restored via `npx skills install`)
+.agents/skills/*
+!.agents/skills/audit-agents/
+!.agents/skills/sync-docs/
+!.agents/skills/test-backend-module/
+!.agents/skills/test-frontend-module/

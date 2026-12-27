@@ -1,0 +1,89 @@
+{
+  "skills": {
+    "analyzing-dotnet-performance": {
+      "commit": "11b7f5ffa8d773555ec100c3a615a33aed62af3c",
+      "computedHash": "54439c853c77eb28c3ed44c12e2405d53409d37496b55b17fe386f0adc2ab85d",
+      "skillPath": "plugins/dotnet-diag/skills/analyzing-dotnet-performance/SKILL.md",
+      "source": "dotnet/skills",
+      "sourceType": "github"
+    },
+    "dotnet-testability": {
+      "commit": "11b7f5ffa8d773555ec100c3a615a33aed62af3c",
+      "computedHash": "e2636607ca704aa50751a9bd8a5e5386894c5be7575b2557964705aa1aed4618",
+      "skillPath": "plugins/dotnet-test/skills/dotnet-testability/SKILL.md",
+      "source": "dotnet/skills",
+      "sourceType": "github"
+    },
+    "dotnet-webapi": {
+      "commit": "11b7f5ffa8d773555ec100c3a615a33aed62af3c",
+      "computedHash": "2aedc615b14b3027800a556a4bf0c28f28f21b09ffc7a546c3865f08a26b79b0",
+      "skillPath": "plugins/dotnet-aspnetcore/skills/dotnet-webapi/SKILL.md",
+      "source": "dotnet/skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "pinia": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "computedHash": "4aaaee39fcaa853a2bcdd6105cf22f4237ff0ad56899f53d59fca5b8e39f9058",
+      "skillPath": "skills/pinia/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github"
+    },
+    "playwright-best-practices": {
+      "commit": "0b75b5835a87de1fdd202ba965f3bc5a27738fdf",
+      "computedHash": "111e9d3e9d63dea34814120fb6583c0b28ee45371662801d8e8d8bdf4b05dcb0",
+      "skillPath": "playwright-best-practices/SKILL.md",
+      "source": "currents-dev/playwright-best-practices-skill",
+      "sourceType": "github"
+    },
+    "systematic-debugging": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "14693affd1af7c3c480d49856f25f3315dd19c418d9ec554da4890f533825153",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "test-authoring": {
+      "commit": "11b7f5ffa8d773555ec100c3a615a33aed62af3c",
+      "computedHash": "e8c34b5f74f07d079f2962fee43dcdde772ad3427a62330ff2306389001e1ff3",
+      "skillPath": "plugins/dotnet-test/skills/test-authoring/SKILL.md",
+      "source": "dotnet/skills",
+      "sourceType": "github"
+    },
+    "test-review": {
+      "commit": "11b7f5ffa8d773555ec100c3a615a33aed62af3c",
+      "computedHash": "b76d274028b512b71ac824b21c8df2e4d691a15a1134cbc83e81fff2e4fd5b36",
+      "skillPath": "plugins/dotnet-test/skills/test-review/SKILL.md",
+      "source": "dotnet/skills",
+      "sourceType": "github"
+    },
+    "vitest": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "computedHash": "bd95e41d66d76da9008893c9bc48c30f0a68f352cd2b00017767f5e4c129501d",
+      "skillPath": "skills/vitest/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github"
+    },
+    "vue": {
+      "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+      "computedHash": "973126c2d026d971177def462808c99b65965b3f88e6769282aa300c214af66f",
+      "skillPath": "skills/vue/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github"
+    },
+    "vue-testing-best-practices": {
+      "commit": "198f0cd8f7f9c0a3d9b566ccc16de6677519ee78",
+      "computedHash": "f4dc766acbf3883e5840669dbc347d519b084f559db6704ea6257b8e2443cdec",
+      "skillPath": "skills/vue-testing-best-practices/SKILL.md",
+      "source": "vuejs-ai/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
