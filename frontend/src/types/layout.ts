@@ -3,6 +3,8 @@ import type { WidgetConfig } from '@/types/widgets'
 export interface WorkspaceConfig {
   version: string
   title: string
+  leftBar?: LayoutNode
+  rightBar?: LayoutNode
   bottomBar?: LayoutNode
   views: ViewConfig[]
 }
