@@ -17,7 +17,7 @@ public sealed class ValueSensor : ISensor
 
     public void UpdateValue(double newValue) => Value = newValue;
 
-    public IEnumerable<ValueSensor> GetValueSensors()
+    public IEnumerable<ValueSensor> ValueSensors()
     {
         yield return this;
     }

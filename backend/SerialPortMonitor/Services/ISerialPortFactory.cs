@@ -1,4 +1,3 @@
-using backend.SerialPortMonitor.Configuration;
 using backend.SerialPortMonitor.Domain;
 
 namespace backend.SerialPortMonitor.Services;

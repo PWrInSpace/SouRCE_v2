@@ -20,7 +20,7 @@ public sealed class CompositeSensorTests
         Assert.Equal(2, composite.Children.Count);
         Assert.Same(sep1, composite.Children[0].Sensor);
         Assert.Same(sep2, composite.Children[1].Sensor);
-        Assert.Equal<ValueSensor>([sep1, sep2], composite.GetValueSensors().ToArray());
+        Assert.Equal<ValueSensor>([sep1, sep2], composite.ValueSensors().ToArray());
     }
 
     [Fact]
